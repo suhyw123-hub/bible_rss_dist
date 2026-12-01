@@ -1,49 +1,13 @@
 {
- "version": "2026.12.01.1",
- "date": "2026-12-01 14:48",
- "notes": "고쳐진 곳: AI 대화 · 나의 시편 · 기도 노트 · 말씀카드 · 성경 · 플랜 · 서재 · 둘러보기 · 검색 · 공지 · 홈 · 설정 · 기타 개선 · AI 도우미 · 도서·설교 · 묵상플랜 · 렌즈묵상 · 연구 화면 · 가계도·지도·구절 연결 · 설정·화면 · 모바일 연결 · 기본 화면",
+ "version": "2026.12.01.2",
+ "date": "2026-12-01 17:37",
+ "notes": "고쳐진 곳: 쇼핑 · AI 대화 · 말씀카드 · 때에 맞는 말씀 · 성경 · 서재 · 둘러보기 · 홈 · 기타 개선",
  "pc": {
-  "version": "2026.12.01.1",
-  "file": "app_pc_2026.12.01.1_7203c105.zip",
-  "sha256": "7203c1052f2ada8ff0070bb5678f719dd4972ec671735f4c1a2c03fd1c3a7239",
-  "size": 30415409,
+  "version": "2026.12.01.2",
+  "file": "app_pc_2026.12.01.2_f0ba0d62.zip",
+  "sha256": "f0ba0d626ea88f98321f2041956f5a619639acd276c046df340b9a158c79d710",
+  "size": 30415443,
   "areas": [
-   [
-    "UPD_A_AI",
-    "AI 도우미"
-   ],
-   [
-    "UPD_A_BOOK",
-    "도서·설교"
-   ],
-   [
-    "UPD_A_PLAN",
-    "묵상플랜"
-   ],
-   [
-    "UPD_A_LENS",
-    "렌즈묵상"
-   ],
-   [
-    "UPD_A_STUDY",
-    "연구 화면"
-   ],
-   [
-    "UPD_A_MAP",
-    "가계도·지도·구절 연결"
-   ],
-   [
-    "UPD_A_SETTINGS",
-    "설정·화면"
-   ],
-   [
-    "UPD_A_MOBILE",
-    "모바일 연결"
-   ],
-   [
-    "UPD_A_MAIN",
-    "기본 화면"
-   ],
    [
     "UPD_A_ETC",
     "기타 개선"
@@ -51,36 +15,32 @@
   ]
  },
  "android": {
-  "version": "2026.12.01.1",
-  "code": 2026120101,
-  "file": "app_android_2026.12.01.1_10a2086e.apk",
-  "sha256": "10a2086e5ee356356ae87532eb89e532f273d07f85ec32096bf75426e4afa2e4",
-  "size": 36039418,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.01.1_10a2086e.apk",
+  "version": "2026.12.01.2",
+  "code": 2026120102,
+  "file": "app_android_2026.12.01.2_6f98c87c.apk",
+  "sha256": "6f98c87cde60a1b9892c1de7a2d7d022c7c2900c8d641949b88a654a18fb31cf",
+  "size": 36104954,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.01.2_6f98c87c.apk",
   "areas": [
+   [
+    "M_TAB_SHOP2",
+    "쇼핑"
+   ],
    [
     "M_TAB_AI",
     "AI 대화"
-   ],
-   [
-    "UPD_A_PSALM",
-    "나의 시편"
-   ],
-   [
-    "M_PR_TITLE",
-    "기도 노트"
    ],
    [
     "UPD_A_CARD",
     "말씀카드"
    ],
    [
-    "M_TAB_BIBLE",
-    "성경"
+    "UPD_A_TOPIC",
+    "때에 맞는 말씀"
    ],
    [
-    "M_TAB_PLAN",
-    "플랜"
+    "M_TAB_BIBLE",
+    "성경"
    ],
    [
     "M_LIBRARY",
@@ -91,20 +51,8 @@
     "둘러보기"
    ],
    [
-    "UPD_A_SEARCH",
-    "검색"
-   ],
-   [
-    "M_HOME_NOTICE",
-    "공지"
-   ],
-   [
     "M_TAB_HOME",
     "홈"
-   ],
-   [
-    "M_SETTINGS",
-    "설정"
    ],
    [
     "UPD_A_ETC",
@@ -112,5 +60,5 @@
    ]
   ]
  },
- "sig": "6750d54b6f9fbb5d12ca915835d70c264532472855bd4b4346b91868be3c4f4800d061c0853aa81d8c8677905703cd9dd613ebf9558e03e2f7dce44f91cf6c05"
+ "sig": "2bac5a27e429b7e51b76a1988443ef6fd4e44bc64aa70679cb89604cd3a91eab917fa6fcf54b8871f60833314f13c7f2fd35026f1c22d306545dba91214a2409"
 }
