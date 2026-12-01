@@ -1899,6 +1899,28 @@
   {
    "kind": "COMM",
    "key": "JFB",
+   "lang": "AR",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
+   "lang": "DE",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
    "lang": "EN",
    "variant": "-",
    "note": "",
@@ -1910,6 +1932,39 @@
   {
    "kind": "COMM",
    "key": "JFB",
+   "lang": "ES",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
+   "lang": "FR",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
+   "lang": "JA",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
    "lang": "KO",
    "variant": "-",
    "note": "",
@@ -1917,6 +1972,50 @@
    "version": 5,
    "bytes": null,
    "made_at": "2026-11-28 00:42"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
+   "lang": "PT",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
+   "lang": "RU",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
+   "lang": "ZH",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
+  },
+  {
+   "kind": "COMM",
+   "key": "JFB",
+   "lang": "ZHT",
+   "variant": "-",
+   "note": "",
+   "title": "Commentary Critical and Explanatory on the Whole Bible",
+   "version": 1,
+   "bytes": null,
+   "made_at": "2026-11-28 21:11"
   },
   {
    "kind": "COMM",
@@ -2013,9 +2112,9 @@
    "variant": "-",
    "note": "환경설정 양식(sys_pref_preset) 코어 표 추가",
    "title": "앱 기본 자료(연결·목록·껍데기)",
-   "version": 102,
+   "version": 103,
    "bytes": 10623966,
-   "made_at": "2026-11-28 15:55"
+   "made_at": "2026-11-28 21:12"
   },
   {
    "kind": "DESC",
