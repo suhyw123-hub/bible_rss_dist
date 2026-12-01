@@ -1,12 +1,12 @@
 {
- "version": "2026.12.01.2",
- "date": "2026-12-01 17:37",
- "notes": "고쳐진 곳: 쇼핑 · AI 대화 · 말씀카드 · 때에 맞는 말씀 · 성경 · 서재 · 둘러보기 · 홈 · 기타 개선",
+ "version": "2026.12.02.1",
+ "date": "2026-12-02 00:07",
+ "notes": "고쳐진 곳: 쇼핑 · 말씀카드 · 홈 · 설정 · 기타 개선",
  "pc": {
-  "version": "2026.12.01.2",
-  "file": "app_pc_2026.12.01.2_f0ba0d62.zip",
-  "sha256": "f0ba0d626ea88f98321f2041956f5a619639acd276c046df340b9a158c79d710",
-  "size": 30415443,
+  "version": "2026.12.02.1",
+  "file": "app_pc_2026.12.02.1_c383a524.zip",
+  "sha256": "c383a52425fa560208c2b2298a7b1f8b642ba382a7d5d3d2db3c26d695481414",
+  "size": 32964168,
   "areas": [
    [
     "UPD_A_ETC",
@@ -15,44 +15,28 @@
   ]
  },
  "android": {
-  "version": "2026.12.01.2",
-  "code": 2026120102,
-  "file": "app_android_2026.12.01.2_6f98c87c.apk",
-  "sha256": "6f98c87cde60a1b9892c1de7a2d7d022c7c2900c8d641949b88a654a18fb31cf",
-  "size": 36104954,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.01.2_6f98c87c.apk",
+  "version": "2026.12.02.1",
+  "code": 2026120201,
+  "file": "app_android_2026.12.02.1_ad958cb7.apk",
+  "sha256": "ad958cb7c3e43ff8d818d16875ba5c32dd50f31cb8deef5a3b951d4b9d778b11",
+  "size": 36170694,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.02.1_ad958cb7.apk",
   "areas": [
    [
     "M_TAB_SHOP2",
     "쇼핑"
    ],
    [
-    "M_TAB_AI",
-    "AI 대화"
-   ],
-   [
     "UPD_A_CARD",
     "말씀카드"
    ],
    [
-    "UPD_A_TOPIC",
-    "때에 맞는 말씀"
-   ],
-   [
-    "M_TAB_BIBLE",
-    "성경"
-   ],
-   [
-    "M_LIBRARY",
-    "서재"
-   ],
-   [
-    "M_EXPLORE",
-    "둘러보기"
-   ],
-   [
     "M_TAB_HOME",
     "홈"
+   ],
+   [
+    "M_SETTINGS",
+    "설정"
    ],
    [
     "UPD_A_ETC",
@@ -60,5 +44,5 @@
    ]
   ]
  },
- "sig": "2bac5a27e429b7e51b76a1988443ef6fd4e44bc64aa70679cb89604cd3a91eab917fa6fcf54b8871f60833314f13c7f2fd35026f1c22d306545dba91214a2409"
+ "sig": "52fa98f5090121706422849b98e302767e368b30c4c24cf0eb49c47d2d3d55a25b9bee02d03770910f0050b892c1b7545ee923ea214eb0f58ba26de9e617c902"
 }
