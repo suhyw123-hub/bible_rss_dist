@@ -1,13 +1,17 @@
 {
- "version": "2026.12.02.1",
- "date": "2026-12-02 00:07",
- "notes": "고쳐진 곳: 쇼핑 · 말씀카드 · 홈 · 설정 · 기타 개선",
+ "version": "2026.12.02.2",
+ "date": "2026-12-02 21:29",
+ "notes": "고쳐진 곳: 쇼핑 · AI 대화 · 성경 · 서재 · 유튜브 · 홈 · 설정 · 기타 개선 · AI 도우미",
  "pc": {
-  "version": "2026.12.02.1",
-  "file": "app_pc_2026.12.02.1_c383a524.zip",
-  "sha256": "c383a52425fa560208c2b2298a7b1f8b642ba382a7d5d3d2db3c26d695481414",
-  "size": 32964168,
+  "version": "2026.12.02.2",
+  "file": "app_pc_2026.12.02.2_31bd4cf1.zip",
+  "sha256": "31bd4cf1aa219caeb838884826ff18f29be0a381f75068d41528b7bf90bf12af",
+  "size": 32088299,
   "areas": [
+   [
+    "UPD_A_AI",
+    "AI 도우미"
+   ],
    [
     "UPD_A_ETC",
     "기타 개선"
@@ -15,20 +19,32 @@
   ]
  },
  "android": {
-  "version": "2026.12.02.1",
-  "code": 2026120201,
-  "file": "app_android_2026.12.02.1_ad958cb7.apk",
-  "sha256": "ad958cb7c3e43ff8d818d16875ba5c32dd50f31cb8deef5a3b951d4b9d778b11",
-  "size": 36170694,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.02.1_ad958cb7.apk",
+  "version": "2026.12.02.2",
+  "code": 2026120202,
+  "file": "app_android_2026.12.02.2_a07ae6de.apk",
+  "sha256": "a07ae6de415cef1ad2b222f40005712fa8ec19606fb9ae321659414f4a0e5bfc",
+  "size": 36118690,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.02.2_a07ae6de.apk",
   "areas": [
    [
     "M_TAB_SHOP2",
     "쇼핑"
    ],
    [
-    "UPD_A_CARD",
-    "말씀카드"
+    "M_TAB_AI",
+    "AI 대화"
+   ],
+   [
+    "M_TAB_BIBLE",
+    "성경"
+   ],
+   [
+    "M_LIBRARY",
+    "서재"
+   ],
+   [
+    "M_TAB_WORSHIP",
+    "유튜브"
    ],
    [
     "M_TAB_HOME",
@@ -44,5 +60,5 @@
    ]
   ]
  },
- "sig": "52fa98f5090121706422849b98e302767e368b30c4c24cf0eb49c47d2d3d55a25b9bee02d03770910f0050b892c1b7545ee923ea214eb0f58ba26de9e617c902"
+ "sig": "d388d1383a12d369925a274f777392b8750d7b3d470789ad46e7aa9d84455efba5949f37d43e32a1bebb9ba6d057fc828fec49512a7a77efc513e246999aba0e"
 }
