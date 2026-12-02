@@ -1,39 +1,22 @@
 {
- "version": "2026.12.02.2",
- "date": "2026-12-02 21:29",
- "notes": "고쳐진 곳: 쇼핑 · AI 대화 · 성경 · 서재 · 유튜브 · 홈 · 설정 · 기타 개선 · AI 도우미",
+ "version": "2026.12.03.1",
+ "date": "2026-12-03 08:17",
+ "notes": "나의 기록 — 장례 찬송 유튜브(찾기 · 주소 저장 · 썸네일) · 예배 순서지 새 디자인 · 인생 구절 구간 입력 · 음성 입력 단추 걷음 · 원어 참조구절 겹침 고침 · 읽어 주기 음성 이름",
  "pc": {
-  "version": "2026.12.02.2",
-  "file": "app_pc_2026.12.02.2_31bd4cf1.zip",
-  "sha256": "31bd4cf1aa219caeb838884826ff18f29be0a381f75068d41528b7bf90bf12af",
-  "size": 32088299,
-  "areas": [
-   [
-    "UPD_A_AI",
-    "AI 도우미"
-   ],
-   [
-    "UPD_A_ETC",
-    "기타 개선"
-   ]
-  ]
+  "version": "2026.12.03.1",
+  "file": "app_pc_2026.12.03.1_f321d5ef.zip",
+  "sha256": "f321d5ef2b253e3ea5a89cb8cfe5cf85ca1a461c1aa99fab4289ef31aa265443",
+  "size": 32088300,
+  "areas": []
  },
  "android": {
-  "version": "2026.12.02.2",
-  "code": 2026120202,
-  "file": "app_android_2026.12.02.2_a07ae6de.apk",
-  "sha256": "a07ae6de415cef1ad2b222f40005712fa8ec19606fb9ae321659414f4a0e5bfc",
-  "size": 36118690,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.02.2_a07ae6de.apk",
+  "version": "2026.12.03.1",
+  "code": 2026120301,
+  "file": "app_android_2026.12.03.1_a72393ca.apk",
+  "sha256": "a72393cab935a115c21f4d8b7fcf38fba096b935b1621a6af7b9a9bec72f6c33",
+  "size": 36697724,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.03.1_a72393ca.apk",
   "areas": [
-   [
-    "M_TAB_SHOP2",
-    "쇼핑"
-   ],
-   [
-    "M_TAB_AI",
-    "AI 대화"
-   ],
    [
     "M_TAB_BIBLE",
     "성경"
@@ -43,22 +26,10 @@
     "서재"
    ],
    [
-    "M_TAB_WORSHIP",
-    "유튜브"
-   ],
-   [
-    "M_TAB_HOME",
-    "홈"
-   ],
-   [
-    "M_SETTINGS",
-    "설정"
-   ],
-   [
     "UPD_A_ETC",
     "기타 개선"
    ]
   ]
  },
- "sig": "d388d1383a12d369925a274f777392b8750d7b3d470789ad46e7aa9d84455efba5949f37d43e32a1bebb9ba6d057fc828fec49512a7a77efc513e246999aba0e"
+ "sig": "f254fc180dd200e67047a0e3f083480234462e2cff20a5ee998c3f41dd691c2af211dff9c215f429e20c87beb371a74830a25ce126d8b7d246d3e5e3023f410b"
 }
