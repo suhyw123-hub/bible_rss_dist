@@ -1,25 +1,25 @@
 {
- "version": "2026.12.03.2",
- "date": "2026-12-03 11:31",
- "notes": "읽어 주기 — 성경 · 플랜 구절 사이에 쉼 · 구글 음성이 안 되면 폰 음성으로 이어 읽고 까닭을 한 줄로 알림",
+ "version": "2026.12.03.4",
+ "date": "2026-12-03 17:40",
+ "notes": "연대표 313~1700 시대 셋 · 새 흐름 권력이 된 종교 · 나라 이름 · 메멘토 모리 차례 바꾸기 · 이전 글 지우기",
  "pc": {
-  "version": "2026.12.03.2",
-  "file": "app_pc_2026.12.03.2_d8ee95df.zip",
-  "sha256": "d8ee95dffa31e328226fcafb5323ae6afd3c986a102fa02bfa04751047a1f7a9",
-  "size": 32088300,
+  "version": "2026.12.03.4",
+  "file": "app_pc_2026.12.03.4_570bd9dc.zip",
+  "sha256": "570bd9dc214775aa77bc2a74ef6ffb02abc433a8d2753ce6113c346073f797aa",
+  "size": 32088301,
   "areas": []
  },
  "android": {
-  "version": "2026.12.03.2",
-  "code": 2026120302,
-  "file": "app_android_2026.12.03.2_bc0dd9d6.apk",
-  "sha256": "bc0dd9d635a4fb8c6dbf717b37b3f105bd3ba878e9a39767bd0e7f821a2d0eb5",
+  "version": "2026.12.03.4",
+  "code": 2026120304,
+  "file": "app_android_2026.12.03.4_f4cf1b46.apk",
+  "sha256": "f4cf1b4609fc86ecdee9dfb791aa57dfc2bc02abec03be22c7a4841fb4802409",
   "size": 36697724,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.03.2_bc0dd9d6.apk",
+  "url": "https://dist.asahdabar.com/app_android_2026.12.03.4_f4cf1b46.apk",
   "areas": [
    [
-    "M_LIBRARY",
-    "서재"
+    "M_EXPLORE",
+    "둘러보기"
    ],
    [
     "UPD_A_ETC",
@@ -27,5 +27,5 @@
    ]
   ]
  },
- "sig": "68554a317017dfab48f7e6b88ca5dc505590f1448cf6960322ee466e407c087e6e61ed8fda0f000c6c1644a5f3b28c0f5dd366ddf94a6788331f27e71b893801"
+ "sig": "f6e48889bdc17ba0d07ece2b88c36d10955f8abf22e64a423ceea3418c6594ac9f8fc17806afd05cb4299c07f2d2d145e654dfa35c3475d35abcbacf7b06ab01"
 }
