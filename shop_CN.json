@@ -4523,6 +4523,567 @@
  ],
  "pnews": [
   {
+   "d": "2026-12-03",
+   "k": "ARCH",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Jerusalemer Sesambagel ist „palästinensisches Kulturerbe“",
+   "u": "https://www.israelnetz.com/jerusalemer-sesambagel-ist-palaestinensisches-kulturerbe/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Familie von Terror-Opfer erhält Zahlung von Palästinensischer Autonomiebehörde",
+   "u": "https://www.israelnetz.com/familie-von-terror-opfer-erhaelt-zahlung-von-palaestinensischer-autonomiebehoerde/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Chanukka – Wunder des Lichts",
+   "u": "https://www.israelnetz.com/chanukka-wunder-des-lichts/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Bericht: Ägypten fordert von Israels Regierung „Verpflichtung zum Frieden“ als Bedingung für bessere Beziehungen",
+   "u": "https://www.israelnetz.com/bericht-aegypten-fordert-von-israels-neuer-regierung-verpflichtung-zum-frieden-als-bedingung-fuer-bessere-beziehungen/",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "New attacks on the churches in the West Bank: a threat to peaceful coexistence",
+   "u": "https://cmc-terrasanta.org/en/media/news/41981/new-attacks-on-the-churches-in-the-west-bank:-a-threat-to-peaceful-coexistence",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The media war against Israel",
+   "u": "https://www.jns.org/opinion/column/melanie-phillips/the-media-war-against-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Pro-Israel House members tell Leiter they’re concerned about Judea, Samaria violence",
+   "u": "https://www.jns.org/news/u-s-news/pro-israel-house-members-tell-leiter-theyre-concerned-about-judea-samaria-violence",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "House Democrats' Israel focus to center on peace, two-state solution rather than ‘genocide,’ Congress members say",
+   "u": "https://www.jns.org/news/u-s-news/house-democrats-israel-focus-to-center-on-peace-two-state-solution-rather-than-genocide-congress-members-say",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Mamdani names outspoken critic of Israel first mayor’s office public artist in residence",
+   "u": "https://www.jns.org/news/u-s-news/mamdani-names-outspoken-critic-of-israel-first-mayors-office-public-artist-in-residence",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "UK court convicts members of Palestine Action for causing £1 million in damage at Israeli firm",
+   "u": "https://www.jns.org/news/world/uk-court-convicts-members-of-palestine-action-for-causing-1-million-in-damage-at-israeli-firm",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Bolivia has restored ties with Israel, but its past has not disappeared",
+   "u": "https://www.jns.org/opinion/david-adler/bolivia-has-restored-ties-with-israel-but-its-past-has-not-disappeared",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Kushner sues Simon & Schuster over book alleging Emirati ruler put $1 billion in secret Israel bank account for him",
+   "u": "https://www.jns.org/news/u-s-news/kushner-sues-simon-schuster-over-book-alleging-emirati-ruler-put-1-billion-in-secret-israel-bank-account-for-him",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The Andean nation that opened its doors to Europe’s Jews",
+   "u": "https://www.jns.org/opinion/michael-freund/the-andean-nation-that-opened-its-doors-to-europes-jews",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Le Pen says she would revoke French recognition of Palestinian state if elected",
+   "u": "https://www.jns.org/news/world/le-pen-says-she-would-revoke-french-recognition-of-palestinian-state-if-elected",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Merkel’s words should prompt Israel to rethink its place at the United Nations",
+   "u": "https://www.jns.org/opinion/michael-mirilashvili/merkels-words-should-prompt-israel-to-rethink-its-place-at-the-united-nations",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye secures extradition of wanted crime boss from Serbia",
+   "u": "https://www.dailysabah.com/turkiye/investigations/turkiye-secures-extradition-of-wanted-crime-boss-from-serbia",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Thai man searches for Turkish father after 30 years apart",
+   "u": "https://www.dailysabah.com/turkiye/thai-man-searches-for-turkish-father-after-30-years-apart/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Magnitude 5.5 earthquake strikes central Türkiye",
+   "u": "https://www.dailysabah.com/turkiye/magnitude-55-earthquake-strikes-central-turkiye/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Invasive species threaten Türkiye’s ecosystems",
+   "u": "https://www.dailysabah.com/turkiye/invasive-species-threaten-turkiyes-ecosystems/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye expands opportunities for persons with disabilities",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-expands-opportunities-for-persons-with-disabilities/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye delivers food aid to 2,600 families in Yemen",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-delivers-food-aid-to-2600-families-in-yemen/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "ARCH",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "팔레스타인 교회·수도원 잇단 방화…기독교 공동체 피해 확산",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=466951",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "JA",
+   "s": "クリスチャントゥデイ",
+   "t": "ヨルダン川西岸で入植者が教会と修道院を襲撃　教皇や現地教会、ＷＥＡ、ＷＣＣが非難",
+   "u": "https://www.christiantoday.co.jp/articles/36554/20261203/settlers-attack-churches-and-monastery-in-west-bank.htm",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Cisjordanie : le pape dénonce des attaques antichrétiennes",
+   "u": "https://www.infochretienne.com/articles/cisjordanie-le-pape-denonce-des-attaques-a-caractere-raciste-et-antichretien/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "UK government condemns attacks on West Bank churches",
+   "u": "https://www.christiantoday.com/news/uk-government-condemns-attacks-on-west-bank-churches",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "JA",
+   "s": "クリスチャントゥデイ",
+   "t": "教会の世俗権力への服従は「異端」 全地総主教、ロシア正教会の「聖戦」論を批判",
+   "u": "https://www.christiantoday.co.jp/articles/36550/20261202/ecumenical-patriarch-church-subjugation-secular-power-heresy-russia.htm",
+   "z": [
+    "GREECE"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Armee bildet Einsatztruppe gegen extremistische Gewalt",
+   "u": "https://www.israelnetz.com/armee-bildet-einsatztruppe-gegen-extremistische-gewalt/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "From London to Jerusalem by bicycle: the pilgrimage of Andrew Foote",
+   "u": "https://cmc-terrasanta.org/en/media/news/41972/from-london-to-jerusalem-by-bicycle:-the-pilgrimage-of-andrew-foote",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Bethlehem welcomes the Custos of the Holy Land, starting the celebrations in expectation of Christmas",
+   "u": "https://cmc-terrasanta.org/en/media/christmas/41957/bethlehem-welcomes-the-custos-of-the-holy-land,-starting-the-celebrations-in-expectation-of-christmas",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "To the Frères of Jerusalem, skills on a slow fire for the future",
+   "u": "https://cmc-terrasanta.org/en/media/news/41951/to-the-frères-of-jerusalem,-skills-on-a-slow-fire-for-the-future",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Istanbul police seize 1,286 exotic animals in 2026",
+   "u": "https://www.dailysabah.com/turkiye/istanbul-police-seize-1286-exotic-animals-in-2026/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye’s 112 emergency services respond to over 7M cases in 2026",
+   "u": "https://www.dailysabah.com/turkiye/turkiyes-112-emergency-services-respond-to-over-7m-cases-in-2026/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Rescue teams evacuate 10 crew members from grounded ship in Istanbul",
+   "u": "https://www.dailysabah.com/turkiye/rescue-teams-evacuate-10-crew-members-from-grounded-ship-in-istanbul/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Istanbul shelters 1,095 homeless people in hotels amid cold",
+   "u": "https://www.dailysabah.com/turkiye/istanbul-shelters-1095-homeless-people-in-hotels-amid-cold/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Christianity Daily",
+   "t": "West Bank Churches Targeted by Israeli Extremists; Israel Pledges $300,000 for Church Restoration",
+   "u": "https://www.christianitydaily.com/news/west-bank-churches-targeted-by-israeli-extremists.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Roman-Era Statue Unearthed in Southwestern Turkey",
+   "u": "https://archaeology.org/news/2026/12/02/roman-era-statue-unearthed-in-southwestern-turkey/",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Family Returns Ancient Coffin Lid to Egypt",
+   "u": "https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "이스라엘 관광부, ‘글로벌 트래블 서밋’ 개최",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60831",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Cisjordanie : trois sites chrétiens pris pour cible par des \"terroristes israéliens\"",
+   "u": "https://www.infochretienne.com/articles/cisjordanie-trois-sites-chretiens-pris-pour-cible-par-des-terroristes-israeliens/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "pro Medienmagazin",
+   "t": "Piusbruderschaft: Vatikan bestätigt Exkommunikation",
+   "u": "https://www.pro-medienmagazin.de/piusbruderschaft-vatikan-bestaetigt-exkommunikation/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "Anglican and Catholic bishops call for action after ‘abhorrent’ West Bank church attacks",
+   "u": "https://www.christiantoday.com/news/anglican-and-catholic-bishops-call-for-action-after-abhorrent-west-bank-church-attacks",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "Ejected Christians claim Turkey has religiously discriminated against them",
+   "u": "https://www.christiantoday.com/news/ejected-christians-claim-turkey-has-religiously-discriminated-against-them",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "ARCH",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "서안지구 교회·수도원 잇따라 공격… 허커비 “이스라엘 가해자 엄벌해야”",
+   "u": "https://www.christiantoday.co.kr/news/379019",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "OTHER",
+   "l": "JA",
+   "s": "クリスチャントゥデイ",
+   "t": "バチカン、聖ピオ十世会の破門を最終確定　教理省長官「扉を閉ざすものではない」",
+   "u": "https://www.christiantoday.co.jp/articles/36549/20261202/vatican-declaration-finalizes-sspx-excommunications.htm",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "이스라엘 관광부, ‘글로벌 트래블 서밋 2026’ 개최",
+   "u": "https://www.christiandaily.co.kr/news/168441",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "k": "ARCH",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "팔레스타인 서안지구 교회 2곳·수도원 공격…이스라엘 정착민 소행 의혹",
+   "u": "https://www.christiandaily.co.kr/news/168414",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "Attacks on West Bank churches condemned",
+   "u": "https://www.christiantoday.com/news/attacks-on-west-bank-churches-condemned",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Réforme",
+   "t": "“Indignation et horreur” après l’attaque d’églises chrétiennes en Cisjordanie",
+   "u": "https://www.reforme.net/monde/indignation-et-horreur-apres-lattaque-deglises-chretiennes-en-cisjordanie/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "West Bank churches set on fire by extremists; Mike Huckabee condemns 'Israeli terrorists'",
+   "u": "https://www.christianpost.com/news/west-bank-churches-set-on-fire-by-israeli-extremists.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Eisenkot could be Israel’s first Mizrahi prime minister, and Mizrahi Jews are taking note",
+   "u": "https://religionnews.com/2026/12/01/eisenkott-could-be-israels-first-mizrahi-prime-minister-and-mizrahi-jews-are-taking-note/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-01",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "예루살렘 산타의 ‘미리 크리스마스’… 순례길 곳곳에 평화의 메시지",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54065",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
    "d": "2026-12-01",
    "k": "OTHER",
    "l": "DE",
@@ -5158,17 +5719,6 @@
    "u": "https://www.christiandaily.co.kr/news/168287",
    "z": [
     "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "PILGRIM",
-   "l": "KO",
-   "s": "기독교타임즈",
-   "t": "예루살렘 산타의 ‘미리 크리스마스’…순례길 곳곳에 평화의 메시지",
-   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60806",
-   "z": [
-    "HOLY"
    ]
   },
   {
@@ -6173,557 +6723,6 @@
    "u": "https://cmc-terrasanta.org/en/media/custodia/41879/laying-of-the-foundation-stone-of-the-argentine-church-of-the-good-shepherd-at-the-shepherds'-field",
    "z": [
     "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Paraguay: XIV Congress of the Commissaries of the Holy Land «Ambassadors of peace in Latin America»",
-   "u": "https://cmc-terrasanta.org/en/media/custodia/41872/paraguay:-xiv-congress-of-the-commissaries-of-the-holy-land-«ambassadors-of-peace-in-latin-america»",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Schumer’s bargain with the antisemitic left will destroy Jewish Democrats",
-   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/schumers-bargain-with-the-antisemitic-left-will-destroy-jewish-democrats",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel confers official state recognition for victims of antisemitic terror in Argentina",
-   "u": "https://www.jns.org/wire/the-jewish-agency/israel-confers-official-state-recognition-for-victims-of-antisemitic-terror-in-argentina",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Preparing Israel for financial sanctions: The role of digital currencies",
-   "u": "https://www.jns.org/analysis/preparing-israel-for-financial-sanctions-the-role-of-digital-currencies",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Iron Dome comic-book superhero faces first villain, a social-media ban",
-   "u": "https://www.jns.org/news/u-s-news/iron-dome-comic-book-superhero-faces-first-villain-a-social-media-ban",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli transportation minister clears flydubai’s return to Israel, subject to security approval",
-   "u": "https://www.jns.org/news/israel-news/israeli-transportation-minister-clears-flydubais-return-to-israel-subject-to-security-approval",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "IDF eliminates Hamas internal security chief in Gaza",
-   "u": "https://www.jns.org/news/israel-news/idf-eliminates-hamas-internal-security-chief-in-gaza",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Amid tensions with Iran, minister says Israel has acted before against US wishes",
-   "u": "https://www.jns.org/news/israel-news/amid-tensions-with-iran-minister-says-israel-has-acted-before-against-us-wishes",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "German pro-Israel activist vows to return to streets after Berlin assault",
-   "u": "https://www.jns.org/news/antisemitism/german-pro-israel-activist-vows-to-return-to-streets-after-berlin-assault",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Huckabee: End of US military aid to Israel this year 'not certain'",
-   "u": "https://www.jns.org/news/u-s-news/huckabee-end-of-us-military-aid-to-israel-this-year-not-certain",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul authorities find no evidence of lion in Sarıyer",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbul-authorities-find-no-evidence-of-lion-in-sariyer",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Turkish IHH volunteers turn aid boxes into school desks in Gaza",
-   "u": "https://www.dailysabah.com/turkiye/turkish-ihh-volunteers-turn-aid-boxes-into-school-desks-in-gaza/news",
-   "z": [
-    "HOLY",
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye cites COP31 gains as EU dispute blocks final deal",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-cites-cop31-gains-as-eu-dispute-blocks-final-deal/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye marks Teachers’ Day as teacher numbers exceed 1M",
-   "u": "https://www.dailysabah.com/turkiye/education/turkiye-marks-teachers-day-as-teacher-numbers-exceed-1m",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christianity Daily",
-   "t": "US Lawmakers Urge Egypt to Free Christian Convert Facing 25 Years in Prison or Execution",
-   "u": "https://www.christianitydaily.com/news/us-lawmakers-urge-egypt-to-free-christian-convert-facing-25-years.html",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "What Did Children in a Greek Colony Eat 2,500 Years Ago?",
-   "u": "https://archaeology.org/news/2026/11/24/what-did-children-in-a-greek-colony-eat-2500-years-ago/",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Tunnels Underneath Hagia Sophia Excavated",
-   "u": "https://archaeology.org/news/2026/11/24/tunnels-underneath-hagia-sophia-excavated/",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Israeli settlers’ move into a Palestinian neighborhood brings deadly violence to Jericho’s doorstep",
-   "u": "https://religionnews.com/2026/11/24/israeli-settlers-move-into-a-palestinian-neighborhood-brings-deadly-violence-to-jerichos-doorstep/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "Calls for Egypt to release Christian convert facing death sentence",
-   "u": "https://www.christiantoday.com/news/calls-for-egypt-to-release-christian-convert-facing-death-sentence",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The price of genius",
-   "u": "https://www.jns.org/opinion/eliezer-avraham/the-price-of-genius",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "GOODTV, 튀르키예 '청년 비전트립' 모집…사도 바울 발자취 따라",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=466540",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Daily International",
-   "t": "Egypt prosecutors seek death penalty for Christian convert as trial raises fair hearing concerns",
-   "u": "https://www.christiandaily.com/news/egypt-prosecutors-seek-death-penalty-for-christian-convert",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "Christian prosecuted in Malta asks European Parliament to oppose bans on conversion practices",
-   "u": "https://www.christiantoday.com/news/christian-prosecuted-in-malta-asks-european-parliament-to-oppose-bans-on-conversion-practices",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독일보 : Top News",
-   "t": "몰타 기독교인 “신앙 간증 인터뷰로 3년간 재판”… EU 전환 관행 금지 추진에 반발",
-   "u": "https://www.christiandaily.co.kr/news/167854",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Israelischer Botschafter besucht Preisler im Krankenhaus",
-   "u": "https://www.israelnetz.com/israelischer-botschafter-besucht-preisler-im-krankenhaus/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Herzog empfängt bolivianische Politiker",
-   "u": "https://www.israelnetz.com/herzog-empfaengt-bolivianische-politiker/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "US-Kongress ehrt früheren ägyptischen Präsidenten As-Sadat",
-   "u": "https://www.israelnetz.com/us-kongress-ehrt-frueheren-aegyptischen-praesidenten-as-sadat/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Kiriat Ono: Italienische Eiskette Gelalucci eröffnet zweite Filiale in Israel",
-   "u": "https://www.israelnetz.com/kiriat-ono-italienische-eiskette-gelalucci-eroeffnet-zweite-filiale-in-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Israel detains Turkish tourist visiting Al-Aqsa Mosque",
-   "u": "https://www.dailysabah.com/turkiye/israel-detains-turkish-tourist-visiting-al-aqsa-mosque/news",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Historic tunnels emerge beneath Istanbul’s Hagia Sophia",
-   "u": "https://www.dailysabah.com/turkiye/historic-tunnels-emerge-beneath-istanbuls-hagia-sophia/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye expands access to life-saving heart shock devices",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-expands-access-to-life-saving-heart-shock-devices/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Authorities continue search after lion sighting report in Istanbul",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/authorities-continue-search-after-lion-sighting-report-in-istanbul",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye provides over 111,900 tons of aid to Gaza since 2023",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-provides-over-111900-tons-of-aid-to-gaza-since-2023/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Anti-Israel group plans Brooklyn protest outside Israeli real estate event after Mamdani disbands NYPD response unit",
-   "u": "https://www.jns.org/news/u-s-news/anti-israel-group-plans-brooklyn-protest-outside-israeli-real-estate-event-after-mamdani-disbands-nypd-response-unit",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "In Senate leadership battle, Mark Ruffalo accuses Schumer of having ‘entrenched loyalties’ to Israel",
-   "u": "https://www.jns.org/news/u-s-news/in-senate-leadership-battle-mark-ruffalo-accuses-schumer-of-having-entrenched-loyalties-to-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "In-person talk on Israel ‘weaponizing’ diseases appears to be back on at Tulane",
-   "u": "https://www.jns.org/news/u-s-news/in-person-talk-on-israel-weaponizing-diseases-appears-to-be-back-on-at-tulane",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Students for Justice in Palestine, represented by CAIR, refusing to cooperate with probe, Missouri AG says",
-   "u": "https://www.jns.org/news/u-s-news/students-for-justice-in-palestine-represented-by-cair-refusing-to-cooperate-with-probe-missouri-ag-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot’s plan could backfire",
-   "u": "https://www.jns.org/opinion/amit-segal/eisenkots-plan-could-backfire",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Trump’s Iran strategy is quickly running out of time",
-   "u": "https://www.jns.org/opinion/erfan-fard/trumps-iran-strategy-is-quickly-running-out-of-time",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Jeffries-backed Judea and Samaria sanctions a ‘welcome step,’ but Dems should go further, Mamdani says",
-   "u": "https://www.jns.org/news/u-s-news/jeffries-backed-judea-and-samaria-sanctions-a-welcome-step-but-dems-should-go-further-mamdani-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Houston man raised in Lebanon gets 15 years for helping produce ISIS propaganda",
-   "u": "https://www.jns.org/news/u-s-news/houston-man-raised-in-lebanon-gets-15-years-for-helping-produce-isis-propaganda",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "South African election results could bring gradual shift in Israel policy, analysts say",
-   "u": "https://www.jns.org/news/world/south-african-election-results-could-bring-gradual-shift-in-israel-policy-analysts-say",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Schumer, Van Hollen clash over Israel as Democrats vie for Senate leadership",
-   "u": "https://www.jns.org/news/u-s-news/schumer-van-hollen-clash-over-israel-as-democrats-vie-for-senate-leadership",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The International Court of Justice and the Oct. 7 genocide",
-   "u": "https://www.jns.org/opinion/column/benjamin-kerstein/the-international-court-of-justice-and-the-oct-7-genocide",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel advances 1,515 housing units in Samaria",
-   "u": "https://www.jns.org/news/israel-news/israel-advances-1-515-housing-units-in-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli DM says he resolved Palestinian waste-burning pollution in Judea and Samaria",
-   "u": "https://www.jns.org/news/israel-news/israeli-dm-says-he-resolved-palestinian-waste-burning-pollution-in-judea-and-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Arab student indicted over Temple Mount suicide bombing plot",
-   "u": "https://www.jns.org/news/israel-news/arab-student-indicted-over-temple-mount-suicide-bombing-plot-tied-to-two-other-accused-terrorists",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "Noah’s Ark researcher says wood samples found in Turkey align with Genesis flood timeline",
-   "u": "https://www.christianpost.com/news/noahs-ark-researcher-wood-samples-date-to-genesis-flood.html",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "COP31 ends without consensus as EU, Panama reject final draft",
-   "u": "https://www.dailysabah.com/turkiye/cop31-ends-without-consensus-as-eu-panama-reject-final-draft/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "KADEM summit in Istanbul challenges beauty standards imposed on women",
-   "u": "https://www.dailysabah.com/turkiye/kadem-summit-in-istanbul-challenges-beauty-standards-imposed-on-women/news",
-   "z": [
-    "ASIA_MINOR"
    ]
   }
  ],
