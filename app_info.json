@@ -5,7 +5,7 @@
    "sort": 10,
    "text": {
     "EN": {
-     "body": "Asah Dabar joins two Hebrew words. Asah means to do, to make, to carry out; dabar means word, both what God says and what that word brings about.\n\"Be doers of the word, and not hearers only, deceiving yourselves.\" (James 1:22)\nIn the Hebrew New Testament, \"doers of the word\" is written with these two words, asah and dabar. Someone who meditates on the Word they have read, and then does the Word they have meditated on: that is the walk this app wants to help. It gathers the Bible text, plain explanations, reflection questions and prayers, linked verses and reading plans in one place to help you read and meditate on Scripture every day. Used with the PC app, what you organize on the PC continues on your phone.",
+     "body": "Asah Dabar joins two Hebrew words. Asah means to do, to make, to carry out; dabar means word, both what God says and what that word brings about.\n\"Be doers of the word, and not hearers only, deceiving yourselves.\" (James 1:22)\nIn the Hebrew New Testament, \"doers of the word\" is written with these two words, asah and dabar. Someone who meditates on the Word they have read, and then does the Word they have meditated on: that is the walk this app wants to help. It gathers the Bible text, plain explanations, reflection questions and prayers, linked verses and reading plans in one place to help you read and meditate on Scripture every day. [[출시후:PC]]Used with the PC app, what you organize on the PC continues on your phone.[[/출시후]]",
      "link": "https://suhyw123-hub.github.io/",
      "title": "About Asah Dabar"
     },
@@ -42,7 +42,7 @@
      "title": "Website"
     },
     "KO": {
-     "body": "자세한 앱 안내와 새 소식은 홈페이지에서 볼 수 있습니다. \n앱과 PC를 사용하는 자세한 방법은 홈페이지의 영상에서 볼 수 있습니다.\n홈페이지 : [www.asahdabar.com](https://www.asahdabar.com)",
+     "body": "자세한 앱 안내와 새 소식은 홈페이지에서 볼 수 있습니다. \n앱을 사용하는 자세한 방법은 홈페이지의 영상에서 볼 수 있습니다.\n홈페이지 : [www.asahdabar.com](https://www.asahdabar.com)",
      "link": "https://suhyw123-hub.github.io/",
      "title": "홈페이지"
     }
@@ -69,14 +69,14 @@
    "sort": 40,
    "text": {
     "EN": {
-     "body": "· What we do not collect: the app does not collect your name, contact details, location, or IP address. Your notes, prayers, psalms, and AI chats stay on your phone and PC; we do not send them to our server.\n· Sent only with your consent: anonymous usage statistics (totals such as how often a screen was opened; groups of fewer than five people are hidden) and a crash report the app asks about after it closed unexpectedly.\n· Only when you write to us: the contact details and message you send with an inquiry are used only to answer you and are kept in the operator's Google Sheet. We delete them on request. Children under 14 should write together with a parent or guardian.\n· What goes elsewhere: when you use AI, your question goes straight to the AI company you chose; when you tap a shopping link, you go to that store. From then on that company's privacy policy applies. The app has no ad tracking or cookies.\n· Your rights: you can turn off usage statistics in Settings at any time.\n· Privacy inquiries: please use the contact in the \"Made by\" section.",
+     "body": "· What we do not collect: the app does not collect your name, contact details, location, or IP address. Your notes, prayers, psalms, and AI chats stay on your device; we do not send them to our server.\n· Sent only with your consent: anonymous usage statistics (totals such as how often a screen was opened; groups of fewer than five people are hidden) and a crash report the app asks about after it closed unexpectedly.\n· Only when you write to us: the contact details and message you send with an inquiry are used only to answer you and are kept in the operator's Google Sheet. We delete them on request. Children under 14 should write together with a parent or guardian.\n· What goes elsewhere: when you use AI, your question goes straight to the AI company you chose[[출시후:쇼핑]]; when you tap a shopping link, you go to that store[[/출시후]]. From then on that company's privacy policy applies. The app has no ad tracking or cookies.\n· Your rights: you can turn off usage statistics in Settings at any time.\n· Privacy inquiries: please use the contact in the \"Made by\" section.",
      "link": "https://suhyw123-hub.github.io/policy/#privacy",
      "title": "Privacy policy (summary)"
     },
     "KO": {
-     "body": "- 수집하지 않는 것\n  앱 사용자의 이름, 연락처, 위치, IP를 수집하지 않습니다. \n  사용자가 직접 작성한 글은 사용자의 폰과 PC 에만 저장하며, 이 앱을 관리하는 서버로는 보내지 않습니다.\n  쇼핑몰의 찜 목록, 교회 준비 · 여행 준비 목록도 사용자의 폰과 PC 에만 저장합니다.\n- 동의한 경우에만 보내는 것\n  사용자가 익명 이용통계(일정기간 화면을 오픈한 횟수 합계) 자료를 전송하기로 동의한 경우 수집합니다.\n  쇼핑몰 상품 검색창에 입력한 낱말은 익명 이용통계에 동의한 경우에만 정기적으로 한 번에 합계수치를 보냅니다. \n  이름, 기기 정보, 숫자가 4자리 이상이거나 이메일·주소처럼 보이는 낱말은 보내지 않습니다. \n  세 사람 이상이 검색한 낱말만 운영자에게 보내며 쇼핑몰에 상품을 등록하는 용도로 사용합니다.\n  생활 팁 화면의 AI 대화에서 AI 가 권한 물건이 쇼핑몰에 없으면, 익명 이용통계에 동의한 경우에만 그 팁의 번호와 물건 이름을 보냅니다.\n  대화 내용은 보내지 않으며, 쇼핑몰에 상품을 등록하는 용도로만 사용합니다.\n  사용자는 설정화면에서 이용통계 동의를 언제든지 해제 할 수 있습니다.\n  앱이 갑자기 닫혔을 때 관리자에게 오류보고하는 경우 오류 수정을 위하여 수집합니다. \n- 사용자가 직접 입력한 정보\n  사용자가 운영자에게 연락처와 문의사항을 입력한 경우에는 답장을 작성하기 위해서만 사용합니다. \n  사용자들이 자주 질문하는 것은 FAQ에 내용을 정리하여 반영될 수 있습니다.\n  생활 팁 화면의 [경험 나누기]로 보낸 글은 팁을 고치고 알리는 데에만 사용합니다.\n  보낸 글은 관리자가 검토한 뒤 그 팁 아래에 공개될 수 있으며, 공개할 때 누가 보냈는지는 표시하지 않습니다. 보내기 전에 이메일과 긴 숫자는 지웁니다.\n- 만 14세 미만 어린이는 보호자의 허락을 받고 보내 주세요.\n- 다른 곳으로 전송하는 것\n  AI 대화 기능에서는 사용자의 질문이 앱 서버를 통하지 않고 AI 회사에 전송됩니다.\n  쇼핑의 AI 도우미(선물 추천 · 교회 준비 · 여행 준비 · 도서)를 쓰면 선택한 조건, 적어 둔 준비물 목록, 책 이름이 질문과 함께 그 AI 회사로 전송됩니다.\n  쇼핑 링크를 누르면 그 쇼핑몰 화면을 오픈합니다. 그 이후에는 그 회사의 개인정보 처리방침을 따릅니다.\n  쇼핑 링크에는 어느 화면에서 눌렀는지 알려 주는 자리 표시(예: 쇼핑홈, 생활 팁)가 붙어 쇼핑몰에 전달될 수 있습니다. 사람이나 기기를 알 수 있는 정보는 넣지 않습니다.\n  여행 메뉴의 순례 소식을 누르면 그 소식을 낸 매체의 원문 화면으로 이동합니다.\n  앱에는 광고 추적이나 쿠키가 없습니다.\n  \"오늘의 암송\" 화면에서 음성인식 기능을 위하여 휴대폰 회사가 이용하는 음성회사에 전송됩니다. 사용자에게 별도의 비용은 발생하지 않습니다.\n- 앱 사용정보\n  사용자의 앱 사용정보는 쇼핑몰 제휴업체에게 전달하거나 공유하지 않습니다.\n  사용자마다 맞춤형 광고나 추천을 위하여 활용하지도 않습니다.\n  동의를 받고 익명으로 수집한 검색어 통계는 상품 등록을 위하여 사용되며 모든 사용자에게 똑같이 표시됩니다.\n  쇼핑몰의 상품링크는 운영자가 제휴한 쇼핑몰의 상품중에서 선별하여 표시합니다.",
+     "body": "- 수집하지 않는 것\n  앱 사용자의 이름, 연락처, 위치, IP를 수집하지 않습니다. \n  사용자가 직접 작성한 글은 사용자의 기기에만 저장하며, 이 앱을 관리하는 서버로는 보내지 않습니다.\n  쇼핑몰의 찜 목록, 교회 준비 · 여행 준비 목록도 사용자의 폰과 PC 에만 저장합니다. [[출시후:쇼핑]]\n- 동의한 경우에만 보내는 것\n  사용자가 익명 이용통계(일정기간 화면을 오픈한 횟수 합계) 자료를 전송하기로 동의한 경우 수집합니다.\n  쇼핑몰 상품 검색창에 입력한 낱말은 익명 이용통계에 동의한 경우에만 정기적으로 한 번에 합계수치를 보냅니다. [[출시후:쇼핑]] \n  이름, 기기 정보, 숫자가 4자리 이상이거나 이메일·주소처럼 보이는 낱말은 보내지 않습니다. [[출시후:쇼핑]] \n  세 사람 이상이 검색한 낱말만 운영자에게 보내며 쇼핑몰에 상품을 등록하는 용도로 사용합니다. [[출시후:쇼핑]]\n  생활 팁 화면의 AI 대화에서 AI 가 권한 물건이 쇼핑몰에 없으면, 익명 이용통계에 동의한 경우에만 그 팁의 번호와 물건 이름을 보냅니다. [[출시후:쇼핑]]\n  대화 내용은 보내지 않으며, 쇼핑몰에 상품을 등록하는 용도로만 사용합니다. [[출시후:쇼핑]]\n  사용자는 설정화면에서 이용통계 동의를 언제든지 해제 할 수 있습니다.\n  앱이 갑자기 닫혔을 때 관리자에게 오류보고하는 경우 오류 수정을 위하여 수집합니다. \n- 사용자가 직접 입력한 정보\n  사용자가 운영자에게 연락처와 문의사항을 입력한 경우에는 답장을 작성하기 위해서만 사용합니다. \n  사용자들이 자주 질문하는 것은 FAQ에 내용을 정리하여 반영될 수 있습니다.\n  생활 팁 화면의 [경험 나누기]로 보낸 글은 팁을 고치고 알리는 데에만 사용합니다. [[출시후:쇼핑]]\n  보낸 글은 관리자가 검토한 뒤 그 팁 아래에 공개될 수 있으며, 공개할 때 누가 보냈는지는 표시하지 않습니다. 보내기 전에 이메일과 긴 숫자는 지웁니다. [[출시후:쇼핑]]\n- 만 14세 미만 어린이는 보호자의 허락을 받고 보내 주세요.\n- 다른 곳으로 전송하는 것\n  AI 대화 기능에서는 사용자의 질문이 앱 서버를 통하지 않고 AI 회사에 전송됩니다.\n  쇼핑의 AI 도우미(선물 추천 · 교회 준비 · 여행 준비 · 도서)를 쓰면 선택한 조건, 적어 둔 준비물 목록, 책 이름이 질문과 함께 그 AI 회사로 전송됩니다. [[출시후:쇼핑]]\n  쇼핑 링크를 누르면 그 쇼핑몰 화면을 오픈합니다. 그 이후에는 그 회사의 개인정보 처리방침을 따릅니다. [[출시후:쇼핑]]\n  쇼핑 링크에는 어느 화면에서 눌렀는지 알려 주는 자리 표시(예: 쇼핑홈, 생활 팁)가 붙어 쇼핑몰에 전달될 수 있습니다. 사람이나 기기를 알 수 있는 정보는 넣지 않습니다. [[출시후:쇼핑]]\n  여행 메뉴의 순례 소식을 누르면 그 소식을 낸 매체의 원문 화면으로 이동합니다. [[출시후:쇼핑]]\n  앱에는 광고 추적이나 쿠키가 없습니다.\n  \"오늘의 암송\" 화면에서 음성인식 기능을 위하여 휴대폰 회사가 이용하는 음성회사에 전송됩니다. 사용자에게 별도의 비용은 발생하지 않습니다.\n- 앱 사용정보\n  사용자의 앱 사용정보는 다른 회사에 전달하거나 공유하지 않습니다.\n  사용자마다 맞춤형 광고나 추천을 위하여 활용하지도 않습니다.\n  동의를 받고 익명으로 수집한 검색어 통계는 상품 등록을 위하여 사용되며 모든 사용자에게 똑같이 표시됩니다. [[출시후:쇼핑]]\n  쇼핑몰의 상품링크는 운영자가 제휴한 쇼핑몰의 상품중에서 선별하여 표시합니다. [[출시후:쇼핑]]",
      "link": "https://suhyw123-hub.github.io/policy/#privacy",
-     "summary": "이름·연락처·위치·IP 를 모으지 않고, 노트·찜·준비 목록·AI 대화는 폰·PC 에만 저장합니다. 익명 이용통계·추천몰 검색어 통계·생활 팁 AI 대화에서 찾은 물건 이름·오류 보고는 동의한 경우에만 보내며, 설정에서 언제든 끌 수 있습니다.",
+     "summary": "이름·연락처·위치·IP 를 모으지 않고, 노트[[출시후:쇼핑]]·찜·준비 목록[[/출시후]]·AI 대화는 사용자 기기에만 저장합니다. 익명 이용통계[[출시후:쇼핑]]·추천몰 검색어 통계·생활 팁 AI 대화에서 찾은 물건 이름[[/출시후]]·오류 보고는 동의한 경우에만 보내며, 설정에서 언제든 끌 수 있습니다.",
      "title": "개인정보 처리방침(요약)"
     }
    }
@@ -86,12 +86,12 @@
    "sort": 50,
    "text": {
     "EN": {
-     "body": "· The app is free and was made to help you read, meditate on, and study the Bible.\n· It is a general app for ages 13 and up; it is not made for children.\n· Copying the app and its materials wholesale for redistribution, or reverse engineering the app to extract its materials, is not permitted. For copyright, see the \"Copyright\" section.\n· AI answers are for reference and may be wrong; check important matters against Scripture and the teaching of your church.\n· Affiliate information for shopping links is in the \"Affiliate links\" section.\n· Content and features may change to improve the app; important changes are announced.",
+     "body": "· The app is free and was made to help you read, meditate on, and study the Bible.\n· It is a general app for ages 13 and up; it is not made for children.\n· Copying the app and its materials wholesale for redistribution, or reverse engineering the app to extract its materials, is not permitted. For copyright, see the \"Copyright\" section.\n· AI answers are for reference and may be wrong; check important matters against Scripture and the teaching of your church.\n· Affiliate information for shopping links is in the \"Affiliate links\" section. [[출시후:쇼핑]]\n· Content and features may change to improve the app; important changes are announced.",
      "link": "https://suhyw123-hub.github.io/policy/#terms",
      "title": "Terms of use (summary)"
     },
     "KO": {
-     "body": "- 모든 사용자는 이 앱을 무료로 이용할 수 있습니다.\n- 이 앱은 만 13세 이상이 사용하는 일반 앱이며, 어린이를 대상으로 만든 앱이 아닙니다.\n- 앱 코드 또는 자료를 복제하여 배포하거나, 앱을 뜯어 고쳐 사용하는 행위(역공학)는 허락하지 않습니다. 저작권은 “저작권” 칸을 보세요.\n- AI 의 답은 참고 자료이며 틀릴 수 있습니다. 중요한 판단은 성경 본문과 교회의 가르침을 통해서 스스로 확인하세요.\n- 쇼핑몰 상품 링크의 제휴 안내는 “제휴 광고”에 표시되어 있습니다.\n- 앱을 더 개선하기 위해 내용과 기능이 바뀔 수 있으며, 중요한 변경은 “공지사항”에 알립니다.",
+     "body": "- 모든 사용자는 이 앱을 무료로 이용할 수 있습니다.\n- 이 앱은 만 13세 이상이 사용하는 일반 앱이며, 어린이를 대상으로 만든 앱이 아닙니다.\n- 앱 코드 또는 자료를 복제하여 배포하거나, 앱을 뜯어 고쳐 사용하는 행위(역공학)는 허락하지 않습니다. 저작권은 “저작권” 칸을 보세요.\n- AI 의 답은 참고 자료이며 틀릴 수 있습니다. 중요한 판단은 성경 본문과 교회의 가르침을 통해서 스스로 확인하세요.\n- 쇼핑몰 상품 링크의 제휴 안내는 “제휴 광고”에 표시되어 있습니다. [[출시후:쇼핑]]\n- 앱을 더 개선하기 위해 내용과 기능이 바뀔 수 있으며, 중요한 변경은 “공지사항”에 알립니다.",
      "link": "https://suhyw123-hub.github.io/policy/#terms",
      "summary": "무료 성경 묵상 앱이며, 만 13세 이상이 쓰는 일반 앱입니다. 앱과 자료를 통째로 복제해 배포하거나, 앱을 뜯어 고쳐(역공학) 자료를 꺼내 쓰는 것은 허락하지 않습니다.",
      "title": "이용약관(요약)"
@@ -142,7 +142,7 @@
      "title": "Using AI"
     },
     "KO": {
-     "body": "- 일반적인 사항\n  AI 의 답변은 틀리거나 부정확하거나 오탈자가 발생할 수 있습니다. \n  AI 회사에 따라, 모델에 따라 답변내용이 크게 다를 수 있습니다. \n- 작성자 표시\n  AI가 작성/번역한 글에는 “AI 작성”, “AI 번역” 표시가 붙습니다\n  AI가 작성하고 사람이 검토한 글에는 “AI 작성, 사람 검토”표시가 붙습니다.\n- API key 사용\n  AI와의 모든 대화는 사용자가 설정 화면에 저장한 AI 회사의 키를 이용하여 AI 회사에 바로 전달합니다. \n  AI 회사마다 이용 나이 제한이 있으므로(예: 구글 Gemini API 는 만 18세 이상) 그 회사의 약관을 따라 주세요. \n  이 앱의 운영자는 API Key를 전혀 보관하지 않고, 사용자의 휴대폰이나 PC의 보안 저장소에만 저장됩니다.\n  키가 외부에 유출되지 않도록 철저하게 관리하세요. \n  특히, 유료 API를 이용하는 경우 AI 회사의 계정관리 화면에서 지출 한도, 예산, 충전, 알림 등을 확인하세요.",
+     "body": "- 일반적인 사항\n  AI 의 답변은 틀리거나 부정확하거나 오탈자가 발생할 수 있습니다. \n  AI 회사에 따라, 모델에 따라 답변내용이 크게 다를 수 있습니다. \n- 작성자 표시\n  AI가 작성/번역한 글에는 “AI 작성”, “AI 번역” 표시가 붙습니다\n  AI가 작성하고 사람이 검토한 글에는 “AI 작성, 사람 검토”표시가 붙습니다.\n- API key 사용\n  AI와의 모든 대화는 사용자가 설정 화면에 저장한 AI 회사의 키를 이용하여 AI 회사에 바로 전달합니다. \n  AI 회사마다 이용 나이 제한이 있으므로(예: 구글 Gemini API 는 만 18세 이상) 그 회사의 약관을 따라 주세요. \n  이 앱의 운영자는 API Key를 전혀 보관하지 않고, 사용자 기기의 보안 저장소에만 저장됩니다.\n  키가 외부에 유출되지 않도록 철저하게 관리하세요. \n  특히, 유료 API를 이용하는 경우 AI 회사의 계정관리 화면에서 지출 한도, 예산, 충전, 알림 등을 확인하세요.",
      "link": "https://suhyw123-hub.github.io/policy/#ai",
      "summary": "AI 대화는 사용자가 저장한 자기 키로 AI 회사에 바로 전달되며, 운영자는 키를 받거나 보관하지 않습니다. AI 의 답은 틀릴 수 있으니 성경 본문으로 확인하세요.",
      "title": "AI 이용 안내"
@@ -166,5 +166,5 @@
    }
   }
  ],
- "ver": 189
+ "ver": 197
 }
