@@ -24,7 +24,7 @@
   },
   "GB": {
    "EG": {
-    "at": "2026-10-27",
+    "at": "2026-12-04",
     "lv": 3,
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/egypt"
@@ -42,7 +42,7 @@
     "u": "https://www.gov.uk/foreign-travel-advice/jordan"
    },
    "LB": {
-    "at": "2026-08-10",
+    "at": "2026-12-04",
     "lv": 3,
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
@@ -2145,6 +2145,292 @@
  "menus_of": "BR",
  "pnews": [
   {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "JA",
+   "s": "クリスチャントゥデイ",
+   "t": "聖書アプリ「ユーバージョン」、２０２６年に最も人気のあった「今年の聖句」発表",
+   "u": "https://www.christiantoday.co.jp/articles/36557/20261204/youversion-verse-of-the-year-2026.htm",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Einbruch in Rüstungsfirma: Aktivisten von „Palestine Action“ verurteilt",
+   "u": "https://www.israelnetz.com/einbruch-in-ruestungsfirma-aktivisten-von-palestine-action-verurteilt/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Israel: Hamas schließt für Propaganda absichtlich Abwasserkanäle",
+   "u": "https://www.israelnetz.com/israel-hamas-schliesst-fuer-propaganda-absichtlich-abwasserkanaele/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Sydney: Opfer vom Chanukka-Anschlag nach Jerusalem umgebetet",
+   "u": "https://www.israelnetz.com/sydney-opfer-vom-chanukka-anschlag-nach-jerusalem-umgebetet/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Terra Santa News 4/11/2026",
+   "u": "https://cmc-terrasanta.org/en/media/terra-santa-news/42003/terra-santa-news-4-11-2026",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "3 injured as sidewalk collapses in Türkiye's Kocaeli",
+   "u": "https://www.dailysabah.com/turkiye/3-injured-as-sidewalk-collapses-in-turkiyes-kocaeli/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Istanbul police seize over 2.2 tons of drugs in month",
+   "u": "https://www.dailysabah.com/turkiye/investigations/istanbul-police-seize-over-22-tons-of-drugs-in-month",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Cold, rainy weather to continue across Türkiye over weekend",
+   "u": "https://www.dailysabah.com/turkiye/cold-rainy-weather-to-continue-across-turkiye-over-weekend/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "UN disaster chief praises Türkiye’s leadership on climate resilience",
+   "u": "https://www.dailysabah.com/turkiye/un-disaster-chief-praises-turkiyes-leadership-on-climate-resilience/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Federal judge denies bid to revoke bond for one of anti-Israel ‘Michigan 12’ accused of evidence tampering",
+   "u": "https://www.jns.org/news/u-s-news/federal-judge-denies-bid-to-revoke-bond-for-one-of-anti-israel-michigan-12-accused-of-evidence-tampering",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Airing of anti-Israel television ad on ‘NBC’ sparks outrage",
+   "u": "https://www.jns.org/wire/the-focus-project/airing-of-anti-israel-tv-ad-sparks-outrage",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Family of Sbarro victim Malki Roth asks court for default judgment against convicted terrorist in Jordan",
+   "u": "https://www.jns.org/news/u-s-news/family-of-sbarro-victim-malki-roth-asks-court-for-default-judgment-against-convicted-terrorist-in-jordan",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel needs new leadership that will ‘bring everyone back together around peace,’ Jewish Dem congressman says",
+   "u": "https://www.jns.org/news/u-s-news/israel-needs-new-leadership-that-will-bring-everyone-back-together-around-peace-jewish-dem-congressman-says",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Is the anti-Israel tide among world governments finally turning?",
+   "u": "https://www.jns.org/opinion/column/ben-cohen/is-the-anti-israel-tide-among-world-governments-finally-turning",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "From Jerusalem to Argentina: KKL-JNF unveils historical photos of Chanukah",
+   "u": "https://www.jns.org/news/israel-news/from-jerusalem-to-argentina-kkl-jnf-unveils-historical-photos-of-chanukah",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "NGO Monitor marks 25 years as Gerald Steinberg passes the torch",
+   "u": "https://www.jns.org/news/israel-news/ngo-monitor-marks-25-years-as-gerald-steinberg-passes-the-torch",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel should solidify its new partnership with Montenegro",
+   "u": "https://www.jns.org/opinion/dov-maimon/israel-should-solidify-its-new-partnership-with-montenegro",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "LA 연합교회, ‘바벨에서 새 예루살렘까지’ 주제로 2026 수련회 개최",
+   "u": "https://www.christiandaily.co.kr/news/168556",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Cisjordanie : Les responsables des cultes en France disent leur \"consternation\"",
+   "u": "https://www.infochretienne.com/articles/cisjordanie-les-responsables-des-cultes-en-france-disent-leur-consternation/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Evangeliques.info",
+   "t": "Cisjordanie: trois lieux de culte chrétiens attaqués, Israël condamne et promet de réparer",
+   "u": "https://www.evangeliques.info/2026/12/04/eglise-taybeh-cisjordanie-attaques-colons/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Réforme",
+   "t": "Jordan Bardella cible la Cimade, loi sur la laïcité au Québec… L’actualité en bref",
+   "u": "https://www.reforme.net/actualites/jordan-bardella-cible-la-cimade-loi-sur-la-laicite-au-quebec-lactualite-en-bref/",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel",
+   "u": "https://religionnews.com/2026/12/04/eisenkot-and-netanyahu-trade-accusations-as-clock-ticks-on-forming-a-new-government-in-israel/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Torched Palestinian church rejects Israeli funds after settler attack: 'We refuse to be anyone's puppet'",
+   "u": "https://www.christianpost.com/news/church-in-west-bank-rejects-israeli-funding-after-settler-attacks.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "home-/-all-rss",
+   "t": "When churches burn in the West Bank, the global Church cannot look away",
+   "u": "https://www.premierchristianity.com/opinion/when-churches-burn-in-the-west-bank-the-global-church-cannot-look-away/22664.article",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors",
+   "u": "https://religionnews.com/2026/12/03/vatican-finds-exploding-caseload-of-nuns-and-friars-in-religious-orders-abused-by-superiors/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+   "u": "https://religionnews.com/2026/12/03/pope-condemns-israeli-settler-attacks-on-west-bank-churches-as-racist-and-anti-christian/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
    "d": "2026-12-03",
    "k": "ARCH",
    "l": "DE",
@@ -4057,292 +4343,6 @@
    "s": "Israelnetz",
    "t": "Herzog ehrt Einwanderer",
    "u": "https://www.israelnetz.com/herzog-ehrt-einwanderer/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Nach Verzögerung: Israel will Reparatur von Kläranlagen im Gazastreifen voranbringen",
-   "u": "https://www.israelnetz.com/nach-verzoegerung-israel-will-reparatur-von-klaeranlagen-im-gazastreifen-voranbringen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "76 US pilgrims in the Holy Land with Nativity Pilgrimage",
-   "u": "https://cmc-terrasanta.org/en/media/news/41897/76-us-pilgrims-in-the-holy-land-with-nativity-pilgrimage",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye mourns 5 soldiers killed in military helicopter crash",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-mourns-5-soldiers-killed-in-military-helicopter-crash/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul prosecutors target celebrities in expanding drug probe",
-   "u": "https://www.dailysabah.com/turkiye/investigations/istanbul-prosecutors-target-celebrities-in-expanding-drug-probe",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Report urges Türkiye to keep gifted young talent at home",
-   "u": "https://www.dailysabah.com/turkiye/education/report-urges-turkiye-to-keep-gifted-young-talent-at-home",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Don’t drag Israel into the NVIDIA and Jensen Huang scandal",
-   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/dont-drag-israel-into-the-nvidia-and-jensen-huang-scandal",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "UAE joins task force meeting on combating Jew-hatred at United Nations",
-   "u": "https://www.jns.org/news/world/uae-joins-task-force-meeting-on-combating-jew-hatred-at-united-nations",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "They owe Netanyahu an apology",
-   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/they-owe-netanyahu-an-apology",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The International Court of Justice just redefined ‘genocide’",
-   "u": "https://www.jns.org/opinion/rabbi-yaakov-menken/the-international-court-of-justice-just-redefined-genocide",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Connecticut Dem rep DeLauro seems to blame Israel more than Hamas for ‘failing’ Gazan families",
-   "u": "https://www.jns.org/news/u-s-news/connecticut-dem-rep-delauro-seems-to-blame-israel-more-than-hamas-for-failing-gazan-families",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "PA governor: The Oslo Accords are temporary, like Muhammad’s Treaty of al-Hudaybiya",
-   "u": "https://www.jns.org/news/israel-news/pa-governor-the-oslo-accords-are-temporary-like-muhammads-treaty-of-al-hudaybiya",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Protest at Brooklyn kosher deli could boost turnout at Israeli real estate event, broker says",
-   "u": "https://www.jns.org/news/u-s-news/protest-at-brooklyn-kosher-deli-could-boost-turnout-at-israeli-real-estate-event-broker-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel slams UN over Iran’s committee seat following singer’s flogging",
-   "u": "https://www.jns.org/news/world/israel-slams-un-over-irans-committee-seat-following-singers-flogging",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "World Jewish Congress, European Commission hold interfaith leadership program in Rome",
-   "u": "https://www.jns.org/news/world/world-jewish-congress-european-commission-hold-interfaith-leadership-program-in-rome",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Herzog announces nine recipients of Israeli Presidential Medal of Honor",
-   "u": "https://www.jns.org/news/israel-news/herzog-announces-nine-recipients-of-israeli-presidential-medal-of-honor",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel facilitates departure of 320 Gazans via Kerem Shalom Crossing",
-   "u": "https://www.jns.org/news/israel-news/israel-facilitates-departure-of-320-gazans-via-kerem-shalom-crossing",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel slays Hamas's north Gaza security chief a day after killing his commander",
-   "u": "https://www.jns.org/news/israel-news/israel-slays-hamass-north-gaza-security-chief-a-day-after-killing-his-commander",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Ptolemaic Foundation Unearthed in Alexandria",
-   "u": "https://archaeology.org/news/2026/11/25/ptolemaic-foundation-unearthed-in-alexandria/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "이집트서 기독교 개종자 사형 위기… 美 의원 6명, 석방 촉구",
-   "u": "https://www.christiantoday.co.kr/news/378863",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "몰타서 ‘탈동성애 경험’ 나눴다가 3년간 형사재판 받은 기독교인",
-   "u": "https://www.christiantoday.co.kr/news/378866",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-11-25",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "How the construction, desecration and destruction of Jerusalem’s ancient temples shaped Judaism – and Hanukkah",
-   "u": "https://religionnews.com/2026/11/25/how-the-construction-desecration-and-destruction-of-jerusalems-ancient-temples-shaped-judaism-and-hanukkah/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Iranischer Roboter skandiert israelfeindlichen Slogan",
-   "u": "https://www.israelnetz.com/iranischer-roboter-skandiert-israelfeindlichen-slogan/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Ex-Mossad-Chef Barnea: Israel half, Anschlag auf Taylor-Swift-Konzert in Wien zu vereiteln",
-   "u": "https://www.israelnetz.com/ex-mossad-chef-barnea-israel-half-anschlag-auf-taylor-swift-konzert-in-wien-zu-vereiteln/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Militärisches Sperrgebiet: Sieben israelische Teenager bei illegalem Außenposten in Samaria festgenommen",
-   "u": "https://www.israelnetz.com/militaerisches-sperrgebiet-sieben-israelische-teenager-bei-illegalem-aussenposten-in-samaria-festgenommen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Westjordanland: Zwei von Israel gesuchte Hamas-Terroristen festgenommen",
-   "u": "https://www.israelnetz.com/westjordanland-zwei-von-israel-gesuchte-hamas-terroristen-festgenommen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-24",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Laying of the foundation stone of the Argentine church of the Good Shepherd at the Shepherds' Field",
-   "u": "https://cmc-terrasanta.org/en/media/custodia/41879/laying-of-the-foundation-stone-of-the-argentine-church-of-the-good-shepherd-at-the-shepherds'-field",
    "z": [
     "HOLY"
    ]
