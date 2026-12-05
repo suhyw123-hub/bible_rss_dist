@@ -1,17 +1,13 @@
 {
- "version": "2026.12.05.3",
- "date": "2026-12-05 18:10",
- "notes": "다운로드 화면을 트리 하나로(최신 · 업데이트 필요 · 자동업데이트) · 설정 ▸ 관리(용량 · 백업 · 앱 판) · 자료가 없는 화면에 다운로드 안내 · 처음 설정 = 언어 → 나라 → 다운로드 · 구절판 원어발음 · 본문 전체 · 주석 듣기 위로 · 언어 상자 표준화 · 알림 설정 정비",
+ "version": "2026.12.05.4",
+ "date": "2026-12-05 19:47",
+ "notes": "처음 실행 언어 선택 · 이용통계 동의 전문 · 회색 글자 또렷하게 · 다운로드 목록이 선택한 언어로 · 원어발음 구글 음성 · 연대표 세부 펼치기 · 기도 노트 탭 가운데",
  "pc": {
-  "version": "2026.12.05.3",
-  "file": "app_pc_2026.12.05.3_de07a028.zip",
-  "sha256": "de07a0283b5205057a91a4eabce27461d1c13a41e94a94c40b0479b00ad7343c",
-  "size": 34388853,
+  "version": "2026.12.05.4",
+  "file": "app_pc_2026.12.05.4_0dad876f.zip",
+  "sha256": "0dad876f59773cb19dbe30760c395b450fb5dfbe80513c9cc8a5b282bc062adf",
+  "size": 34390070,
   "areas": [
-   [
-    "UPD_A_UPDATE",
-    "자료 받기·업데이트"
-   ],
    [
     "UPD_A_ETC",
     "기타 개선"
@@ -19,64 +15,28 @@
   ]
  },
  "android": {
-  "version": "2026.12.05.3",
-  "code": 2026120503,
-  "file": "app_android_2026.12.05.3_1e7af79e.apk",
-  "sha256": "1e7af79e5823bd9c311682ea9071e16313846755366ad04ffc283f5d45beed09",
+  "version": "2026.12.05.4",
+  "code": 2026120504,
+  "file": "app_android_2026.12.05.4_6de91d33.apk",
+  "sha256": "6de91d333b0e67a8400e18c64454b1da92b2d20855e0027f84f04fd93dcd7e0e",
   "size": 36905848,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.05.3_1e7af79e.apk",
+  "url": "https://dist.asahdabar.com/app_android_2026.12.05.4_6de91d33.apk",
   "areas": [
-   [
-    "M_TAB_SHOP2",
-    "쇼핑"
-   ],
    [
     "M_TAB_AI",
     "AI 대화"
-   ],
-   [
-    "UPD_A_PSALM",
-    "나의 시편"
-   ],
-   [
-    "M_MEMO_TITLE",
-    "암송"
-   ],
-   [
-    "UPD_A_CARD",
-    "말씀카드"
-   ],
-   [
-    "UPD_A_TOPIC",
-    "때에 맞는 말씀"
    ],
    [
     "M_TAB_BIBLE",
     "성경"
    ],
    [
-    "M_TAB_PLAN",
-    "플랜"
-   ],
-   [
     "M_LIBRARY",
     "서재"
    ],
    [
-    "M_TAB_WORSHIP",
-    "유튜브"
-   ],
-   [
-    "M_TAB_LATEST",
-    "최신"
-   ],
-   [
     "M_EXPLORE",
     "둘러보기"
-   ],
-   [
-    "M_HOME_NOTICE",
-    "공지"
    ],
    [
     "M_TAB_HOME",
@@ -92,5 +52,5 @@
    ]
   ]
  },
- "sig": "ddc4a9f656af87610f2b00a59ddf521c720ee76f17f7c2bf2d3aa35875ba512318f86c162ac78cfc9efbdbf578d841d65c4a4e1f7df7c8418cbb5773d21e610d"
+ "sig": "2a0f76ab4f18603ef6d93c56b71dd48673b9fa9ed3aed59ee5505eff0d3607e635692b12d822a73de97ad2ba38af5c33f0e8e91eecc96cbcfb5b64c84105c207"
 }
