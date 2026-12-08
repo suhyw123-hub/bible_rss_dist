@@ -1,5 +1,5 @@
 {
- "latest": 31,
+ "latest": 32,
  "full": true,
  "releases": [
   {
@@ -817,6 +817,17 @@
    "version": 2,
    "bytes": null,
    "made_at": "2026-11-26 12:15"
+  },
+  {
+   "kind": "BOOK",
+   "key": "HAWTHORNE_SL",
+   "lang": "KO",
+   "variant": "TRANSLATED",
+   "note": "",
+   "title": "The Scarlet Letter",
+   "version": 1,
+   "bytes": 207194,
+   "made_at": "2026-12-07 17:04"
   },
   {
    "kind": "BOOK",
@@ -2112,9 +2123,9 @@
    "variant": "-",
    "note": "환경설정 양식(sys_pref_preset) 코어 표 추가",
    "title": "앱 기본 자료(연결·목록·껍데기)",
-   "version": 106,
+   "version": 107,
    "bytes": 10623966,
-   "made_at": "2026-12-02 00:08"
+   "made_at": "2026-12-02 21:59"
   },
   {
    "kind": "DESC",
@@ -2658,17 +2669,6 @@
   {
    "kind": "DICT",
    "key": "STUDY_NOTES",
-   "lang": "JA",
-   "variant": "-",
-   "note": "",
-   "title": "Bible Study Notes",
-   "version": 1,
-   "bytes": null,
-   "made_at": "2026-11-06 23:51"
-  },
-  {
-   "kind": "DICT",
-   "key": "STUDY_NOTES",
    "lang": "KO",
    "variant": "-",
    "note": "",
@@ -2870,7 +2870,7 @@
    "lang": "-",
    "variant": "-",
    "note": "",
-   "title": "영상 연결 — 승인된 영상 주소 132,709편과 그 연결",
+   "title": "영상 연결 — 승인된 영상 주소 132,611편과 그 연결",
    "version": 1,
    "bytes": 13512056,
    "made_at": "2026-11-03 08:08"
