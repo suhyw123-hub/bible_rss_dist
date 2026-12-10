@@ -7,7 +7,7 @@
     "nm": "Teilreisewarnung"
    },
    "LB": {
-    "at": "2026-10-29",
+    "at": "2026-12-09",
     "lv": 3,
     "nm": "Teilreisewarnung"
    },
@@ -3687,6 +3687,237 @@
  ],
  "pnews": [
   {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Jahresbilanz: „Reporter ohne Grenzen“ beschuldigt Israel",
+   "u": "https://www.israelnetz.com/jahresbilanz-reporter-ohne-grenzen-beschuldigt-israel/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Überschreitet Israel Grenzen?",
+   "u": "https://www.israelnetz.com/ueberschreitet-israel-grenzen/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Waffenschmuggel aus Jordanien: Bandenchef aus Beduinendorf im Negev zu 18 Jahren Haft verurteilt",
+   "u": "https://www.israelnetz.com/waffenschmuggel-aus-jordanien-bandenchef-aus-beduinendorf-im-negev-zu-18-jahren-haft-verurteilt/",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Freezing cold grips Türkiye as snow disrupts daily life",
+   "u": "https://www.dailysabah.com/turkiye/freezing-cold-grips-turkiye-as-snow-disrupts-daily-life/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Arab parties backing Eisenkot want Palestinian state on 'ruins' of Israel, Netanyahu says at Knesset rally",
+   "u": "https://www.jns.org/news/israel-news/arab-parties-backing-eisenkot-want-palestinian-state-on-ruins-of-israel-netanyahu-says-at-knesset-rally",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Where will AOC and the Democrats’ generational shift take America?",
+   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/where-will-aoc-and-the-democrats-generational-shift-take-america",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "‘Our soldiers are modern-day Maccabees,’ Akunis says at Israeli consulate Chanukah event in Manhattan",
+   "u": "https://www.jns.org/news/u-s-news/our-soldiers-are-modern-day-maccabees-akunis-says-at-israeli-consulate-chanukah-event-in-manhattan",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel Police, Shin bet nab Hamas terrorist in Judea",
+   "u": "https://www.jns.org/news/israel-news/israel-police-shin-bet-nab-hamas-terrorist-in-judea",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Palestinian man arrested for vandalizing Antwerp menorah",
+   "u": "https://www.jns.org/news/antisemitism/palestinian-man-arrested-for-vandalizing-antwerp-menorah",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Hard-right German party wins state premiership, raising alarm bells in Jewish, pro-Israel circles",
+   "u": "https://www.jns.org/news/world/hard-right-german-party-wins-state-premiership-raising-alarm-bells-in-jewish-pro-israel-circles",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "First mikvah to be built in Mount Ebal community in Samaria",
+   "u": "https://www.jns.org/news/israel-news/first-mikvah-to-be-built-in-mount-ebal-community-in-samaria",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Provisions aimed at deepening US-Israel defense ties dropped from House defense bill",
+   "u": "https://www.jns.org/news/u-s-news/provisions-aimed-at-deepening-us-israel-defense-ties-dropped-from-house-defense-bill",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli carriers fly more than half of passengers at Ben-Gurion Airport",
+   "u": "https://www.jns.org/news/israel-news/israeli-carriers-carrying-more-than-half-of-passengers-at-ben-gurion-airport",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christianity Daily",
+   "t": "Religious Freedom Advocates Seek Stronger US Intervention Against Christian Persecution in Three African Nations",
+   "u": "https://www.christianitydaily.com/news/religious-freedom-advocates-seek-stronger-us-intervention.html",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "WEA, 제네바 유엔 사무소장에 프랑스 종교 자유 전문가 낸시 르페브르 임명",
+   "u": "https://www.christiantoday.co.kr/news/379196",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "ARCH",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "2600년 전 고대 이집트 유물, 서울서예박물관서 공개",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467229",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "\"Discriminés car chrétiens\" : Plus de 200 croyants interdits de retour en Turquie",
+   "u": "https://www.infochretienne.com/articles/discrimines-car-chretiens-plus-de-200-croyants-interdits-de-retour-en-turquie/",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Headlines",
+   "t": "‘The Chosen’ Universe Expands as ‘Joseph of Egypt’ Gets a Prime Video Release Date",
+   "u": "https://www.crosswalk.com/headlines/contributors/michael-foust/the-chosen-universe-expands-as-joseph-of-egypt-gets-a-prime-video-release-date.html",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "For Israel’s new prime minister, a short to-do list",
+   "u": "https://religionnews.com/2026/12/08/for-israels-new-prime-minister-a-short-to-do-list/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+   "u": "https://religionnews.com/2026/12/08/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Alexandria Ocasio-Cortez announces Senate bid amid Chuck Schumer retirement: 'A new generation'",
+   "u": "https://www.christianpost.com/news/alexandria-ocasio-cortez-announces-us-senate-bid.html",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
    "d": "2026-12-08",
    "k": "OTHER",
    "l": "DE",
@@ -5652,237 +5883,6 @@
    "s": "Info Chrétienne Flux",
    "t": "Deux églises visées par des attaques de colons israéliens en Cisjordanie occupée",
    "u": "https://www.infochretienne.com/articles/deux-eglises-visees-par-des-attaques-de-colons-israeliens-en-cisjordanie-occupee/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "k": "OTHER",
-   "l": "JA",
-   "s": "クリスチャントゥデイ",
-   "t": "景教のルーツを探るトルコ・アナトリアへの旅（６）景教の源流シャンルウルファを訪ねて　川口一彦",
-   "u": "https://www.christiantoday.co.jp/articles/36545/20261201/keikyo-journey-to-turkey-anatolia-6.htm",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "러 화물선, 지난 11월 이집트 해역서 피격 후 침몰 정황",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=466879",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독교타임즈",
-   "t": "이스라엘 하늘길 넓어진다…내년 3월 엘알항공 첫 취항",
-   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60824",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독교타임즈",
-   "t": "[카이로스] 월동준비",
-   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60812",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
-   "u": "https://religionnews.com/2026/12/01/2-churches-and-a-monastery-attacked-in-the-west-bank-as-israeli-settler-violence-surges/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "Jordan Peterson shares health update, reveals ongoing pain but return to writing: ‘Still very ill’",
-   "u": "https://www.christianpost.com/news/jordan-peterson-shares-health-update-still-very-ill.html",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "On Greece’s most glamorous island, faith and tradition endure with a celebration of its women",
-   "u": "https://religionnews.com/2026/11/30/on-greeces-most-glamorous-island-faith-and-tradition-endure-with-a-celebration-of-its-women/",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Pope creates new Vatican initiative to coordinate church’s prison ministry in sign it’s a priority",
-   "u": "https://religionnews.com/2026/11/30/pope-creates-new-vatican-initiative-to-coordinate-churchs-prison-ministry-in-sign-its-a-priority/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "Deadly church attack prompts review of Jordan’s anti-terrorism laws",
-   "u": "https://www.christiantoday.com/news/deadly-church-attack-prompts-review-of-jordans-anti-terrorism-laws",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Universität Erfurt weist Kritik an Vortragsreihe zu Gaza zurück",
-   "u": "https://www.israelnetz.com/universitaet-erfurt-weist-kritik-an-vortragsreihe-zu-gaza-zurueck/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Westjordanland: Siedler greifen Korrespondenten von „Spiegel“ und „Handelsblatt“ an",
-   "u": "https://www.israelnetz.com/westjordanland-siedler-greifen-korrespondenten-von-spiegel-und-handelsblatt-an/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "„Iranische Verstöße gegen Menschenrechte wegen Israel an den Rand gedrängt“",
-   "u": "https://www.israelnetz.com/iranische-verstoesse-gegen-menschenrechte-wegen-israel-an-den-rand-gedraengt/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Angriff auf deutsche Journalisten im Westjordanland",
-   "u": "https://www.israelnetz.com/angriff-auf-deutsche-journalisten-im-westjordanland/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul's longest urban tunnel set to open in 2027",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbuls-longest-urban-tunnel-set-to-open-in-2027",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Missing Greek monk reunites with family after 4 months in Türkiye",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/missing-greek-monk-reunites-with-family-after-4-months-in-turkiye",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye provides home health care to 1.5M patients",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-provides-home-health-care-to-15m-patients/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Şırnak women preserve Türkiye’s traditional breadmaking culture",
-   "u": "https://www.dailysabah.com/turkiye/sirnak-women-preserve-turkiyes-traditional-breadmaking-culture/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul courthouse resolves 7,900 cases by mediation in 2026",
-   "u": "https://www.dailysabah.com/turkiye/istanbul-courthouse-resolves-7900-cases-by-mediation-in-2026/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "UN secretary-general race still undecided after 10 straw polls",
-   "u": "https://www.jns.org/news/world/un-secretary-general-race-still-undecided-after-10-straw-polls",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Anti-Zionist Chanukah gatherings are ‘lunacy,’ Reform rabbi says",
-   "u": "https://www.jns.org/feature/anti-zionist-chanukah-gatherings-are-lunacy-reform-rabbi-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Akunis decries Hamas flags at NYC Palestinian rally",
-   "u": "https://www.jns.org/news/u-s-news/akunis-decries-hamas-flags-at-nyc-palestinian-rally",
    "z": [
     "HOLY"
    ]
