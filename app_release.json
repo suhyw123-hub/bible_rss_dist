@@ -1,13 +1,45 @@
 {
- "version": "2026.12.10.1",
- "date": "2026-12-10 11:45",
- "notes": "글꼴 받기(Tt ▸ 글꼴 받기 · 언어별 무료 글꼴) · 성경·글 글꼴을 도서 · 노트에도 · 글꼴 라이선스 전문 · 필사본 표시 칸 정리 · 그린 카드 · 쓴 필사는 보기로 열고 [수정]으로 고침 · 필사 이동 막대 · 그림저널 마인드맵 다시 짬 · 키 없이 무료 AI 앱으로 묻기(복사 → AI 열기 → 받은 답 붙여넣기 → 저장)",
+ "version": "2026.12.14.9",
+ "date": "2026-12-14 14:09",
+ "notes": "성경 화면 — TTS · 내 녹음 아이콘 정리 · 검색 오른쪽 최근 구절(History) 단추",
  "pc": {
-  "version": "2026.12.05.4",
-  "file": "app_pc_2026.12.05.4_0dad876f.zip",
-  "sha256": "0dad876f59773cb19dbe30760c395b450fb5dfbe80513c9cc8a5b282bc062adf",
-  "size": 34390070,
+  "version": "2026.12.14.9",
+  "file": "app_pc_2026.12.14.9_e58e4d58.zip",
+  "sha256": "e58e4d588835bd2ea14c26524e002a13c56053cc7e2559efbaa3819665e6d4d1",
+  "size": 52898425,
   "areas": [
+   [
+    "UPD_A_AI",
+    "AI 도우미"
+   ],
+   [
+    "UPD_A_BOOK",
+    "도서·설교"
+   ],
+   [
+    "UPD_A_PLAN",
+    "묵상플랜"
+   ],
+   [
+    "UPD_A_LENS",
+    "렌즈묵상"
+   ],
+   [
+    "UPD_A_STUDY",
+    "연구 화면"
+   ],
+   [
+    "UPD_A_MAP",
+    "가계도·지도·구절 연결"
+   ],
+   [
+    "UPD_A_SETTINGS",
+    "설정·화면"
+   ],
+   [
+    "UPD_A_MAIN",
+    "기본 화면"
+   ],
    [
     "UPD_A_ETC",
     "기타 개선"
@@ -15,13 +47,17 @@
   ]
  },
  "android": {
-  "version": "2026.12.10.1",
-  "code": 2026121001,
-  "file": "app_android_2026.12.10.1_fd617b63.apk",
-  "sha256": "fd617b630669076c137a9de36884b48101439189d000dc5490a4dade2021f387",
-  "size": 39566031,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.10.1_fd617b63.apk",
+  "version": "2026.12.14.9",
+  "code": 2026121409,
+  "file": "app_android_2026.12.14.9_297cc475.apk",
+  "sha256": "297cc475995527f8d95eada5c223485f33c0a72d8d2f94e729b66e08d4f94c73",
+  "size": 48491718,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.14.9_297cc475.apk",
   "areas": [
+   [
+    "M_TAB_SHOP2",
+    "쇼핑"
+   ],
    [
     "M_TAB_AI",
     "AI 대화"
@@ -59,8 +95,24 @@
     "서재"
    ],
    [
+    "M_TAB_WORSHIP",
+    "유튜브"
+   ],
+   [
+    "M_TAB_LATEST",
+    "최신"
+   ],
+   [
+    "M_EXPLORE",
+    "둘러보기"
+   ],
+   [
     "UPD_A_SEARCH",
     "검색"
+   ],
+   [
+    "M_HOME_NOTICE",
+    "공지"
    ],
    [
     "M_TAB_HOME",
@@ -76,5 +128,5 @@
    ]
   ]
  },
- "sig": "82258047d6fd09694e4f529a0e0f19570f37c601f732e66c8975ae8ab023081254a95251a44a58fc215ad38caad875ad803c5a099494d4f796c1a36eb0266002"
+ "sig": "275e2b86eb0ec8de8eb55a862e4cf9a269b0938729264e8d9e39c9c1341575df74fc22b8d4d2798b0c4ee5cab42ad6f669a98f76e2405e8a8db34200bafd2e0a"
 }
