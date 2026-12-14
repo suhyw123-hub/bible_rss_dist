@@ -1,7 +1,7 @@
 {
- "version": "2026.12.14.9",
- "date": "2026-12-14 14:09",
- "notes": "성경 화면 — TTS · 내 녹음 아이콘 정리 · 검색 오른쪽 최근 구절(History) 단추",
+ "version": "2026.12.14.17",
+ "date": "2026-12-14 19:57",
+ "notes": "이용 한도 · 폰 바꿀 때 안내",
  "pc": {
   "version": "2026.12.14.9",
   "file": "app_pc_2026.12.14.9_e58e4d58.zip",
@@ -47,12 +47,12 @@
   ]
  },
  "android": {
-  "version": "2026.12.14.9",
-  "code": 2026121409,
-  "file": "app_android_2026.12.14.9_297cc475.apk",
-  "sha256": "297cc475995527f8d95eada5c223485f33c0a72d8d2f94e729b66e08d4f94c73",
-  "size": 48491718,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.14.9_297cc475.apk",
+  "version": "2026.12.14.17",
+  "code": 2026121417,
+  "file": "app_android_2026.12.14.17_3bc4863c.apk",
+  "sha256": "3bc4863ca0585e4520ffccbe5543621a91b4e6ab1bebfd17c720c145f59f2c79",
+  "size": 50273392,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.14.17_3bc4863c.apk",
   "areas": [
    [
     "M_TAB_SHOP2",
@@ -68,7 +68,7 @@
    ],
    [
     "M_PR_TITLE",
-    "기도 노트"
+    "향기로운 기도"
    ],
    [
     "M_MEMO_TITLE",
@@ -87,16 +87,8 @@
     "성경"
    ],
    [
-    "M_TAB_PLAN",
-    "플랜"
-   ],
-   [
     "M_LIBRARY",
     "서재"
-   ],
-   [
-    "M_TAB_WORSHIP",
-    "유튜브"
    ],
    [
     "M_TAB_LATEST",
@@ -105,10 +97,6 @@
    [
     "M_EXPLORE",
     "둘러보기"
-   ],
-   [
-    "UPD_A_SEARCH",
-    "검색"
    ],
    [
     "M_HOME_NOTICE",
@@ -128,5 +116,5 @@
    ]
   ]
  },
- "sig": "275e2b86eb0ec8de8eb55a862e4cf9a269b0938729264e8d9e39c9c1341575df74fc22b8d4d2798b0c4ee5cab42ad6f669a98f76e2405e8a8db34200bafd2e0a"
+ "sig": "f42a5c4451b30c258f530ff79324e8b522780caa0023cd483e486a13df5f25c29f5260ab82bb9b2bc6d1ae8b6b5ef4673273a0ea14b607b8c33357af4d25fc0b"
 }
