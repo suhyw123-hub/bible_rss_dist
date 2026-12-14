@@ -1,7 +1,7 @@
 {
- "version": "2026.12.14.26",
- "date": "2026-12-14 21:53",
- "notes": "모든 폰에서 기기 정보 옮기기 · Basic 책 · 이용 한도 화면",
+ "version": "2026.12.14.29",
+ "date": "2026-12-14 23:14",
+ "notes": "백업 — 폰에 저장 · 카톡에서 열면 바로 가져오기 · 기기 번호 늘 담기",
  "pc": {
   "version": "2026.12.14.9",
   "file": "app_pc_2026.12.14.9_e58e4d58.zip",
@@ -47,41 +47,13 @@
   ]
  },
  "android": {
-  "version": "2026.12.14.26",
-  "code": 2026121426,
-  "file": "app_android_2026.12.14.26_2238a015.apk",
-  "sha256": "2238a01560f38d18679820b94f0104ce195e30015d71252ef22af43c825f56ee",
-  "size": 50273848,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.14.26_2238a015.apk",
+  "version": "2026.12.14.29",
+  "code": 2026121429,
+  "file": "app_android_2026.12.14.29_33fcbd42.apk",
+  "sha256": "33fcbd42149a72ed6ddec66d96b53c31f10a6e8838093735cfea1277ca963515",
+  "size": 50273864,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.14.29_33fcbd42.apk",
   "areas": [
-   [
-    "M_TAB_AI",
-    "AI 대화"
-   ],
-   [
-    "UPD_A_PSALM",
-    "나의 시편"
-   ],
-   [
-    "M_PR_TITLE",
-    "향기로운 기도"
-   ],
-   [
-    "UPD_A_CARD",
-    "말씀카드"
-   ],
-   [
-    "M_TAB_BIBLE",
-    "성경"
-   ],
-   [
-    "M_LIBRARY",
-    "서재"
-   ],
-   [
-    "M_EXPLORE",
-    "둘러보기"
-   ],
    [
     "M_SETTINGS",
     "설정"
@@ -92,5 +64,5 @@
    ]
   ]
  },
- "sig": "87324bf22ae1ff0a6a9c6b9073f64112d83b516c5e10ab06627e15c62e4885c8824dedd3d586b30ee2cd72d9500e1231f14f779620eb3c406ef174fc8ebe910f"
+ "sig": "cdb40886597e1b1492fec44fc524c464d7bae3babbe06d0894b488c04f3e1b6974a84d9accb5a6e8ec6c178e4b6422a34fcf5ee70e8a4c4cb64fa7768d2b5509"
 }
