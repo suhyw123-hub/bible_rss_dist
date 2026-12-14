@@ -1,7 +1,7 @@
 {
- "version": "2026.12.15.3",
- "date": "2026-12-15 00:51",
- "notes": "이용 한도 통합(도서 · 설교 · 플랜 · 0 = 제한 없음) · 모든 책 보이기",
+ "version": "2026.12.15.4",
+ "date": "2026-12-15 01:19",
+ "notes": "모든 책 보이기 — 폰에 남은 옛 5권 설정을 읽지 않음",
  "pc": {
   "version": "2026.12.14.9",
   "file": "app_pc_2026.12.14.9_e58e4d58.zip",
@@ -47,25 +47,13 @@
   ]
  },
  "android": {
-  "version": "2026.12.15.3",
-  "code": 2026121503,
-  "file": "app_android_2026.12.15.3_8d16e91f.apk",
-  "sha256": "8d16e91f6f1b518d09a08cecd94caa09f0b19706c34cdb99b664142b173b491e",
+  "version": "2026.12.15.4",
+  "code": 2026121504,
+  "file": "app_android_2026.12.15.4_6f95a10d.apk",
+  "sha256": "6f95a10d2fdea6c34e2418133a73fe4f1054d7f38404d57f9c3143d0a8233c2e",
   "size": 50273864,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.15.3_8d16e91f.apk",
+  "url": "https://dist.asahdabar.com/app_android_2026.12.15.4_6f95a10d.apk",
   "areas": [
-   [
-    "M_TAB_SHOP2",
-    "쇼핑"
-   ],
-   [
-    "M_MEMO_TITLE",
-    "암송"
-   ],
-   [
-    "M_TAB_PLAN",
-    "플랜"
-   ],
    [
     "M_LIBRARY",
     "서재"
@@ -80,5 +68,5 @@
    ]
   ]
  },
- "sig": "86a87b97757b335b9f7965e259ca77324dcde128e334f47a57d9d3008989dab288ef8cb0a2f7d84a35daa0fb1d9d83f7bbf98d5aaad1457ff3b4c7b8c7ba4d08"
+ "sig": "e84fa34e0bde076cae94c41ad9ed3ed55f674ac0696f230f75038a16d9f94bc66a3883f7910a1e8909011374ac655c075825600c398b46a4073c6e7a91575104"
 }
