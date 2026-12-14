@@ -1819,6 +1819,149 @@
  "menus_of": "DE",
  "pnews": [
   {
+   "d": "2026-12-13",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Tourist trains take travelers across Türkiye’s landscapes",
+   "u": "https://www.dailysabah.com/turkiye/tourist-trains-take-travelers-across-turkiyes-landscapes/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Study finds Turkish youth value parenthood but seek readiness",
+   "u": "https://www.dailysabah.com/turkiye/study-finds-turkish-youth-value-parenthood-but-seek-readiness/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The ICJ will exonerate Israel, provided it follows its own reasoning",
+   "u": "https://www.jns.org/opinion/paul-schneider/the-icj-will-exonerate-israel-provided-it-follows-its-own-reasoning",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid's remarks on 'settler attacks' draw praise from Egyptian FM",
+   "u": "https://www.jns.org/news/world/lapids-remarks-on-settler-attacks-draw-praise-from-egyptian-fm",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Pennsylvania philanthropists establish Alan Dabrow Memorial Scholarship",
+   "u": "https://www.jns.org/wire/ Jewish-National-Fund-USA/pennsylvania-philanthropists-establish-alan-dabrow-memorial-scholarship",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lebanese Christian diaspora leaders visit Israel amid renewed U.S. peace push",
+   "u": "https://www.jns.org/news/israel-news/lebanese-christian-diaspora-leaders-visit-israel-amid-renewed-u-s-peace-push",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "In first address to world leaders as FM, Lapid rejects Palestinian state",
+   "u": "https://www.jns.org/news/israel-news/in-first-address-to-world-leaders-as-fm-lapid-rejects-palestinian-state",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Sa’ar warns against sacrificing Israel’s national interests to appease foreign leaders",
+   "u": "https://www.jns.org/news/israel-news/saar-warns-against-sacrificing-israels-national-interests-to-appease-foreign-leaders",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli FM Lapid: No Palestinian state 'in the coming years'",
+   "u": "https://www.jns.org/news/israel-news/israeli-fm-lapid-no-palestinian-state-in-the-coming-years",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "India-Middle East-Europe trade link to see 'significant progress' in coming years",
+   "u": "https://www.jns.org/news/israel-news/india-middle-east-europe-trade-link-to-see-significant-progress-in-coming-years",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel Tax Authority strike ends after disrupting border crossings",
+   "u": "https://www.jns.org/news/israel-news/israel-tax-authority-strike-ends-after-disrupting-border-crossings",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel’s new finance minister pledges economic shift, faces $55 billion defense budget",
+   "u": "https://www.jns.org/news/israel-news/israels-new-finance-minister-pledges-economic-shift-faces-55-billion-defense-budget",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "BiblePlaces Blog",
+   "t": "Weekend Roundup, Part 2",
+   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-324/",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
    "d": "2026-12-12",
    "k": "OTHER",
    "l": "DE",
@@ -3469,18 +3612,6 @@
    ]
   },
   {
-   "d": "2026-12-06",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 2",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-323/",
-   "z": [
-    "EGYPT",
-    "ASIA_MINOR"
-   ]
-  },
-  {
    "d": "2026-12-05",
    "k": "OTHER",
    "l": "EN",
@@ -3883,138 +4014,6 @@
    "s": "Israelnetz",
    "t": "Familie von Terror-Opfer erhält Zahlung von Palästinensischer Autonomiebehörde",
    "u": "https://www.israelnetz.com/familie-von-terror-opfer-erhaelt-zahlung-von-palaestinensischer-autonomiebehoerde/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Chanukka – Wunder des Lichts",
-   "u": "https://www.israelnetz.com/chanukka-wunder-des-lichts/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Bericht: Ägypten fordert von Israels Regierung „Verpflichtung zum Frieden“ als Bedingung für bessere Beziehungen",
-   "u": "https://www.israelnetz.com/bericht-aegypten-fordert-von-israels-neuer-regierung-verpflichtung-zum-frieden-als-bedingung-fuer-bessere-beziehungen/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "New attacks on the churches in the West Bank: a threat to peaceful coexistence",
-   "u": "https://cmc-terrasanta.org/en/media/news/41981/new-attacks-on-the-churches-in-the-west-bank:-a-threat-to-peaceful-coexistence",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The media war against Israel",
-   "u": "https://www.jns.org/opinion/column/melanie-phillips/the-media-war-against-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Pro-Israel House members tell Leiter they’re concerned about Judea, Samaria violence",
-   "u": "https://www.jns.org/news/u-s-news/pro-israel-house-members-tell-leiter-theyre-concerned-about-judea-samaria-violence",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "House Democrats' Israel focus to center on peace, two-state solution rather than ‘genocide,’ Congress members say",
-   "u": "https://www.jns.org/news/u-s-news/house-democrats-israel-focus-to-center-on-peace-two-state-solution-rather-than-genocide-congress-members-say",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Mamdani names outspoken critic of Israel first mayor’s office public artist in residence",
-   "u": "https://www.jns.org/news/u-s-news/mamdani-names-outspoken-critic-of-israel-first-mayors-office-public-artist-in-residence",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "UK court convicts members of Palestine Action for causing £1 million in damage at Israeli firm",
-   "u": "https://www.jns.org/news/world/uk-court-convicts-members-of-palestine-action-for-causing-1-million-in-damage-at-israeli-firm",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Bolivia has restored ties with Israel, but its past has not disappeared",
-   "u": "https://www.jns.org/opinion/david-adler/bolivia-has-restored-ties-with-israel-but-its-past-has-not-disappeared",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Kushner sues Simon & Schuster over book alleging Emirati ruler put $1 billion in secret Israel bank account for him",
-   "u": "https://www.jns.org/news/u-s-news/kushner-sues-simon-schuster-over-book-alleging-emirati-ruler-put-1-billion-in-secret-israel-bank-account-for-him",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The Andean nation that opened its doors to Europe’s Jews",
-   "u": "https://www.jns.org/opinion/michael-freund/the-andean-nation-that-opened-its-doors-to-europes-jews",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Le Pen says she would revoke French recognition of Palestinian state if elected",
-   "u": "https://www.jns.org/news/world/le-pen-says-she-would-revoke-french-recognition-of-palestinian-state-if-elected",
    "z": [
     "HOLY"
    ]
