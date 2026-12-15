@@ -1,7 +1,7 @@
 {
- "version": "2026.12.15.9",
- "date": "2026-12-15 21:58",
- "notes": "AI 단추 하나로 프롬프트 복사 · 그 AI 앱이 있으면 공유로 넘김",
+ "version": "2026.12.15.10",
+ "date": "2026-12-15 22:31",
+ "notes": "AI 단추 좌우 배치 · 앱 없으면 ChatGPT 바로 보내기 · 안내 문장",
  "pc": {
   "version": "2026.12.14.9",
   "file": "app_pc_2026.12.14.9_e58e4d58.zip",
@@ -47,42 +47,18 @@
   ]
  },
  "android": {
-  "version": "2026.12.15.9",
-  "code": 2026121509,
-  "file": "app_android_2026.12.15.9_1f0a0617.apk",
-  "sha256": "1f0a06173e53c96cdd19b638071b67e9f5eb99b67d013fd97839994640124563",
+  "version": "2026.12.15.10",
+  "code": 2026121510,
+  "file": "app_android_2026.12.15.10_e92b499a.apk",
+  "sha256": "e92b499a9a2779aa5317c35a500101d42168a16407c87d5d89cebf4e395f244d",
   "size": 47390280,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.15.9_1f0a0617.apk",
+  "url": "https://dist.asahdabar.com/app_android_2026.12.15.10_e92b499a.apk",
   "areas": [
-   [
-    "M_TAB_SHOP2",
-    "쇼핑"
-   ],
-   [
-    "M_TAB_AI",
-    "AI 대화"
-   ],
-   [
-    "M_TAB_BIBLE",
-    "성경"
-   ],
-   [
-    "M_TAB_PLAN",
-    "플랜"
-   ],
-   [
-    "M_LIBRARY",
-    "서재"
-   ],
-   [
-    "M_SETTINGS",
-    "설정"
-   ],
    [
     "UPD_A_ETC",
     "기타 개선"
    ]
   ]
  },
- "sig": "cca72404d8f1482a33cb64dcca07cdf526db1aa981c7cea49734fd7586234cb41da77758a66b13260060d864e9dd412005f2d415e227011b9555c8da43c90d0e"
+ "sig": "5f57211fc6d60311a15060384c73e5d11bc9512622a7f4a7b8cdfa83786a63a645c47e85b7adc9440c23339e5e4212f5317f78096af6136f529c0d1f18a60405"
 }
