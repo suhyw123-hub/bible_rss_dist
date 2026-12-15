@@ -1,7 +1,7 @@
 {
- "version": "2026.12.15.5",
- "date": "2026-12-15 11:25",
- "notes": "도서 읽어 주기 — 문장 단위로 따라가기 · 손으로 스크롤하면 멈춤",
+ "version": "2026.12.15.9",
+ "date": "2026-12-15 21:58",
+ "notes": "AI 단추 하나로 프롬프트 복사 · 그 AI 앱이 있으면 공유로 넘김",
  "pc": {
   "version": "2026.12.14.9",
   "file": "app_pc_2026.12.14.9_e58e4d58.zip",
@@ -47,20 +47,36 @@
   ]
  },
  "android": {
-  "version": "2026.12.15.5",
-  "code": 2026121505,
-  "file": "app_android_2026.12.15.5_81004ee6.apk",
-  "sha256": "81004ee6689833d4248fa3be4f26edabe528cf48a9cfd82a2d2cf287f6326a38",
-  "size": 50273864,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.15.5_81004ee6.apk",
+  "version": "2026.12.15.9",
+  "code": 2026121509,
+  "file": "app_android_2026.12.15.9_1f0a0617.apk",
+  "sha256": "1f0a06173e53c96cdd19b638071b67e9f5eb99b67d013fd97839994640124563",
+  "size": 47390280,
+  "url": "https://dist.asahdabar.com/app_android_2026.12.15.9_1f0a0617.apk",
   "areas": [
+   [
+    "M_TAB_SHOP2",
+    "쇼핑"
+   ],
+   [
+    "M_TAB_AI",
+    "AI 대화"
+   ],
    [
     "M_TAB_BIBLE",
     "성경"
    ],
    [
+    "M_TAB_PLAN",
+    "플랜"
+   ],
+   [
     "M_LIBRARY",
     "서재"
+   ],
+   [
+    "M_SETTINGS",
+    "설정"
    ],
    [
     "UPD_A_ETC",
@@ -68,5 +84,5 @@
    ]
   ]
  },
- "sig": "6fc326d0c113af0ce5c4c2013d584e0ae9142f94cddf6219f530bcaf5f9f3be6436d4813caff1d9f855f4e0c4d25841418a41bc0777bf9732b333a8c2adf4601"
+ "sig": "cca72404d8f1482a33cb64dcca07cdf526db1aa981c7cea49734fd7586234cb41da77758a66b13260060d864e9dd412005f2d415e227011b9555c8da43c90d0e"
 }
