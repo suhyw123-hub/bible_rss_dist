@@ -1,7 +1,7 @@
 {
- "version": "2026.12.15.4",
- "date": "2026-12-15 01:19",
- "notes": "모든 책 보이기 — 폰에 남은 옛 5권 설정을 읽지 않음",
+ "version": "2026.12.15.5",
+ "date": "2026-12-15 11:25",
+ "notes": "도서 읽어 주기 — 문장 단위로 따라가기 · 손으로 스크롤하면 멈춤",
  "pc": {
   "version": "2026.12.14.9",
   "file": "app_pc_2026.12.14.9_e58e4d58.zip",
@@ -47,20 +47,20 @@
   ]
  },
  "android": {
-  "version": "2026.12.15.4",
-  "code": 2026121504,
-  "file": "app_android_2026.12.15.4_6f95a10d.apk",
-  "sha256": "6f95a10d2fdea6c34e2418133a73fe4f1054d7f38404d57f9c3143d0a8233c2e",
+  "version": "2026.12.15.5",
+  "code": 2026121505,
+  "file": "app_android_2026.12.15.5_81004ee6.apk",
+  "sha256": "81004ee6689833d4248fa3be4f26edabe528cf48a9cfd82a2d2cf287f6326a38",
   "size": 50273864,
-  "url": "https://dist.asahdabar.com/app_android_2026.12.15.4_6f95a10d.apk",
+  "url": "https://dist.asahdabar.com/app_android_2026.12.15.5_81004ee6.apk",
   "areas": [
+   [
+    "M_TAB_BIBLE",
+    "성경"
+   ],
    [
     "M_LIBRARY",
     "서재"
-   ],
-   [
-    "M_SETTINGS",
-    "설정"
    ],
    [
     "UPD_A_ETC",
@@ -68,5 +68,5 @@
    ]
   ]
  },
- "sig": "e84fa34e0bde076cae94c41ad9ed3ed55f674ac0696f230f75038a16d9f94bc66a3883f7910a1e8909011374ac655c075825600c398b46a4073c6e7a91575104"
+ "sig": "6fc326d0c113af0ce5c4c2013d584e0ae9142f94cddf6219f530bcaf5f9f3be6436d4813caff1d9f855f4e0c4d25841418a41bc0777bf9732b333a8c2adf4601"
 }
