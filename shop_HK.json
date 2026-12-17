@@ -12,7 +12,7 @@
     "nm": "Teilreisewarnung"
    },
    "PS": {
-    "at": "2026-12-11",
+    "at": "2026-12-15",
     "lv": 4,
     "nm": "Reisewarnung"
    },
@@ -42,7 +42,7 @@
     "u": "https://www.gov.uk/foreign-travel-advice/jordan"
    },
    "LB": {
-    "at": "2026-12-08",
+    "at": "2026-12-15",
     "lv": 3,
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
@@ -469,368 +469,113 @@
    "code": "GIFT_CARD",
    "kind": "GIFT",
    "names": {
-    "AR": "بطاقات الهدايا",
-    "DE": "Geschenkkarten",
-    "EN": "Gift",
-    "ES": "Tarjetas regalo",
-    "FR": "Cartes cadeaux",
-    "JA": "ギフトカード",
-    "KO": "기프트",
-    "PT": "Cartões-presente",
-    "RU": "Подарочные карты",
-    "ZH": "礼品卡",
-    "ZHT": "禮品卡"
+    "EN": "Gift cards",
+    "KO": "기프트카드"
    },
-   "shorts": {
-    "AR": "هدايا",
-    "DE": "Geschenke",
-    "EN": "Gifts",
-    "ES": "Regalos",
-    "FR": "Cadeaux",
-    "JA": "ギフト",
-    "KO": "기프트",
-    "PT": "Presentes",
-    "RU": "Подарки",
-    "ZH": "礼品",
-    "ZHT": "禮品"
-   },
+   "shorts": {},
    "sort": 10
   },
   {
    "code": "CHURCH_WORSHIP",
    "kind": "CHURCH",
    "names": {
-    "AR": "مستلزمات الكنيسة والعبادة",
-    "DE": "Kirche & Gottesdienst",
     "EN": "Church & worship",
-    "ES": "Iglesia y culto",
-    "FR": "Église et culte",
-    "JA": "教会・礼拝用品",
-    "KO": "교회·예배 용품",
-    "PT": "Igreja e culto",
-    "RU": "Церковь и богослужение",
-    "ZH": "教会·礼拜用品",
-    "ZHT": "教會·禮拜用品"
+    "KO": "교회·예배 용품"
    },
-   "shorts": {
-    "AR": "الكنيسة",
-    "DE": "Kirche",
-    "EN": "Church",
-    "ES": "Iglesia",
-    "FR": "Église",
-    "JA": "教会用品",
-    "KO": "교회용품",
-    "PT": "Igreja",
-    "RU": "Церковь",
-    "ZH": "教会用品",
-    "ZHT": "教會用品"
-   },
+   "shorts": {},
    "sort": 10
   },
   {
    "code": "FOOD",
    "kind": "GENERAL",
    "names": {
-    "AR": "الأغذية والمياه",
-    "DE": "Lebensmittel & Wasser",
     "EN": "Food & water",
-    "ES": "Alimentos y agua",
-    "FR": "Alimentation et eau",
-    "JA": "食品・飲料水",
-    "KO": "식품·생수",
-    "PT": "Alimentos e água",
-    "RU": "Продукты и вода",
-    "ZH": "食品·饮用水",
-    "ZHT": "食品·飲用水"
+    "KO": "식품·생수"
    },
-   "shorts": {
-    "AR": "طعام",
-    "DE": "Essen",
-    "EN": "Food",
-    "ES": "Comida",
-    "FR": "Aliments",
-    "JA": "食品",
-    "KO": "식품",
-    "PT": "Comida",
-    "RU": "Еда",
-    "ZH": "食品",
-    "ZHT": "食品"
-   },
+   "shorts": {},
    "sort": 10
   },
   {
    "code": "CHURCH_EVENT",
    "kind": "CHURCH",
    "names": {
-    "AR": "الفعاليات والإرساليات",
-    "DE": "Veranstaltungen & Mission",
     "EN": "Events & missions",
-    "ES": "Eventos y misiones",
-    "FR": "Événements et mission",
-    "JA": "行事・宣教用品",
-    "KO": "행사·선교 용품",
-    "PT": "Eventos e missões",
-    "RU": "Мероприятия и миссия",
-    "ZH": "活动·宣教用品",
-    "ZHT": "活動·宣教用品"
+    "KO": "행사·선교 용품"
    },
-   "shorts": {
-    "AR": "إرساليات",
-    "DE": "Mission",
-    "EN": "Missions",
-    "ES": "Misiones",
-    "FR": "Missions",
-    "JA": "行事・宣教",
-    "KO": "행사·선교",
-    "PT": "Missões",
-    "RU": "Миссия",
-    "ZH": "活动宣教",
-    "ZHT": "活動宣教"
-   },
+   "shorts": {},
    "sort": 20
   },
   {
    "code": "LIVING",
    "kind": "GENERAL",
    "names": {
-    "AR": "مستلزمات المنزل",
-    "DE": "Haushalt",
     "EN": "Household",
-    "ES": "Hogar",
-    "FR": "Maison",
-    "JA": "日用品",
-    "KO": "생활용품",
-    "PT": "Casa",
-    "RU": "Товары для дома",
-    "ZH": "生活用品",
-    "ZHT": "生活用品"
+    "KO": "생활용품"
    },
-   "shorts": {
-    "AR": "المنزل",
-    "DE": "Haushalt",
-    "EN": "Home",
-    "ES": "Hogar",
-    "FR": "Maison",
-    "JA": "生活",
-    "KO": "생활",
-    "PT": "Casa",
-    "RU": "Быт",
-    "ZH": "生活",
-    "ZHT": "生活"
-   },
+   "shorts": {},
    "sort": 20
   },
   {
    "code": "KITCHEN",
    "kind": "GENERAL",
    "names": {
-    "AR": "المطبخ",
-    "DE": "Küche",
     "EN": "Kitchen",
-    "ES": "Cocina",
-    "FR": "Cuisine",
-    "JA": "キッチン",
-    "KO": "주방",
-    "PT": "Cozinha",
-    "RU": "Кухня",
-    "ZH": "厨房",
-    "ZHT": "廚房"
+    "KO": "주방"
    },
-   "shorts": {
-    "AR": "المطبخ",
-    "DE": "Küche",
-    "EN": "Kitchen",
-    "ES": "Cocina",
-    "FR": "Cuisine",
-    "JA": "キッチン",
-    "KO": "주방",
-    "PT": "Cozinha",
-    "RU": "Кухня",
-    "ZH": "厨房",
-    "ZHT": "廚房"
-   },
+   "shorts": {},
    "sort": 30
   },
   {
    "code": "HEALTH",
    "kind": "GENERAL",
    "names": {
-    "AR": "الصحة والنظافة",
-    "DE": "Gesundheit & Hygiene",
     "EN": "Health & hygiene",
-    "ES": "Salud e higiene",
-    "FR": "Santé et hygiène",
-    "JA": "健康・衛生",
-    "KO": "건강·위생",
-    "PT": "Saúde e higiene",
-    "RU": "Здоровье и гигиена",
-    "ZH": "健康·卫生",
-    "ZHT": "健康·衛生"
+    "KO": "건강·위생"
    },
-   "shorts": {
-    "AR": "الصحة",
-    "DE": "Gesundheit",
-    "EN": "Health",
-    "ES": "Salud",
-    "FR": "Santé",
-    "JA": "健康",
-    "KO": "건강",
-    "PT": "Saúde",
-    "RU": "Здоровье",
-    "ZH": "健康",
-    "ZHT": "健康"
-   },
+   "shorts": {},
    "sort": 40
   },
   {
    "code": "BEAUTY",
    "kind": "GENERAL",
    "names": {
-    "AR": "الجمال والعناية",
-    "DE": "Schönheit & Pflege",
     "EN": "Beauty & body",
-    "ES": "Belleza y cuidado",
-    "FR": "Beauté et soins",
-    "JA": "ビューティー・ボディ",
-    "KO": "뷰티·바디",
-    "PT": "Beleza e cuidados",
-    "RU": "Красота и уход",
-    "ZH": "美妆·身体护理",
-    "ZHT": "美妝·身體護理"
+    "KO": "뷰티·바디"
    },
-   "shorts": {
-    "AR": "الجمال",
-    "DE": "Pflege",
-    "EN": "Beauty",
-    "ES": "Belleza",
-    "FR": "Beauté",
-    "JA": "美容",
-    "KO": "뷰티",
-    "PT": "Beleza",
-    "RU": "Красота",
-    "ZH": "美容",
-    "ZHT": "美容"
-   },
+   "shorts": {},
    "sort": 50
   },
   {
    "code": "KIDS",
    "kind": "GENERAL",
    "names": {
-    "AR": "الرضع والأطفال",
-    "DE": "Baby & Kinder",
     "EN": "Baby & kids",
-    "ES": "Bebés y niños",
-    "FR": "Bébé et enfants",
-    "JA": "ベビー・キッズ",
-    "KO": "유아·어린이",
-    "PT": "Bebês e crianças",
-    "RU": "Малыши и дети",
-    "ZH": "婴幼儿·儿童",
-    "ZHT": "嬰幼兒·兒童"
+    "KO": "유아·어린이"
    },
-   "shorts": {
-    "AR": "الأطفال",
-    "DE": "Kinder",
-    "EN": "Kids",
-    "ES": "Niños",
-    "FR": "Enfants",
-    "JA": "キッズ",
-    "KO": "유아",
-    "PT": "Crianças",
-    "RU": "Дети",
-    "ZH": "儿童",
-    "ZHT": "兒童"
-   },
+   "shorts": {},
    "sort": 60
   },
   {
    "code": "BOOKS",
    "kind": "GENERAL",
    "names": {
-    "AR": "القرطاسية والكتب",
-    "DE": "Schreibwaren & Bücher",
     "EN": "Stationery & books",
-    "ES": "Papelería y libros",
-    "FR": "Papeterie et livres",
-    "JA": "文具・書籍",
-    "KO": "문구·도서",
-    "PT": "Papelaria e livros",
-    "RU": "Канцтовары и книги",
-    "ZH": "文具·图书",
-    "ZHT": "文具·圖書"
+    "KO": "문구·도서"
    },
-   "shorts": {
-    "AR": "كتب",
-    "DE": "Bücher",
-    "EN": "Books",
-    "ES": "Libros",
-    "FR": "Livres",
-    "JA": "文具・本",
-    "KO": "문구·책",
-    "PT": "Livros",
-    "RU": "Книги",
-    "ZH": "文具图书",
-    "ZHT": "文具圖書"
-   },
+   "shorts": {},
    "sort": 70
   },
   {
    "code": "DIGITAL",
    "kind": "GENERAL",
    "names": {
-    "AR": "الإلكترونيات",
-    "DE": "Elektronik",
     "EN": "Electronics",
-    "ES": "Electrónica",
-    "FR": "Électronique",
-    "JA": "家電・デジタル",
-    "KO": "가전·디지털",
-    "PT": "Eletrônicos",
-    "RU": "Электроника",
-    "ZH": "家电·数码",
-    "ZHT": "家電·數位"
-   },
-   "shorts": {
-    "AR": "إلكترونيات",
-    "DE": "Technik",
-    "EN": "Tech",
-    "ES": "Tecnología",
-    "FR": "Tech",
-    "JA": "家電",
-    "KO": "가전",
-    "PT": "Tecnologia",
-    "RU": "Техника",
-    "ZH": "电器",
-    "ZHT": "電器"
-   },
-   "sort": 80
-  },
-  {
-   "code": "TRAVEL_GOODS",
-   "kind": "GENERAL",
-   "names": {
-    "EN": "Travel goods",
-    "KO": "여행용품"
+    "KO": "가전·디지털"
    },
    "shorts": {},
-   "sort": 95
-  },
-  {
-   "code": "TEST_TRAVEL",
-   "kind": "TRAVEL",
-   "names": {
-    "EN": "Pilgrimage & travel",
-    "KO": "순례·여행 프로그램"
-   },
-   "shorts": {
-    "EN": "Travel",
-    "KO": "여행"
-   },
-   "sort": 900
+   "sort": 80
   }
  ],
- "collect_q": true,
  "country": "HK",
  "ctx": {
   "items": [
@@ -1954,6 +1699,570 @@
  ],
  "menus_of": "*",
  "pnews": [
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "JA",
+   "s": "クリスチャントゥデイ",
+   "t": "ユダヤ人の王？ マタイ福音書２章１〜１２節 藤崎裕之",
+   "u": "https://www.christiantoday.co.jp/articles/36604/20261216/absurd-death-and-unknowable-light-105.htm",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Kallas: Gute Beziehungen sind beiden wichtig",
+   "u": "https://www.israelnetz.com/kallas-gute-beziehungen-sind-beiden-wichtig/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Ägypten soll Polizisten für Gaza ausbilden",
+   "u": "https://www.israelnetz.com/aegypten-soll-polizisten-fuer-gaza-ausbilden/",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Solidarity visit to the monastery of Saint Chariton after the vandal attack",
+   "u": "https://cmc-terrasanta.org/en/media/news/42106/solidarity-visit-to-the-monastery-of-saint-chariton-after-the-vandal-attack",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "From the heart of Jerusalem, we light hope!",
+   "u": "https://cmc-terrasanta.org/en/media/christmas/42101/from-the-heart-of-jerusalem,-we-light-hope",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Konya's cuisine draws visitors during Rumi commemorations in Türkiye",
+   "u": "https://www.dailysabah.com/turkiye/konyas-cuisine-draws-visitors-during-rumi-commemorations-in-turkiye/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Rain, wind drive down Istanbul's air pollution by 38%",
+   "u": "https://www.dailysabah.com/turkiye/istanbul/rain-wind-drive-down-istanbuls-air-pollution-by-38",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Istanbul proposes doubling cemetery fees in 2027",
+   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbul-proposes-doubling-cemetery-fees-in-2027",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Incoming House members who voted against Jeffries for speaker say they’ll back him, but remain anti-Israel",
+   "u": "https://www.jns.org/news/u-s-news/incoming-house-members-who-voted-against-jeffries-for-speaker-say-theyll-back-him-but-remain-anti-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "A unity government is still possible",
+   "u": "https://www.jns.org/opinion/column/mitchell-bard/a-unity-government-is-still-possible",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Nearly 100 mayors, municipal leaders share challenges, strategies in fight against Jew-hatred",
+   "u": "https://www.jns.org/news/u-s-news/nearly-100-mayors-municipal-leaders-share-challenges-strategies-in-fight-against-jew-hatred",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Economic recovery remains uneven in Israel’s northern border communities",
+   "u": "https://www.jns.org/news/israel-news/economic-recovery-remains-uneven-in-israels-northern-border-communities",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Sale of F-35s to Turkey 'all set to go,' says Trump",
+   "u": "https://www.jns.org/news/world/sale-of-f-35s-to-turkey-all-set-to-go-says-trump",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot denies Gaza police deal as Likud accuses him of surrendering to pressure",
+   "u": "https://www.jns.org/news/israel-news/eisenkot-denies-gaza-police-deal-as-likud-accuses-him-of-surrendering-to-pressure",
+   "z": [
+    "HOLY",
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Complex water system from First Temple period unearthed in Jerusalem",
+   "u": "https://www.jns.org/news/israel-news/complex-water-system-from-first-temple-period-unearthed-in-jerusalem",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Yesha Council head warns new government on building freeze",
+   "u": "https://www.jns.org/news/israel-news/yesha-council-head-warns-new-government-on-building-freeze",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Russian envoy raises property rights, protection of Russian Orthodox in talks with Israel",
+   "u": "https://www.jns.org/news/israel-news/russian-envoy-raises-property-rights-protection-of-russian-orthodox-in-talks-with-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot seeks review of Netanyahu family's security arrangements",
+   "u": "https://www.jns.org/news/israel-news/eisenkot-seeks-review-of-netanyahu-familys-security-arrangements",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Youth pastor added to US Marshals' 15 Most Wanted list for child sex abuse allegations",
+   "u": "https://www.christianpost.com/news/youth-pastor-added-to-us-marshals-15-most-wanted-list.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christianity Today",
+   "t": "Admiring Christ Is Not Following Him",
+   "u": "https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Submerged Bronze Age Harbor Town Mapped",
+   "u": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "베들레헴 마구간을 찾아가는 마음으로… 서울연회, 비전교회에 성탄의 기쁨을 전하다",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54229",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "이스라엘 \"北·이란, 미사일·제재 회피 등 군사 밀착 심화\"",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467581",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "이스라엘 신임 관광부 장관에 메라브 벤 아리 취임",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60896",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "\"Une paix juste\" : le secrétaire d’État du Vatican téléphone au président iranien",
+   "u": "https://www.infochretienne.com/articles/une-paix-juste-le-secretaire-detat-du-vatican-telephone-au-president-iranien/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Evangeliques.info",
+   "t": "Égypte: Saïd Abdelrazek, qui risque la peine capitale, dénonce l’utilisation de fausses preuves",
+   "u": "https://www.evangeliques.info/2026/12/15/proces-said-abdelrazek-verdict-persecution-egypte/",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Jerusalem: Präsident Herzog empfängt Delegation libanesischer Christen aus der Diaspora",
+   "u": "https://www.israelnetz.com/jerusalem-praesident-herzog-empfaengt-delegation-libanesischer-christen-aus-der-diaspora/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "ARCH",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Armee: Sanierung des Klosters abgeschlossen",
+   "u": "https://www.israelnetz.com/armee-sanierung-des-klosters-abgeschlossen/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Lapid bei Pressekonferenz mit EU-Außenbeauftragter Kallas in Jerusalem: Israel ist kein Apartheidstaat",
+   "u": "https://www.israelnetz.com/aussenminister-lapid-bei-pressekonferenz-mit-eu-aussenbeauftragter-kallas-in-jerusalem-israel-ist-kein-apartheidstaat/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Feuer in Jerusalemer Hochhaus: Zahlreiche Menschen evakuiert",
+   "u": "https://www.israelnetz.com/feuer-in-jerusalemer-hochhaus-zahlreiche-menschen-evakuiert/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Vatikan: Kardinal Parolin fordert iranischen Präsidenten Peseschkian in Telefonat zum Dialog auf",
+   "u": "https://www.israelnetz.com/vatikan-kardinal-parolin-fordert-iranischen-praesidenten-peseschkian-in-telefonat-zum-dialog-auf/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Sechs Jahre nach Normalisierung: Marokko entsendet Botschafterin Sineb Benthalia nach Israel",
+   "u": "https://www.israelnetz.com/sechs-jahre-nach-normalisierung-marokko-entsendet-botschafterin-sineb-benthalia-nach-israel/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "EuroLeague: Israelische Basketball-Teams können Heimspiele ab zweiter Januarhälfte wieder in Israel austragen",
+   "u": "https://www.israelnetz.com/beschluss-der-euroleague-israelische-basketball-teams-koennen-heimspiele-ab-zweiterjanuarhaelfte-wieder-in-israel-austragen/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "The Christians of the Holy Land: between challenges and hope",
+   "u": "https://cmc-terrasanta.org/en/media/news/42097/the-christians-of-the-holy-land:-between-challenges-and-hope",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "‘A very optimistic day,’ says lawyer suing Mamdani for records on Israel, Jew-hatred",
+   "u": "https://www.jns.org/news/u-s-news/a-very-optimistic-day-says-lawyer-suing-mamdani-for-records-on-israel-jew-hatred",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Beyond the celebrations: The multiple challenges facing Gadi Eisenkot",
+   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/beyond-the-celebrations-the-multiple-challenges-facing-gadi-eisenkot",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Trump calls Eisenkot 'a great warrior,' expects Iran talks at meeting next week",
+   "u": "https://www.jns.org/news/u-s-news/trump-calls-eisenkot-a-great-warrior-expects-iran-talks-at-meeting-next-week",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot’s moment of truth: From military victory to strategic transformation",
+   "u": "https://www.jns.org/opinion/erfan-fard/eisenkots-moment-of-truth-from-military-victory-to-strategic-transformation",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Hebron woman arrested for online incitement",
+   "u": "https://www.jns.org/news/israel-news/hebron-woman-arrested-for-online-incitement",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Turkey, the F-35 and the sale Washington will regret",
+   "u": "https://www.jns.org/opinion/daniel-winston/turkey-the-f-35-and-the-sale-washington-will-regret",
+   "z": [
+    "HOLY",
+    "ASIA_MINOR",
+    "GREECE"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli forces crack down on suspected Hamas supporters in large-scale Jerusalem operation",
+   "u": "https://www.jns.org/news/israel-news/israeli-forces-crack-down-on-suspected-hamas-supporters-in-large-scale-jerusalem-operation",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Turkey on ‘positive course’ to return to F-35 program",
+   "u": "https://www.jns.org/news/world/turkey-on-positive-course-to-return-to-f-35-program",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye uncovers $1.5B in illegal betting sweep, detains 1,000",
+   "u": "https://www.dailysabah.com/turkiye/investigations/turkiye-uncovers-15b-in-illegal-betting-sweep-detains-1000",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Istanbul warns residents as storm brings strong winds",
+   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbul-warns-residents-as-storm-brings-strong-winds",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye raises travel aid limit for students in 2027",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-raises-travel-aid-limit-for-students-in-2027/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye detains 31 over $103M fake citizenship scheme",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-detains-31-over-103m-fake-citizenship-scheme/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Local Governor’s Tomb Uncovered in Egypt",
+   "u": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "30년 이어온 ‘베들레헴 거리’… 성탄의 의미를 전하다",
+   "u": "https://www.christiandaily.co.kr/news/169257",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "성탄의 주인을 알리다…윤도현 ‘베들레헴 프로젝트’ 발표",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467476",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "[카이로스] 성탄의 자리에서 내일의 소망을",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60888",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Headlines",
+   "t": "5 Things to Know About Gadi Eisenkot, Israel’s New Prime Minister",
+   "u": "https://www.crosswalk.com/headlines/contributors/michael-foust/5-things-to-know-about-gadi-eisenkot-israels-new-prime-minister.html",
+   "z": [
+    "HOLY"
+   ]
+  },
   {
    "d": "2026-12-14",
    "k": "OTHER",
@@ -3590,567 +3899,6 @@
    "s": "JNS",
    "t": "‘Before State of Israel, Chanukah was Independence Day,’ National Library of Israel curator says",
    "u": "https://www.jns.org/feature/before-state-of-israel-chanukah-was-independence-day-national-library-of-israel-curator-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Nation-state law latest target of Eisenkot-led opposition",
-   "u": "https://www.jns.org/news/israel-news/nation-state-law-latest-target-of-eisenkot-led-opposition",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Smotrich to JNS: 'Working until the last moment' in Judea and Samaria",
-   "u": "https://www.jns.org/news/israel-news/smotrich-to-jns-working-until-the-last-moment-in-judea-and-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "European Parliament's Israel delegation chair welcomes Eisenkot announcement",
-   "u": "https://www.jns.org/news/israel-news/european-parliaments-israel-delegation-chair-welcomes-eisenkot-announcement",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Schumer hopes Netanyahu will be replaced",
-   "u": "https://www.jns.org/news/u-s-news/schumer-hopes-netanyahu-will-be-replaced",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "JNS",
-   "t": "1,700-year-old weight with menorah symbol found on eve of Chanukah",
-   "u": "https://www.jns.org/news/israel-news/1-700-year-old-weight-with-menorah-symbol-found-on-eve-of-chanukah",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Nate Buzz leads young professionals’ Israel advocacy seminar at Aish",
-   "u": "https://www.jns.org/wire/aish/nate-buzz-leads-40-young-professionals-in-israel-advocacy-seminar-at-aish",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Snowfall covers Istanbul districts as temperatures drop",
-   "u": "https://www.dailysabah.com/turkiye/snowfall-covers-istanbul-districts-as-temperatures-drop/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Newly discovered tulip raises Türkiye’s total to 64 species",
-   "u": "https://www.dailysabah.com/turkiye/newly-discovered-tulip-raises-turkiyes-total-to-64-species/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul ambulances respond to over 2M calls in 2026",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbul-ambulances-respond-to-over-2m-calls-in-2026",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye urges universities to end biometric attendance checks",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-urges-universities-to-end-biometric-attendance-checks/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye’s education spending approaches $60 billion in 2025",
-   "u": "https://www.dailysabah.com/turkiye/education/turkiyes-education-spending-approaches-60-billion-in-2025",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Welsh cathedral says anti-Israel Christmas carol protest ‘entirely unauthorized’",
-   "u": "https://www.jns.org/news/world/welsh-cathedral-says-anti-israel-christmas-carol-protest-entirely-unauthorized",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel’s Arrow 4 interceptor could usher in era of ‘more cooperation, partnership’ with United States, JINSA says",
-   "u": "https://www.jns.org/news/u-s-news/israels-arrow-4-interceptor-could-usher-in-era-of-more-cooperation-partnership-with-united-states-jinsa-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Christianity Daily",
-   "t": "Museum of the Bible Unveils 1,500-Year-Old Carving of Jesus as the Lamb of God",
-   "u": "https://www.christianitydaily.com/news/museum-of-the-bible-unveils-1500-year-old-carving-of-jesus.html",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "선한 사마리아인처럼, 마음껏 베풀고 사랑하는 크리스천",
-   "u": "https://www.christiantoday.co.kr/news/379097",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독일보 : Top News",
-   "t": "“카이로 선언 ‘한국 독립 조항’에 이승만 공헌도 인정해야”",
-   "u": "https://www.christiandaily.co.kr/news/168689",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 야권 아이젠코트, 새 정부 구성 완료 통보…네타냐후 실각 초읽기",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467078",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 反네타냐후 연정 초읽기…시한 자정 앞두고 랍비 회의 촉각",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467072",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "“카이로 선언 ‘한국 독립 조항’, 이승만의 대미 외교 공헌 정당하게 평가해야”",
-   "u": "https://www.christiantoday.co.kr/news/379120",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "아들 잃은 참모총장 출신, 이스라엘 새 총리 눈앞",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467108",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "튀르키예, 외국인 기독교 선교사 200명 이상 입국 금지… 유럽인권재판소서 심리",
-   "u": "https://www.christiantoday.co.kr/news/379138",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "k": "OTHER",
-   "l": "JA",
-   "s": "クリスチャントゥデイ",
-   "t": "死海写本や４２行聖書など展示　関西学院大学図書館が「貴重聖書展」、１１日に一般公開",
-   "u": "https://www.christiantoday.co.jp/articles/36564/20261207/kwansei-gakuin-university-library-rare-bible-exhibition.htm",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "PILGRIM",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Nahost-Reise: Deutscher Bundespräsident Steinmeier trifft israelischen Amtskollegen Herzog in Jerusalem",
-   "u": "https://www.israelnetz.com/nahost-reise-deutscher-bundespraesident-steinmeier-trifft-israelischen-amtskollegen-herzog-in-jerusalem/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Rumi commemorations draw international visitors to Türkiye",
-   "u": "https://www.dailysabah.com/turkiye/rumi-commemorations-draw-international-visitors-to-turkiye/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye strengthens digital literacy among people over 65",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-strengthens-digital-literacy-among-people-over-65/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Snow covers parts of Istanbul as temperatures approach freezing",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/snow-covers-parts-of-istanbul-as-temperatures-approach-freezing",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye strengthens avalanche protection at ski resorts",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-strengthens-avalanche-protection-at-ski-resorts/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye ranks 4th among world's most visited countries in 2025",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-ranks-4th-among-worlds-most-visited-countries-in-2025/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot’s dangerous gamble to oust Netanyahu",
-   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/eisenkots-dangerous-gamble-to-oust-netanyahu",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Smotrich: Eisenkot 'deliberately' chose minority government that 'relies on Israel's enemies'",
-   "u": "https://www.jns.org/news/israel-news/smotrich-eisenkot-deliberately-chose-minority-government-that-relies-on-israels-enemies",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel seeking international energy giants to invest in natural gas, energy minister says",
-   "u": "https://www.jns.org/news/israel-news/israel-seeking-international-energy-giants-to-invest-in-natural-gas-energy-minister-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel Police arrests six in pre-Chanukah crackdown on Palestinian infiltrators in Acre",
-   "u": "https://www.jns.org/news/israel-news/israel-police-arrests-six-in-pre-chanukah-crackdown-on-palestinian-infiltrators-in-acre",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Jerusalem Jewish Film Festival opens with tribute to Oscar-winning director",
-   "u": "https://www.jns.org/news/israel-news/jerusalem-jewish-film-festival-opens-with-tribute-to-oscar-winning-director",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel approves new municipal jurisdiction areas across Judea, Samaria",
-   "u": "https://www.jns.org/news/israel-news/israel-approves-new-municipal-jurisdiction-areas-across-judea-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Heavy rain, snow hit Israel after wettest season start in 35 years",
-   "u": "https://www.jns.org/news/israel-news/heavy-rain-snow-hit-israel-after-wettest-season-start-in-35-years",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Rome venue abruptly cancels Israeli author’s book launch event",
-   "u": "https://www.jns.org/news/world/rome-venue-abruptly-cancels-israeli-authors-book-launch-event",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "What Samson's failures reveal about the Christmas story",
-   "u": "https://www.christianpost.com/voices/what-samsons-failures-reveal-about-the-christmas-story.html",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-05",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "'We refuse to be anyone's puppet': West Bank priest rejects Israeli repair funds",
-   "u": "https://www.christiantoday.com/news/we-refuse-to-be-anyone-s-puppet-west-bank-priest-rejects-israeli-repair-funds",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-05",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye warns of heavy snow, stormy weather across several regions",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-warns-of-heavy-snow-stormy-weather-across-several-regions/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-05",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Trump names Waltz, US envoy to United Nations, new White House press secretary",
-   "u": "https://www.jns.org/news/u-s-news/trump-names-waltz-us-envoy-to-united-nations-new-white-house-press-secretary",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-05",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "France circulating resolution to keep UNIFIL in Lebanon",
-   "u": "https://www.jns.org/news/world/france-circulating-resolution-to-keep-unifil-in-lebanon",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-05",
-   "k": "PILGRIM",
-   "l": "KO",
-   "s": "당당뉴스 - 전체기사",
-   "t": "이스라엘 관광부, ‘글로벌 트래블 서밋 2026’ 개최… 25개국 관광업계 약 300명 참가",
-   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54119",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Chanukah means not bowing to idols and being prepared to stand alone",
-   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/chanukah-means-not-bowing-to-idols-and-being-prepared-to-stand-alone",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "Jesus-as-lamb carving unveiled ahead of Museum of the Bible's 'Dawn of Christianity' exhibit",
-   "u": "https://www.christianpost.com/news/museum-of-the-bible-unveils-ancient-jesus-as-lamb-carving.html",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Islamic-Era Bowls Bearing “Magic” Incantations Unearthed in Israel",
-   "u": "https://archaeology.org/news/2026/12/04/islamic-era-bowls-bearing-magic-incantations-unearthed-in-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Evangeliques.info",
-   "t": "Nancy Lefèvre nommée directrice du bureau de l’Alliance évangélique mondiale à Genève",
-   "u": "https://www.evangeliques.info/2026/12/04/nancy-lefevre-alliance-evangelique-mondiale-onu-geneve/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "OTHER",
-   "l": "JA",
-   "s": "クリスチャントゥデイ",
-   "t": "聖書アプリ「ユーバージョン」、２０２６年に最も人気のあった「今年の聖句」発表",
-   "u": "https://www.christiantoday.co.jp/articles/36557/20261204/youversion-verse-of-the-year-2026.htm",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Einbruch in Rüstungsfirma: Aktivisten von „Palestine Action“ verurteilt",
-   "u": "https://www.israelnetz.com/einbruch-in-ruestungsfirma-aktivisten-von-palestine-action-verurteilt/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Israel: Hamas schließt für Propaganda absichtlich Abwasserkanäle",
-   "u": "https://www.israelnetz.com/israel-hamas-schliesst-fuer-propaganda-absichtlich-abwasserkanaele/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Sydney: Opfer vom Chanukka-Anschlag nach Jerusalem umgebetet",
-   "u": "https://www.israelnetz.com/sydney-opfer-vom-chanukka-anschlag-nach-jerusalem-umgebetet/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Terra Santa News 4/11/2026",
-   "u": "https://cmc-terrasanta.org/en/media/terra-santa-news/42003/terra-santa-news-4-11-2026",
    "z": [
     "HOLY"
    ]
@@ -7261,5 +7009,5 @@
    }
   }
  ],
- "version": 75
+ "version": 0
 }
