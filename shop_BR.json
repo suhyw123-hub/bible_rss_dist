@@ -445,113 +445,368 @@
    "code": "GIFT_CARD",
    "kind": "GIFT",
    "names": {
-    "EN": "Gift cards",
-    "KO": "기프트카드"
+    "AR": "بطاقات الهدايا",
+    "DE": "Geschenkkarten",
+    "EN": "Gift",
+    "ES": "Tarjetas regalo",
+    "FR": "Cartes cadeaux",
+    "JA": "ギフトカード",
+    "KO": "기프트",
+    "PT": "Cartões-presente",
+    "RU": "Подарочные карты",
+    "ZH": "礼品卡",
+    "ZHT": "禮品卡"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "هدايا",
+    "DE": "Geschenke",
+    "EN": "Gifts",
+    "ES": "Regalos",
+    "FR": "Cadeaux",
+    "JA": "ギフト",
+    "KO": "기프트",
+    "PT": "Presentes",
+    "RU": "Подарки",
+    "ZH": "礼品",
+    "ZHT": "禮品"
+   },
    "sort": 10
   },
   {
    "code": "CHURCH_WORSHIP",
    "kind": "CHURCH",
    "names": {
+    "AR": "مستلزمات الكنيسة والعبادة",
+    "DE": "Kirche & Gottesdienst",
     "EN": "Church & worship",
-    "KO": "교회·예배 용품"
+    "ES": "Iglesia y culto",
+    "FR": "Église et culte",
+    "JA": "教会・礼拝用品",
+    "KO": "교회·예배 용품",
+    "PT": "Igreja e culto",
+    "RU": "Церковь и богослужение",
+    "ZH": "教会·礼拜用品",
+    "ZHT": "教會·禮拜用品"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "الكنيسة",
+    "DE": "Kirche",
+    "EN": "Church",
+    "ES": "Iglesia",
+    "FR": "Église",
+    "JA": "教会用品",
+    "KO": "교회용품",
+    "PT": "Igreja",
+    "RU": "Церковь",
+    "ZH": "教会用品",
+    "ZHT": "教會用品"
+   },
    "sort": 10
   },
   {
    "code": "FOOD",
    "kind": "GENERAL",
    "names": {
+    "AR": "الأغذية والمياه",
+    "DE": "Lebensmittel & Wasser",
     "EN": "Food & water",
-    "KO": "식품·생수"
+    "ES": "Alimentos y agua",
+    "FR": "Alimentation et eau",
+    "JA": "食品・飲料水",
+    "KO": "식품·생수",
+    "PT": "Alimentos e água",
+    "RU": "Продукты и вода",
+    "ZH": "食品·饮用水",
+    "ZHT": "食品·飲用水"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "طعام",
+    "DE": "Essen",
+    "EN": "Food",
+    "ES": "Comida",
+    "FR": "Aliments",
+    "JA": "食品",
+    "KO": "식품",
+    "PT": "Comida",
+    "RU": "Еда",
+    "ZH": "食品",
+    "ZHT": "食品"
+   },
    "sort": 10
   },
   {
    "code": "CHURCH_EVENT",
    "kind": "CHURCH",
    "names": {
+    "AR": "الفعاليات والإرساليات",
+    "DE": "Veranstaltungen & Mission",
     "EN": "Events & missions",
-    "KO": "행사·선교 용품"
+    "ES": "Eventos y misiones",
+    "FR": "Événements et mission",
+    "JA": "行事・宣教用品",
+    "KO": "행사·선교 용품",
+    "PT": "Eventos e missões",
+    "RU": "Мероприятия и миссия",
+    "ZH": "活动·宣教用品",
+    "ZHT": "活動·宣教用品"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "إرساليات",
+    "DE": "Mission",
+    "EN": "Missions",
+    "ES": "Misiones",
+    "FR": "Missions",
+    "JA": "行事・宣教",
+    "KO": "행사·선교",
+    "PT": "Missões",
+    "RU": "Миссия",
+    "ZH": "活动宣教",
+    "ZHT": "活動宣教"
+   },
    "sort": 20
   },
   {
    "code": "LIVING",
    "kind": "GENERAL",
    "names": {
+    "AR": "مستلزمات المنزل",
+    "DE": "Haushalt",
     "EN": "Household",
-    "KO": "생활용품"
+    "ES": "Hogar",
+    "FR": "Maison",
+    "JA": "日用品",
+    "KO": "생활용품",
+    "PT": "Casa",
+    "RU": "Товары для дома",
+    "ZH": "生活用品",
+    "ZHT": "生活用品"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "المنزل",
+    "DE": "Haushalt",
+    "EN": "Home",
+    "ES": "Hogar",
+    "FR": "Maison",
+    "JA": "生活",
+    "KO": "생활",
+    "PT": "Casa",
+    "RU": "Быт",
+    "ZH": "生活",
+    "ZHT": "生活"
+   },
    "sort": 20
   },
   {
    "code": "KITCHEN",
    "kind": "GENERAL",
    "names": {
+    "AR": "المطبخ",
+    "DE": "Küche",
     "EN": "Kitchen",
-    "KO": "주방"
+    "ES": "Cocina",
+    "FR": "Cuisine",
+    "JA": "キッチン",
+    "KO": "주방",
+    "PT": "Cozinha",
+    "RU": "Кухня",
+    "ZH": "厨房",
+    "ZHT": "廚房"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "المطبخ",
+    "DE": "Küche",
+    "EN": "Kitchen",
+    "ES": "Cocina",
+    "FR": "Cuisine",
+    "JA": "キッチン",
+    "KO": "주방",
+    "PT": "Cozinha",
+    "RU": "Кухня",
+    "ZH": "厨房",
+    "ZHT": "廚房"
+   },
    "sort": 30
   },
   {
    "code": "HEALTH",
    "kind": "GENERAL",
    "names": {
+    "AR": "الصحة والنظافة",
+    "DE": "Gesundheit & Hygiene",
     "EN": "Health & hygiene",
-    "KO": "건강·위생"
+    "ES": "Salud e higiene",
+    "FR": "Santé et hygiène",
+    "JA": "健康・衛生",
+    "KO": "건강·위생",
+    "PT": "Saúde e higiene",
+    "RU": "Здоровье и гигиена",
+    "ZH": "健康·卫生",
+    "ZHT": "健康·衛生"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "الصحة",
+    "DE": "Gesundheit",
+    "EN": "Health",
+    "ES": "Salud",
+    "FR": "Santé",
+    "JA": "健康",
+    "KO": "건강",
+    "PT": "Saúde",
+    "RU": "Здоровье",
+    "ZH": "健康",
+    "ZHT": "健康"
+   },
    "sort": 40
   },
   {
    "code": "BEAUTY",
    "kind": "GENERAL",
    "names": {
+    "AR": "الجمال والعناية",
+    "DE": "Schönheit & Pflege",
     "EN": "Beauty & body",
-    "KO": "뷰티·바디"
+    "ES": "Belleza y cuidado",
+    "FR": "Beauté et soins",
+    "JA": "ビューティー・ボディ",
+    "KO": "뷰티·바디",
+    "PT": "Beleza e cuidados",
+    "RU": "Красота и уход",
+    "ZH": "美妆·身体护理",
+    "ZHT": "美妝·身體護理"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "الجمال",
+    "DE": "Pflege",
+    "EN": "Beauty",
+    "ES": "Belleza",
+    "FR": "Beauté",
+    "JA": "美容",
+    "KO": "뷰티",
+    "PT": "Beleza",
+    "RU": "Красота",
+    "ZH": "美容",
+    "ZHT": "美容"
+   },
    "sort": 50
   },
   {
    "code": "KIDS",
    "kind": "GENERAL",
    "names": {
+    "AR": "الرضع والأطفال",
+    "DE": "Baby & Kinder",
     "EN": "Baby & kids",
-    "KO": "유아·어린이"
+    "ES": "Bebés y niños",
+    "FR": "Bébé et enfants",
+    "JA": "ベビー・キッズ",
+    "KO": "유아·어린이",
+    "PT": "Bebês e crianças",
+    "RU": "Малыши и дети",
+    "ZH": "婴幼儿·儿童",
+    "ZHT": "嬰幼兒·兒童"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "الأطفال",
+    "DE": "Kinder",
+    "EN": "Kids",
+    "ES": "Niños",
+    "FR": "Enfants",
+    "JA": "キッズ",
+    "KO": "유아",
+    "PT": "Crianças",
+    "RU": "Дети",
+    "ZH": "儿童",
+    "ZHT": "兒童"
+   },
    "sort": 60
   },
   {
    "code": "BOOKS",
    "kind": "GENERAL",
    "names": {
+    "AR": "القرطاسية والكتب",
+    "DE": "Schreibwaren & Bücher",
     "EN": "Stationery & books",
-    "KO": "문구·도서"
+    "ES": "Papelería y libros",
+    "FR": "Papeterie et livres",
+    "JA": "文具・書籍",
+    "KO": "문구·도서",
+    "PT": "Papelaria e livros",
+    "RU": "Канцтовары и книги",
+    "ZH": "文具·图书",
+    "ZHT": "文具·圖書"
    },
-   "shorts": {},
+   "shorts": {
+    "AR": "كتب",
+    "DE": "Bücher",
+    "EN": "Books",
+    "ES": "Libros",
+    "FR": "Livres",
+    "JA": "文具・本",
+    "KO": "문구·책",
+    "PT": "Livros",
+    "RU": "Книги",
+    "ZH": "文具图书",
+    "ZHT": "文具圖書"
+   },
    "sort": 70
   },
   {
    "code": "DIGITAL",
    "kind": "GENERAL",
    "names": {
+    "AR": "الإلكترونيات",
+    "DE": "Elektronik",
     "EN": "Electronics",
-    "KO": "가전·디지털"
+    "ES": "Electrónica",
+    "FR": "Électronique",
+    "JA": "家電・デジタル",
+    "KO": "가전·디지털",
+    "PT": "Eletrônicos",
+    "RU": "Электроника",
+    "ZH": "家电·数码",
+    "ZHT": "家電·數位"
+   },
+   "shorts": {
+    "AR": "إلكترونيات",
+    "DE": "Technik",
+    "EN": "Tech",
+    "ES": "Tecnología",
+    "FR": "Tech",
+    "JA": "家電",
+    "KO": "가전",
+    "PT": "Tecnologia",
+    "RU": "Техника",
+    "ZH": "电器",
+    "ZHT": "電器"
+   },
+   "sort": 80
+  },
+  {
+   "code": "TRAVEL_GOODS",
+   "kind": "GENERAL",
+   "names": {
+    "EN": "Travel goods",
+    "KO": "여행용품"
    },
    "shorts": {},
-   "sort": 80
+   "sort": 95
+  },
+  {
+   "code": "TEST_TRAVEL",
+   "kind": "TRAVEL",
+   "names": {
+    "EN": "Pilgrimage & travel",
+    "KO": "순례·여행 프로그램"
+   },
+   "shorts": {
+    "EN": "Travel",
+    "KO": "여행"
+   },
+   "sort": 900
   }
  ],
+ "collect_q": true,
  "country": "BR",
  "ctx": {
   "items": [
@@ -1867,18 +2122,18 @@
  },
  "menus": [
   {
-   "key": "goods",
+   "key": "books",
    "shown": true,
    "sort": 10
   },
   {
-   "key": "books",
-   "shown": true,
+   "key": "goods",
+   "shown": false,
    "sort": 20
   },
   {
    "key": "travel",
-   "shown": true,
+   "shown": false,
    "sort": 30
   },
   {
@@ -1887,8 +2142,129 @@
    "sort": 40
   }
  ],
- "menus_of": "*",
+ "menus_of": "BR",
  "pnews": [
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "전주안디옥교회, 9년째 성탄 사랑 나누는 \"별따라 가는 길\"",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467728",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "IDF raises alert level, boosts deployment in Judea and Samaria",
+   "u": "https://www.jns.org/news/israel-news/idf-raises-alert-level-boosts-deployment-in-judea-and-samaria",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Undercover police arrest 12 wanted Palestinians in Samaria",
+   "u": "https://www.jns.org/news/israel-news/undercover-police-arrest-12-wanted-palestinians-in-samaria",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Security minister pledges to protect right to protest, but says won’t allow ‘terror’ on Israel’s streets",
+   "u": "https://www.jns.org/news/israel-news/security-minister-pledges-to-protect-right-to-protest-but-says-wont-allow-terror-on-israels-streets",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli forces strike Palestinian suspects in northern Gaza",
+   "u": "https://www.jns.org/news/israel-news/israeli-forces-strike-palestinian-suspects-in-northern-gaza",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "UN votes in favor of phased withdrawal of UNIFIL from Lebanon",
+   "u": "https://www.jns.org/news/world/un-votes-in-favor-of-phased-withdrawal-of-unifil-from-lebanon",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Washington pushes forward $7 billion arms sales to Israel before Eisenkot visit",
+   "u": "https://www.jns.org/news/u-s-news/washington-pushes-forward-7-billion-arms-sales-to-israel-before-eisenkot-visit",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "BiblePlaces Blog",
+   "t": "Weekend Roundup, Part 1",
+   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-1-320/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "French Citizen Repatriates Family Antiquities Collection to Greece",
+   "u": "https://archaeology.org/news/2026/12/18/french-citizen-repatriates-family-antiquities-collection-to-greece/",
+   "z": [
+    "GREECE"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Pope in call with Israel president raises humanitarian crisis in Gaza, settler violence in West Bank",
+   "u": "https://religionnews.com/2026/12/18/pope-in-call-with-israel-president-raises-humanitarian-crisis-in-gaza-settler-violence-in-west-bank/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "세계성시화운동본부, 카르니 싸기 주한 이스라엘 대사 면담",
+   "u": "https://www.christiantoday.co.kr/news/379436",
+   "z": [
+    "HOLY"
+   ]
+  },
   {
    "d": "2026-12-18",
    "k": "OTHER",
@@ -2228,6 +2604,17 @@
    "s": "데일리굿뉴스",
    "t": "이스라엘 새 정부, 서안 정착촌 3천 가구 건설 승인…국제사회 우려 고조",
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=467656",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "The story of the other Bethlehem",
+   "u": "https://www.christiantoday.com/news/the-story-of-the-other-bethlehem",
    "z": [
     "HOLY"
    ]
@@ -3624,17 +4011,6 @@
    ]
   },
   {
-   "d": "2026-12-12",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 1",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-1-319/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
    "d": "2026-12-11",
    "k": "OTHER",
    "l": "EN",
@@ -3971,127 +4347,6 @@
    "s": "Israelnetz",
    "t": "Terrorverdächtiger nach Angriff auf Soldaten erschossen",
    "u": "https://www.israelnetz.com/terrorverdaechtiger-nach-angriff-auf-soldaten-erschossen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "UNRWA-Generalkommissar: Vier Unterkünfte in Gaza waren wegen Hamas zeitweise geschlossen",
-   "u": "https://www.israelnetz.com/unrwa-generalkommissar-vier-unterkuenfte-in-gaza-waren-wegen-hamas-zeitweise-geschlossen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Anschlagspläne gegen israelische Ziele: Palästinensischer Hamas-Terrorist auf Zypern zu fünf Jahren Haft verurteilt",
-   "u": "https://www.israelnetz.com/anschlagsplaene-gegen-israelische-ziele-palaestinensischer-hamas-terrorist-auf-zypern-zu-fuenf-jahren-haft-verurteilt/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Nazareth: it is Christmas at the San Francesco Rest Home",
-   "u": "https://cmc-terrasanta.org/en/media/christmas/42065/nazareth:-it-is-christmas-at-the-san-francesco-rest-home",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye records 783,000 Syrian returns since December 2024",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-records-783000-syrian-returns-since-december-2024/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul dam levels rise to 74% after recent heavy rainfall",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbul-dam-levels-rise-to-74-after-recent-heavy-rainfall",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Turkish university leads discovery of hidden volcanic belt in Iran",
-   "u": "https://www.dailysabah.com/turkiye/turkish-university-leads-discovery-of-hidden-volcanic-belt-in-iran/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "ICEJ hosts reception at King David Hotel honoring Jerusalem’s global diplomats",
-   "u": "https://www.jns.org/wire/icej/icej-hosts-reception-at-king-david-hotel-honoring-jerusalems-global-diplomats",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Two visions of Israel, but only one faces reality",
-   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/two-visions-of-israel-but-only-one-faces-reality",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "‘The night started with light’: AJC welcomes Israel’s deputy consul general",
-   "u": "https://www.jns.org/the-night-started-with-light-ajc-welcomes-israels-deputy-consul-general",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The Ticking Time Bomb Inside Israel's Brand-New Government",
-   "u": "https://www.jns.org/jns-tv/israel-undiplomatic/the-ticking-time-bomb-inside-israels-brand-new-government",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Despite being vilified, Netanyahu deserves an honored place in Israel’s history",
-   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/despite-being-vilified-netanyahu-deserves-an-honored-place-in-israels-history",
    "z": [
     "HOLY"
    ]
@@ -7202,5 +7457,5 @@
    }
   }
  ],
- "version": 0
+ "version": 75
 }
