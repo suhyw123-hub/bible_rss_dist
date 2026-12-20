@@ -44,6 +44,18 @@ feed_id	feed_url	site_name	lang	feed_kind	record_status	note	updated_at
 95	https://arabic-odb.org/feed/	خبزنا اليومي	AR	DEVOTIONAL	LIVE		2026-10-24T01:57:02
 96	https://utmost.org/feed/?post_type=modern-classic	My Utmost for His Highest	EN	DEVOTIONAL	LIVE		2026-10-24T01:57:02
 97	https://www.crosswalk.com/devotionals/rss	Crosswalk Devotionals	EN	DEVOTIONAL	LIVE		2026-10-24T01:57:02
+104	https://ko.ligonier.org/feed/	리고니어 미니스트리	KO	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+105	https://ja.ligonier.org/feed/	リゴニア・ミニストリーズ	JA	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+106	https://de.ligonier.org/feed/	Ligonier Deutsch	DE	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+107	https://fr.ligonier.org/feed/	Ministère Ligonier	FR	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+108	https://ar.ligonier.org/feed/	خدمات ليجونير	AR	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+109	https://zh.ligonier.org/feed/	林格尼尔福音事工	ZH	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+110	https://ru.ligonier.org/feed/	Служение «Лигоньер»	RU	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+111	https://es.ligonier.org/feed/	Ministerios Ligonier	ES	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+112	https://pt.ligonier.org/feed/	Ministério Ligonier	PT	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+113	https://ar.thegospelcoalition.org/feed/	ائتلاف الإنجيل	AR	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+114	https://www.biteproject.com/feed/	BITE	ES	DEVOTIONAL	LIVE		2026-12-20T15:48:18
+115	https://www.publicroire.com/feed/	Croire-Publications	FR	DEVOTIONAL	LIVE		2026-12-20T15:48:18
 15	https://www.newsnjoy.or.kr/rss/allArticle.xml	뉴스앤조이	KO	NEWS	LIVE		2026-10-24T01:57:02
 16	https://www.kidok.com/rss/allArticle.xml	기독신문	KO	NEWS	LIVE		2026-10-24T01:57:02
 17	https://www.christiantoday.co.kr/rss	크리스천투데이	KO	NEWS	LIVE		2026-10-24T01:57:02
