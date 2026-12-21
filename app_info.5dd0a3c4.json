@@ -1,0 +1,186 @@
+{
+ "sections": [
+  {
+   "key": "INTRO",
+   "sort": 10,
+   "text": {
+    "EN": {
+     "body": "Asah Dabar joins two Hebrew words. Asah means to do, to make, to carry out; dabar means word, both what God says and what that word brings about.\n\"Be doers of the word, and not hearers only, deceiving yourselves.\" (James 1:22)\nIn the Hebrew New Testament, \"doers of the word\" is written with these two words, asah and dabar. Someone who meditates on the Word they have read, and then does the Word they have meditated on: that is the walk this app wants to help. It gathers the Bible text, plain explanations, reflection questions and prayers, linked verses and reading plans in one place to help you read and meditate on Scripture every day. [[출시후:PC]]Used with the PC app, what you organize on the PC continues on your phone.[[/출시후]]",
+     "link": "https://suhyw123-hub.github.io/",
+     "title": "About Asah Dabar"
+    },
+    "KO": {
+     "body": "Asah(עָשָׂה, H6213)는 히브리어로 \"행하다, 만들다\"는 뜻입니다. 구약 성경에 2,600번 넘게 등장하는데, \"말하다\"와 \"있다\" 다음으로 자주 사용된 동사입니다. Dabar(דָּבָר, H1697)는 \"말씀\"입니다. 하나님께서 하신 말씀을 뜻하면서, 동시에 그 말씀이 이루는 일까지 함께 뜻하는 낱말입니다.",
+     "link": "https://suhyw123-hub.github.io/",
+     "title": "Asah Dabar 소개"
+    }
+   }
+  },
+  {
+   "key": "MAKER",
+   "sort": 20,
+   "text": {
+    "EN": {
+     "body": "Development: Gildong Hong (Asah Dabar team)\nContact: contact@example.com",
+     "link": "",
+     "title": "Made by"
+    },
+    "KO": {
+     "body": "개발·운영: Asah Dabar 팀\n연락: contact@asahdabar.com",
+     "link": "",
+     "title": "만든 사람"
+    }
+   }
+  },
+  {
+   "key": "BIZ",
+   "sort": 22,
+   "text": {
+    "EN": {
+     "body": "Company: \nRepresentative: \nAddress: \nPhone: \nEmail: \nBusiness registration no.: \nMail-order business report no.: \nBusiness information:",
+     "link": "",
+     "title": "Business information"
+    },
+    "KO": {
+     "body": "상호: \n대표자: \n주소: \n전화: \n이메일: \n사업자등록번호: \n통신판매업 신고번호: \n사업자정보 확인:",
+     "link": "",
+     "title": "사업자 정보"
+    }
+   }
+  },
+  {
+   "key": "HOME",
+   "sort": 30,
+   "text": {
+    "EN": {
+     "body": "Guides and news are on our website.",
+     "link": "https://suhyw123-hub.github.io/",
+     "title": "Website"
+    },
+    "KO": {
+     "body": "자세한 앱 안내와 새 소식은 홈페이지에서 볼 수 있습니다. \n앱을 사용하는 자세한 방법은 홈페이지의 영상에서 볼 수 있습니다.\n홈페이지 : [www.asahdabar.com](https://www.asahdabar.com)",
+     "link": "https://suhyw123-hub.github.io/",
+     "title": "홈페이지"
+    }
+   }
+  },
+  {
+   "key": "GUIDE",
+   "sort": 35,
+   "text": {
+    "EN": {
+     "body": "Guides for getting started and for each feature are on our website and in our YouTube videos. Also see the help button on each screen.",
+     "link": "https://suhyw123-hub.github.io/use/",
+     "title": "How to use"
+    },
+    "KO": {
+     "body": "이 앱에는 많은 기능이 포함되어 있습니다. 한꺼번에 여러 가지 기능을 사용하기 보다는, 처음에는 한 두개의 기능을 꾸준히 사용하면서 매일 묵상하는 습관을 길들이는 것이 좋습니다. 위 홈페이지에서 대표적인 사용방법 설명과 영상을 참고하세요.",
+     "link": "https://suhyw123-hub.github.io/use/",
+     "title": "사용방법"
+    }
+   }
+  },
+  {
+   "key": "PRIVACY",
+   "sort": 40,
+   "text": {
+    "EN": {
+     "body": "· What we do not collect: the app does not collect your name, contact details, location, or IP address. Your notes, prayers, psalms, and AI chats stay on your device; we do not send them to our server.\n· Sent only with your consent: anonymous usage statistics (totals such as how often a screen was opened; groups of fewer than five people are hidden) and a crash report the app asks about after it closed unexpectedly.\n· Only when you write to us: the contact details and message you send with an inquiry are used only to answer you and are kept in the operator's Google Sheet. We delete them on request. Children under 14 should write together with a parent or guardian. Optional features such as usage statistics, crash reports, and AI should be turned on together with a parent or guardian if you are under the age set by the law of your country (13 to 18 depending on the country); that age is shown where you turn the feature on.\n· What goes elsewhere: when you use AI, your question goes straight to the AI company you chose[[출시후:쇼핑]]; when you tap a shopping link, you go to that store[[/출시후]]. From then on that company's privacy policy applies. The app has no ad tracking or cookies.\n· Your rights: you can turn off usage statistics in Settings at any time.\n· Privacy inquiries: please use the contact in the \"Made by\" section.",
+     "link": "https://suhyw123-hub.github.io/policy/#privacy",
+     "title": "Privacy policy (summary)"
+    },
+    "KO": {
+     "body": "- 수집하지 않는 것\n  앱 사용자의 이름, 연락처, 위치, IP를 수집하지 않습니다. \n  사용자가 직접 작성한 글은 사용자의 기기에만 저장하며, 이 앱을 관리하는 서버로는 보내지 않습니다.\n  쇼핑몰의 찜 목록, 교회 준비 · 여행 준비 목록도 사용자의 폰과 PC 에만 저장합니다. [[출시후:쇼핑]]\n- 동의한 경우에만 보내는 것\n  사용자가 익명 이용통계(일정기간 화면을 오픈한 횟수 합계) 자료를 전송하기로 동의한 경우 수집합니다.\n  쇼핑몰 상품 검색창에 입력한 낱말은 익명 이용통계에 동의한 경우에만 정기적으로 한 번에 합계수치를 보냅니다. [[출시후:쇼핑]] \n  이름, 기기 정보, 숫자가 4자리 이상이거나 이메일·주소처럼 보이는 낱말은 보내지 않습니다. [[출시후:쇼핑]] \n  세 사람 이상이 검색한 낱말만 운영자에게 보내며 쇼핑몰에 상품을 등록하는 용도로 사용합니다. [[출시후:쇼핑]]\n  생활 팁 화면의 AI 대화에서 AI 가 권한 물건이 쇼핑몰에 없으면, 익명 이용통계에 동의한 경우에만 그 팁의 번호와 물건 이름을 보냅니다. [[출시후:쇼핑]]\n  대화 내용은 보내지 않으며, 쇼핑몰에 상품을 등록하는 용도로만 사용합니다. [[출시후:쇼핑]]\n  사용자는 설정화면에서 이용통계 동의를 언제든지 해제 할 수 있습니다.\n  앱이 갑자기 닫혔을 때 관리자에게 오류보고하는 경우 오류 수정을 위하여 수집합니다. \n- 사용자가 직접 입력한 정보\n  사용자가 운영자에게 연락처와 문의사항을 입력한 경우에는 답장을 작성하기 위해서만 사용합니다. \n  사용자들이 자주 질문하는 것은 FAQ에 내용을 정리하여 반영될 수 있습니다.\n  폰을 잃고 이용 자격을 옮겨 달라고 문의한 경우, 문의에 적은 이메일 · 주문번호를 이전 폰의 자격을 찾는 데에도 씁니다. 옮긴 기록은 운영자가 보관합니다. [[출시후:결제]]\n  생활 팁 화면의 [경험 나누기]로 보낸 글은 팁을 고치고 알리는 데에만 사용합니다. [[출시후:쇼핑]]\n  보낸 글은 관리자가 검토한 뒤 그 팁 아래에 공개될 수 있으며, 공개할 때 누가 보냈는지는 표시하지 않습니다. 보내기 전에 이메일과 긴 숫자는 지웁니다. [[출시후:쇼핑]]\n- 만 14세 미만 어린이는 보호자의 허락을 받고 보내 주세요.\n- 이용통계 · 오류 보고 · AI 같은 선택 기능은 사는 나라의 법이 정한 나이(나라마다 13~18세) 미만이면 보호자와 함께 켜 주세요.\n  그 나이는 기능을 켜는 화면에 표시합니다.\n- 결제와 이용 자격 [[출시후:결제]]\n  구독 결제는 구글 플레이(아이폰은 App Store)가 처리합니다. 이 앱의 운영자는 구매자의 이름 · 이메일 · 결제 수단 정보를 받지 않습니다. [[출시후:결제]]\n  구매하면 앱이 스토어의 구매 확인 정보를 운영자의 자격 서버로 보내고, 자격 서버가 스토어에 그 구매가 맞는지 묻습니다. 자격 서버는 구독의 상품 · 끝나는 날과, 구독이 갱신 · 해지 · 환불되었는지 다시 묻는 데 필요한 구매 확인 정보를 보관합니다. [[출시후:결제]]\n  자격 서버는 이용 자격을 확인한 증명서를 폰에 주고, 폰은 이 증명서로 인터넷 없이도 등급을 판단합니다. [[출시후:결제]]\n- 개인 알림 [[출시후:결제]]\n  운영자는 이용 자격이 바뀌었거나 혜택을 드릴 때, 자격 서버에 등록한 폰에 개인 알림을 보낼 수 있습니다. 알림은 벨 화면의 “나에게 온 알림”에 나타납니다. [[출시후:결제]]\n  받는 사람은 등급 · 구독 기간 · VIP 사용량처럼 자격 서버에 있는 정보로만 정합니다. 쇼핑 실적이나 사용자가 쓴 글은 쓰지 않습니다. [[출시후:결제]]\n  선택이 필요한 알림에 사용자가 답하면 그 답을 기록합니다. [[출시후:결제]]\n  알림은 읽은 뒤 90일, 읽지 않아도 1년이 지나면 자격 서버에서 지웁니다. [[출시후:결제]]\n- 보관 기간과 지우기 [[출시후:결제]]\n  자격 서버의 사건 날짜 기록과 VIP AI 사용 기록은 2년이 지나면 지웁니다. 구독 · 환불 기록은 스토어 정산과 법령이 정한 기간 동안 보관합니다. [[출시후:결제]]\n  자격 서버의 내 기록을 지우기 원하면 1:1 문의로 알려 주세요. 지우면 유료 이용 자격도 함께 사라질 수 있습니다. [[출시후:결제]]\n- 다른 곳으로 전송하는 것\n  AI 대화 기능에서 사용자가 자기 키나 무료 AI 앱을 쓰면, 질문이 운영자의 서버를 거치지 않고 그 AI 회사에 전송됩니다.\n  VIP AI 를 쓰면 질문이 운영자의 자격 서버를 거쳐, VIP 상품에 정해진 AI 회사(예: Anthropic · Google)로 전송됩니다. 자격 서버는 질문과 답의 글을 보관하지 않으며, 쓴 양(토큰 수) · 쓴 AI 모델 · 비용 · 날짜만 기록해 사용량을 셈합니다. 그 AI 회사는 자기의 개인정보 처리방침에 따라 질문을 다룹니다. [[출시후:결제]]\n  쇼핑의 AI 도우미(선물 추천 · 교회 준비 · 여행 준비 · 도서)를 쓰면 선택한 조건, 적어 둔 준비물 목록, 책 이름이 질문과 함께 그 AI 회사로 전송됩니다. [[출시후:쇼핑]]\n  쇼핑 링크를 누르면 그 쇼핑몰 화면을 오픈합니다. 그 이후에는 그 회사의 개인정보 처리방침을 따릅니다. [[출시후:쇼핑]]\n  쇼핑 링크에는 어느 화면에서 눌렀는지 알려 주는 자리 표시(예: 쇼핑홈, 생활 팁)와 이 기기의 익명 번호가 붙어 제휴 회사에 전달될 수 있습니다. 익명 번호로는 사용자가 누구인지 알 수 없습니다. 제휴 회사가 알려 주는 구매 실적을 이 번호별로 모아, 앞으로 제공할 이용 혜택을 정하는 데에만 씁니다. 이름 · 연락처 같은 정보는 넣지 않습니다. 아마존처럼 이런 번호를 허용하지 않는 쇼핑몰에는 붙이지 않습니다. [[출시후:쇼핑]]\n  여행 메뉴의 순례 소식을 누르면 그 소식을 낸 매체의 원문 화면으로 이동합니다. [[출시후:쇼핑]]\n  유튜브 영상과 팟캐스트 음성 · 표지 그림은 그것을 올린 곳(유튜브, 팟캐스트 제작자가 쓰는 서버)에서 폰이 직접 받습니다. 이때 그 서버는 보통의 인터넷 접속처럼 폰의 IP 주소를 알 수 있으며, 그 회사의 개인정보 처리방침을 따릅니다. 운영자의 서버는 이 접속을 거치지 않습니다.\n  앱에는 광고 추적이나 쿠키가 없습니다.\n  \"오늘의 암송\" 화면에서 음성인식 기능을 위하여 휴대폰 회사가 이용하는 음성회사에 전송됩니다. 사용자에게 별도의 비용은 발생하지 않습니다.\n- 기기 익명 번호\n  앱은 문의 답변 등을 위하여 기기마다 익명 번호를 하나 만듭니다. 이 번호로는 사용자가 누구인지 알 수 없습니다.\n  앱을 처음 켤 때 폰이 운영자의 자격 서버에 등록됩니다(인터넷이 없으면 연결된 뒤). 자격 서버에는 다음만 보관합니다. [[출시후:결제]]\n  · 익명 번호를 한 방향으로 바꾼 값(원래 번호는 보관하지 않습니다) [[출시후:결제]]\n  · 기기 번호를 한 방향으로 바꾼 값과, 그 기기에 준 연결 열쇠를 한 방향으로 바꾼 값 [[출시후:결제]]\n  · 기기가 정상 앱인지 구글이 판정한 결과(Play Integrity) [[출시후:결제]]\n  · 등록 · 기기 추가 · 구매 같은 일이 일어난 날짜 [[출시후:결제]]\n  · 마지막으로 서버와 교신한 때(가장 최근 한 번만) [[출시후:결제]]\n  · 기기 번호를 한 방향으로 바꾼 값과 그 기기를 처음 본 날 — 앱을 다시 설치해도 처음 며칠의 넉넉한 이용 한도를 다시 받지 않게 하는 데만 씁니다. 사람의 번호와 잇지 않으며, 2년 동안 등록이 없으면 지웁니다. [[출시후:결제]]\n  등록한 폰은 하루 한 번 자격 서버에 이용 자격과 새 알림을 묻습니다. 이때 묻는 일 자체는 기록하지 않고, 마지막 교신 때만 바꿔 적습니다. [[출시후:결제]]\n  친구의 초청 코드를 넣으면, 초청이 인정될 때까지 자격 서버가 앱을 쓴 날의 수만 셉니다(무엇을 했는지는 기록하지 않습니다). 초청한 사람과 초청받은 사람은 서로의 번호나 정보를 볼 수 없습니다. [[출시후:결제]]\n  잠근 백업에는 이 폰의 계정 열쇠가 들어 있어, 새 폰에서 같은 자격을 이어 쓰는 데 씁니다. 계정 열쇠는 자격 서버에 한 방향으로 바꾼 값으로만 있습니다. [[출시후:결제]]\n- 앱 사용정보\n  사용자의 앱 사용정보는 다른 회사에 전달하거나 공유하지 않습니다.\n  사용자마다 맞춤형 광고나 추천을 위하여 활용하지도 않습니다.\n  동의를 받고 익명으로 수집한 검색어 통계는 상품 등록을 위하여 사용되며 모든 사용자에게 똑같이 표시됩니다. [[출시후:쇼핑]]\n  쇼핑몰의 상품링크는 운영자가 제휴한 쇼핑몰의 상품중에서 선별하여 표시합니다. [[출시후:쇼핑]]",
+     "link": "https://suhyw123-hub.github.io/policy/#privacy",
+     "summary": "이름·연락처·위치·IP 를 모으지 않고, 노트[[출시후:쇼핑]]·찜·준비 목록[[/출시후]]·AI 대화는 사용자 기기에만 저장합니다. 익명 이용통계[[출시후:쇼핑]]·추천몰 검색어 통계·생활 팁 AI 대화에서 찾은 물건 이름[[/출시후]]·오류 보고는 동의한 경우에만 보내며, 설정에서 언제든 끌 수 있습니다. [[출시후:결제]]구독 · VIP 를 쓰면 익명 번호를 바꾼 값과 구매 · 사용량 기록이 운영자의 자격 서버에 보관되며, 질문 · 답의 글은 보관하지 않습니다.[[/출시후]]",
+     "title": "개인정보 처리방침(요약)"
+    }
+   }
+  },
+  {
+   "key": "TERMS",
+   "sort": 50,
+   "text": {
+    "EN": {
+     "body": "· The app is free and was made to help you read, meditate on, and study the Bible.\n· It is a general app for ages 14 and up; it is not made for children.\n· Copying the app and its materials wholesale for redistribution, or reverse engineering the app to extract its materials, is not permitted. For copyright, see the \"Copyright\" section.\n· AI answers are for reference and may be wrong; check important matters against Scripture and the teaching of your church.\n· Affiliate information for shopping links is in the \"Affiliate links\" section. [[출시후:쇼핑]]\n· Content and features may change to improve the app; important changes are announced.",
+     "link": "https://suhyw123-hub.github.io/policy/#terms",
+     "title": "Terms of use (summary)"
+    },
+    "KO": {
+     "body": "- 모든 사용자는 이 앱의 기본 기능(Free)을 무료로 이용할 수 있습니다.\n- 이 앱은 만 14세 이상이 사용하는 일반 앱이며, 어린이를 대상으로 만든 앱이 아닙니다.\n- 앱 코드 또는 자료를 복제하여 배포하거나, 앱을 뜯어 고쳐 사용하는 행위(역공학)는 허락하지 않습니다. 저작권은 “저작권” 칸을 보세요.\n- AI 의 답은 참고 자료이며 틀릴 수 있습니다. 중요한 판단은 성경 본문과 교회의 가르침을 통해서 스스로 확인하세요.\n- 쇼핑몰 상품 링크의 제휴 안내는 “제휴 광고”에 표시되어 있습니다. [[출시후:쇼핑]]\n- 성경 본문 읽기와 검색, 사용자가 쓴 글의 저장과 보기는 별도 조건 없이 제공합니다.\n- 이 앱은 앞으로 새로운 기능과 콘텐츠를 계속 추가할 계획입니다. 새롭게 추가되는 일부 기능과 콘텐츠는 이용 실적 등 별도의 조건에 따라 제공될 수 있습니다.\n- AI 기능 등 운영 비용이 드는 기능의 이용 횟수와 범위는 운영 상황에 따라 바뀔 수 있으며, 바뀔 때는 “공지사항”에 미리 알립니다.\n- 이미 저장한 내 글과 AI 대화는 조건과 관계없이 계속 보고 내보낼 수 있습니다.\n- 앱을 더 개선하기 위해 내용과 기능이 바뀔 수 있으며, 중요한 변경은 “공지사항”에 알립니다.\n- 유료 서비스(Premium · VIP) [[출시후:결제]]\n  Free 는 누구나 무료로 쓰는 기본 이용 방식입니다. 성경 읽기 · 검색 · 묵상플랜은 제한 없이 쓰고, 도서 · 설교 · 주석 · AI 도우미 등 일부 기능은 하루 · 주 · 달마다 다시 채워지는 이용 한도 안에서 씁니다. [[출시후:결제]]\n  Premium 은 이용 한도 없이 모든 기능을 쓰는 구독입니다. 월 구독과 연 구독이 있습니다. [[출시후:결제]]\n  VIP 는 Premium 의 모든 내용에 더해, 운영자가 마련한 유료 AI 를 쓰는 윗단계 구독입니다. VIP 를 구독하면 Premium 을 따로 구독하지 않아도 됩니다. [[출시후:결제]]\n  구독은 해지하기 전까지 기간마다 자동으로 갱신되고 결제됩니다. 해지는 구글 플레이(아이폰은 App Store)의 구독 관리에서 합니다. 해지해도 이미 결제한 기간이 끝날 때까지는 그대로 씁니다. [[출시후:결제]]\n  구독 중에 다른 요금제로 바꾸면 새 요금제가 바로 적용되고, 이전 요금제의 남은 기간 값은 스토어가 계산해 새 요금제에 넣습니다. [[출시후:결제]]\n  VIP 의 AI 사용량은 기간마다 새로 채워지며, 쓰지 않은 양은 다음 기간으로 넘어가지 않습니다. 하루에 쓸 수 있는 횟수도 정해져 있습니다. 각 VIP 상품의 사용량과 쓰는 AI 는 구독 안내 화면에 표시합니다. [[출시후:결제]]\n  AI 회사의 가격이나 정책이 바뀌어 VIP 의 사용량이나 쓰는 AI 를 바꿔야 할 때는 적용하는 날 30일 전에 공지사항에 알립니다. [[출시후:결제]]\n  가격은 나라마다 다르며 스토어 구매 화면에 표시된 금액이 적용됩니다. 구독 가격을 올릴 때는 스토어의 규칙대로 미리 알리며, 스토어가 정한 경우에는 사용자의 동의를 받습니다. [[출시후:결제]]\n  “API 키로 대화 전송하기”는 사용자가 각 AI 회사에서 직접 받은 키로 쓰는 기능입니다. 그 회사의 요금과 정책은 그 회사가 정하며, 정책이 바뀌면 이 기능에서 그 회사가 빠질 수 있습니다. 이 경우에도 구독의 다른 내용은 그대로입니다. [[출시후:결제]]\n  Free 는 유료 서비스와 같은 기능을 이용 한도 안에서 미리 써 보는 시험 사용입니다. 구매 전에 Free 로 기능과 내용을 충분히 확인할 수 있습니다. [[출시후:결제]]\n  서비스를 끝내야 할 때는 끝내는 날 90일 전에 공지사항과 앱 화면으로 알리고, 남은 구독 기간은 결제한 스토어를 통해 환불하며, 사용자가 쓴 글을 내보낼 수 있게 합니다. 서비스를 끝낸 뒤에도 30일 이상 문의 창구를 열어 둡니다. [[출시후:결제]]\n- 청약철회와 환불 [[출시후:결제]]\n  구독은 결제하는 즉시 적용되는 디지털 서비스이며 시험 사용(Free)을 제공하므로, “전자상거래 등에서의 소비자보호에 관한 법률” 제17조 제2항 제5호에 따라 결제가 적용된 뒤에는 그 기간의 청약철회가 제한됩니다. 이 사실은 구독 안내 화면에도 표시합니다. [[출시후:결제]]\n  해지하면 다음 결제가 멈추며, 이미 결제한 기간의 남은 날만큼 나누어 환불하지는 않습니다. [[출시후:결제]]\n  다만 같은 상품을 실수로 두 번 이상 결제한 경우, 결제는 되었는데 유료 서비스가 적용되지 않았고 문의 후에도 고칠 수 없는 경우, 앱의 결함으로 주요 기능을 쓸 수 없고 문의 후에도 고칠 수 없는 경우, 앱의 설명과 실제 내용이 다른 경우(그 사실을 안 날부터 30일 안), 법령이 환불을 정한 경우에는 환불합니다. [[출시후:결제]]\n  구독 결제 후 48시간 안에는 구글 플레이에서 직접 환불을 요청할 수 있으며, 환불 여부는 구글 플레이가 정합니다. 그 뒤에는 앱의 1:1 문의로 신청해 주세요. 환불은 결제한 스토어를 통해 돌려드립니다. [[출시후:결제]]\n  환불되거나 구독이 끝나면 Free 로 돌아갑니다. 사용자가 쓴 글 · 기도 · 필사 · 녹음 · AI 대화 기록은 지워지지 않고, 받아 둔 도서 · 설교 자료는 Free 의 이용 한도 안에서 계속 읽을 수 있습니다. [[출시후:결제]]\n  앱을 쓰면서 큰 불편을 겪은 경우, 운영자가 판단해 구독 기간을 늘려 드릴 수 있습니다. [[출시후:결제]]\n  사용자가 사는 나라의 소비자 법이 이 정책보다 사용자에게 유리하면 그 법을 따릅니다. [[출시후:결제]]\n- 친구 초청 혜택 [[출시후:결제]]\n  내 상태 화면의 친구 초청 혜택에서 내 초청 코드를 친구에게 보낼 수 있습니다. 친구가 앱을 처음 쓴 뒤 14일 안에 그 코드를 넣고, 서로 다른 3일 동안 앱을 쓰면 초청한 사람에게 1개월이 쌓입니다. 한 사람이 받을 수 있는 기간은 모두 합쳐 10개월까지입니다. [[출시후:결제]]\n  쌓인 기간은 구독 중일 때 다음 결제일을 늦추는 방식으로 적용됩니다. 구독하지 않은 사람은 기간을 모아 두었다가, 구독을 시작한 뒤 첫 결제 다음부터 적용됩니다. 첫 결제는 정상 가격으로 결제됩니다. [[출시후:결제]]\n  초청 코드는 한 사람이 한 번만 넣을 수 있고, 같은 기기에서 두 번 넣을 수 없습니다. 자기 코드는 넣을 수 없습니다. [[출시후:결제]]\n  여러 기기나 계정을 만들어 스스로 초청하는 등 부정한 방법으로 받은 기간은 인정하지 않거나 거두어들일 수 있습니다. 이미 늦춰진 결제일은 되돌리지 않습니다. [[출시후:결제]]\n- 폰을 바꾸거나 잃었을 때 [[출시후:결제]]\n  같은 스토어 계정을 쓰는 새 폰에서 구독 안내 화면의 [구매 복원]을 누르면 구독이 새 폰으로 옮겨집니다. [[출시후:결제]]\n  잠근 백업을 새 폰에 되살리면 이전 폰의 이용 자격이 그대로 이어집니다. [[출시후:결제]]\n  둘 다 안 되면 새 폰에서 1:1 문의로 알려 주세요. 문의 이메일 · 주문번호처럼 본인만 가진 정보로 확인한 뒤 이전 폰의 이용 자격을 새 폰으로 옮깁니다. 옮기면 이전 폰에서는 더 쓸 수 없습니다. [[출시후:결제]]\n  이용 자격은 한 사람의 것이며 다른 사람에게 넘기거나 팔 수 없습니다. [[출시후:결제]]\n  한 사람의 자격은 동시에 폰 두 대까지 쓸 수 있습니다. 세 번째 폰을 등록하면 가장 오래 쓰지 않은 폰의 연결이 끊깁니다. [[출시후:결제]]",
+     "link": "https://suhyw123-hub.github.io/policy/#terms",
+     "summary": "성경 묵상 앱이며 기본 기능은 무료입니다. 만 14세 이상이 쓰는 일반 앱입니다. 앱과 자료를 통째로 복제해 배포하거나, 앱을 뜯어 고쳐(역공학) 자료를 꺼내 쓰는 것은 허락하지 않습니다. [[출시후:결제]]Premium · VIP 는 월 · 연 구독이며 해지 전까지 자동 갱신됩니다. 결제가 적용된 그 기간은 청약철회가 제한됩니다(결제 후 48시간 안에는 구글 플레이에서 환불 신청).[[/출시후]]",
+     "title": "이용약관(요약)"
+    }
+   }
+  },
+  {
+   "key": "COPYRIGHT",
+   "sort": 52,
+   "text": {
+    "EN": {
+     "body": "· Bible versions, books, commentaries and other included materials are public domain or used with permission. Sources and licenses for each are listed under \"Sources & licenses\".\n· The explanations, reflection questions, and translations we wrote are works of Asah Dabar. Feel free to use them for personal devotion and sharing within your church with attribution; please ask permission before publishing, selling, or including them in another app.\n· Text written by AI is marked \"AI-written\", and text reviewed by a person is marked as such.\n· You own the copyright of what you write yourself (notes, prayers, your psalms).",
+     "link": "https://suhyw123-hub.github.io/policy/#copyright",
+     "title": "Copyright"
+    },
+    "KO": {
+     "body": "- 성경 역본, 도서, 주석 등\n  퍼블릭 도메인이거나 저작권자로부터 사용 허락을 받았습니다. \n  “출처·라이선스”에 각 자료마다 출처와 라이선스를 표시하였습니다.\n- 앱에 포함된 설명문, 묵상질문 또는 번역물(주석, 도서, 설교집 등)\n  Asah Dabar가 제작(번역)한 고유의 저작물이므로 독자적으로 보호받습니다.\n  SNS 공유기능을 통해서 서로 나눌 때에는 출처를 밝혀 자유롭게 사용할 수 있습니다(출처가 자동으로 표시됩니다).\n  만일, 다른 앱에서 사용하려는 경우에는 먼저 허락을 받아야 합니다.\n- 사용자가 작성한 글(노트, 기도, 나의 시편 등)의 저작권은 각 사용자에게 있습니다.",
+     "link": "https://suhyw123-hub.github.io/policy/#copyright",
+     "summary": "성경 역본·도서·주석은 퍼블릭 도메인이거나 사용 허락을 받은 것만 담습니다. 앱의 설명문과 번역은 출처를 밝히면 SNS 로 나눌 수 있고, 사용자가 쓴 글의 저작권은 사용자에게 있습니다.",
+     "title": "저작권"
+    }
+   }
+  },
+  {
+   "key": "AFFILIATE",
+   "sort": 54,
+   "text": {
+    "EN": {
+     "body": "Some product links in the recommended shop are affiliate links. If you buy through them, the operator may receive a commission from the store; the price you pay is the same. Each store's required disclosure is shown on its product cards. The app does not know what you bought.",
+     "link": "https://suhyw123-hub.github.io/policy/#affiliate",
+     "title": "Affiliate links"
+    },
+    "KO": {
+     "body": "- 쇼핑몰\n  쇼핑몰은 앱의 운영자와 제휴를 맺은 외부 쇼핑몰의 상품을 링크한 화면입니다. \n  사용자(구매자)가 링크를 클릭하고 일정 시간 내에 상품을 구매하면 앱 운영자가 제휴쇼핑몰로부터 수수료를 받을 수 있습니다.\n  사용자가 추천몰을 클릭하여 각 쇼핑몰에서 상품을 구매하더라도 앱 운영자에게 추가적으로 지불하는 것은 전혀 없습니다.\n  이 앱은 상품을 판매하지 않습니다. 주문 · 배송 · 환불은 각 쇼핑몰이 맡으며, 상품 값은 앱이 받아 둔 때의 값이라 바뀔 수 있으니 쇼핑몰에서 다시 확인하세요.\n  쇼핑몰마다 정해진 제휴 안내 문구는 쇼핑 화면 위쪽에 한 문장으로 표시합니다.\n- 성도몰\n  성도몰은 각 공동체(지역교회 등)의 내부 관리자가 관리합니다.\n  각 공동체는 성도몰 운영과 관련하여 이 앱의 운영자에게 일체 비용을 지불할 필요 없습니다.",
+     "link": "https://suhyw123-hub.github.io/policy/#affiliate",
+     "summary": "추천몰 상품 링크는 제휴 링크라, 링크를 거쳐 구매하면 운영자가 쇼핑몰에서 수수료를 받을 수 있습니다. 구매자가 따로 내는 돈은 없습니다.",
+     "title": "제휴 광고 안내"
+    }
+   }
+  },
+  {
+   "key": "AI",
+   "sort": 56,
+   "text": {
+    "EN": {
+     "body": "AI features send your question directly to the AI company whose key you entered. Each AI company has its own age requirement (for example, the Google Gemini API requires users to be 18 or older); please follow that company's terms. AI answers may be wrong, and AI-written text in the app is marked \"AI-written\".",
+     "link": "https://suhyw123-hub.github.io/policy/#ai",
+     "title": "Using AI"
+    },
+    "KO": {
+     "body": "- 일반적인 사항\n  AI 의 답변은 틀리거나 부정확하거나 오탈자가 발생할 수 있습니다. \n  AI 회사에 따라, 모델에 따라 답변내용이 크게 다를 수 있습니다. \n- 작성자 표시\n  AI가 작성/번역한 글에는 “AI 작성”, “AI 번역” 표시가 붙습니다\n  AI가 작성하고 사람이 검토한 글에는 “AI 작성, 사람 검토”표시가 붙습니다.\n- API key 사용\n  AI와의 모든 대화는 사용자가 설정 화면에 저장한 AI 회사의 키를 이용하여 AI 회사에 바로 전달합니다. \n  AI 회사마다 이용 나이 제한이 있으므로(예: 구글 Gemini API 는 만 18세 이상) 그 회사의 약관을 따라 주세요. \n  이 앱의 운영자는 API Key를 전혀 보관하지 않고, 사용자 기기의 보안 저장소에만 저장됩니다.\n  키가 외부에 유출되지 않도록 철저하게 관리하세요. \n  특히, 유료 API를 이용하는 경우 AI 회사의 계정관리 화면에서 지출 한도, 예산, 충전, 알림 등을 확인하세요.",
+     "link": "https://suhyw123-hub.github.io/policy/#ai",
+     "summary": "AI 대화는 사용자가 저장한 자기 키로 AI 회사에 바로 전달되며, 운영자는 키를 받거나 보관하지 않습니다. AI 의 답은 틀릴 수 있으니 성경 본문으로 확인하세요.",
+     "title": "AI 이용 안내"
+    }
+   }
+  },
+  {
+   "key": "REPORT",
+   "sort": 60,
+   "text": {
+    "EN": {
+     "body": "Found a bug or want a feature? Tell us which screen, what you did and what happened.",
+     "link": "app:ask",
+     "title": "Report a problem · Suggest"
+    },
+    "KO": {
+     "body": "필요한 기능이나 컨텐츠가 있으면 제안해 주세요. 오류를 발견하면 신고해 주세요. 어떤 화면에서 무엇을 했을 때 어떤 오류가 있었는지 적어 주시면 빨리 고칠 수 있습니다.",
+     "link": "app:ask",
+     "title": "신고 · 제안"
+    }
+   }
+  }
+ ],
+ "ver": 210
+}
