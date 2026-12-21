@@ -1099,6 +1099,9 @@
    ]
   }
  ],
+ "features": {
+  "menu_cmall": false
+ },
  "hot": {
   "M": {
    "KO": [
@@ -1529,6 +1532,7 @@
     "EN": "Miracase iPhone 16 Pro Max Matte Case · Magnetic · Black",
     "KO": "Miracase 아이폰 16 프로 맥스 매트 케이스 · 마그네틱 · 블랙"
    },
+   "rw": 0,
    "sort": 10,
    "tg": {
     "CAT": [
@@ -1553,6 +1557,7 @@
     "EN": "Starbucks gift voucher",
     "KO": "스타벅스 기프티콘"
    },
+   "rw": 1,
    "sort": 20,
    "tg": {
     "CAT": [
@@ -1586,6 +1591,7 @@
     "EN": "Naver+ Store promotion",
     "KO": "네이버+ 스토어 프로모션"
    },
+   "rw": 1,
    "sort": 40,
    "to": "2026-12-31",
    "url": "https://shopping.naver.com/event/6abf135814c78778b150c9eb"
@@ -1605,6 +1611,7 @@
     "EN": "Amazon eGift Card",
     "KO": "아마존 e기프트카드"
    },
+   "rw": 0,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -1635,6 +1642,7 @@
     "KO": "삼다수 2L 12병"
    },
    "price": 12800,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -1660,6 +1668,7 @@
     "KO": "KF94 마스크 대형 100매"
    },
    "price": 19900,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -1682,6 +1691,7 @@
     "KO": "블루투스 휴대용 스피커"
    },
    "price": 39000,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -1710,6 +1720,7 @@
     "EN": "Pre-filled Communion Cup & Wafer Set, 100",
     "KO": "성찬 컵·떡 세트 100개"
    },
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -1735,6 +1746,7 @@
     "KO": "선교 바자회 테이블보 5장"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -1760,6 +1772,7 @@
     "KO": "일회용 수저 세트 500개"
    },
    "price": 21000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -1785,6 +1798,7 @@
     "KO": "성경 인물 퍼즐 100피스"
    },
    "price": 14000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "AGE": [
@@ -1816,6 +1830,7 @@
     "KO": "큰글 성경 개역개정 대 합본"
    },
    "price": 52000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "BOOK_SUB": [
@@ -1840,6 +1855,7 @@
     "EN": "VBS Beach Wall Cutout Set (6 pcs)",
     "KO": "여름성경학교 벽 장식 6종"
    },
+   "rw": 0,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -1865,6 +1881,7 @@
     "KO": "예배당 헌금함 원목"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -1887,6 +1904,7 @@
     "KO": "접이식 의자 4개"
    },
    "price": 79000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -1913,6 +1931,7 @@
     "KO": "바디로션 대용량 1L"
    },
    "price": 18900,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -1940,6 +1959,7 @@
     "EN": "Crystal Geyser Spring Water, 24-Pack",
     "KO": "크리스탈 가이저 생수 24병"
    },
+   "rw": 0,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -1965,6 +1985,7 @@
     "KO": "맥심 모카골드 커피믹스 250T"
    },
    "price": 31500,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -1990,6 +2011,7 @@
     "KO": "체온계 비접촉식"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -2021,6 +2043,7 @@
    "rank": 6,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 53,
    "tg": {
     "BOOK_SUB": [
@@ -2043,6 +2066,7 @@
     "KO": "성경 오디오 플레이어"
    },
    "price": 45000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "AGE": [
@@ -2073,6 +2097,7 @@
     "EN": "Bounty Quick-Size Paper Towels",
     "KO": "바운티 키친타월 8롤"
    },
+   "rw": 0,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -2095,6 +2120,7 @@
     "KO": "부활절 달걀 포장 상자 50개"
    },
    "price": 12500,
+   "rw": 1,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -2125,6 +2151,7 @@
     "EN": "CAROTE Nonstick Frying Pan 8\"",
     "KO": "카로테 논스틱 프라이팬 20cm"
    },
+   "rw": 0,
    "sort": 55,
    "tg": {
     "CAT": [
@@ -2153,6 +2180,7 @@
     "KO": "하나님의 임재 연습"
    },
    "price": 9800,
+   "rw": 1,
    "sort": 55,
    "tg": {
     "BOOK_SUB": [
@@ -2177,6 +2205,7 @@
     "EN": "Mini First Aid Kit, 150 pcs",
     "KO": "휴대용 구급상자 150종"
    },
+   "rw": 0,
    "sort": 56,
    "tg": {
     "CAT": [
@@ -2207,6 +2236,7 @@
     "EN": "Shea Butter Hand Cream Gift Set",
     "KO": "시어버터 핸드크림 선물 세트"
    },
+   "rw": 0,
    "sort": 57,
    "tg": {
     "CAT": [
@@ -2247,6 +2277,7 @@
     "KO": "산상수훈 강해"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 57,
    "tg": {
     "BOOK_SUB": [
@@ -2271,6 +2302,7 @@
     "EN": "The Complete Illustrated Children's Bible",
     "KO": "그림으로 보는 어린이 성경"
    },
+   "rw": 0,
    "sort": 58,
    "tg": {
     "AGE": [
@@ -2311,6 +2343,7 @@
     "EN": "ESV Single Column Journaling Bible",
     "KO": "ESV 노트 성경(저널링 바이블)"
    },
+   "rw": 0,
    "sort": 59,
    "tg": {
     "BOOK_SUB": [
@@ -2339,6 +2372,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 59,
    "tg": {
     "BOOK_SUB": [
@@ -2364,6 +2398,7 @@
     "EN": "Wireless Earbuds, Bluetooth 6.0",
     "KO": "블루투스 무선 이어폰"
    },
+   "rw": 0,
    "sort": 60,
    "tg": {
     "CAT": [
@@ -2402,6 +2437,7 @@
    "rank": 5,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 61,
    "tg": {
     "BOOK_SUB": [
@@ -2427,6 +2463,7 @@
     "KO": "고백록"
    },
    "price": 16000,
+   "rw": 1,
    "sort": 63,
    "tg": {
     "BOOK_SUB": [
@@ -2455,6 +2492,7 @@
    "rank": 8,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 65,
    "tg": {
     "BOOK_SUB": [
@@ -2483,6 +2521,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 67,
    "tg": {
     "BOOK_SUB": [
@@ -2511,6 +2550,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 69,
    "tg": {
     "BOOK_SUB": [
@@ -2539,6 +2579,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 71,
    "tg": {
     "BOOK_SUB": [
@@ -2567,6 +2608,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 73,
    "tg": {
     "BOOK_SUB": [
@@ -2595,6 +2637,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 75,
    "tg": {
     "BOOK_SUB": [
@@ -2623,6 +2666,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 77,
    "tg": {
     "BOOK_SUB": [
@@ -2651,6 +2695,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 79,
    "tg": {
     "BOOK_SUB": [
@@ -2679,6 +2724,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 81,
    "tg": {
     "BOOK_SUB": [
@@ -2707,6 +2753,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 83,
    "tg": {
     "BOOK_SUB": [
@@ -2735,6 +2782,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 85,
    "tg": {
     "BOOK_SUB": [
@@ -3686,6 +3734,107 @@
   }
  ],
  "pnews": [
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "248 aftershocks follow 5.7 magnitude earthquake in eastern Türkiye",
+   "u": "https://www.dailysabah.com/turkiye/248-aftershocks-follow-57-magnitude-earthquake-in-eastern-turkiye/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "5.7 magnitude earthquake hits eastern Türkiye, injuring 5 people",
+   "u": "https://www.dailysabah.com/turkiye/57-magnitude-earthquake-hits-eastern-turkiye-injuring-5-people/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Subzero temperatures hit 64 provinces across Türkiye overnight",
+   "u": "https://www.dailysabah.com/turkiye/subzero-temperatures-hit-64-provinces-across-turkiye-overnight/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye treats Gaza infant suffering from fluid buildup in skull",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-treats-gaza-infant-suffering-from-fluid-buildup-in-skull/news",
+   "z": [
+    "HOLY",
+    "JORDAN",
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid tells French FM Israel working to boost Gaza aid, but it must reach 'children, not Hamas'",
+   "u": "https://www.jns.org/news/israel-news/lapid-tells-french-fm-israel-working-to-boost-gaza-aid-but-it-must-reach-children-not-hamas",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Who controls Israel’s maritime lifeline?",
+   "u": "https://www.jns.org/opinion/joseph-milstein/who-controls-israels-maritime-lifeline",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The Mar-a-Lago meeting: Agenda, priorities and timing",
+   "u": "https://www.jns.org/analysis/the-mar-a-lago-meeting-agenda-priorities-and-timing",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "EU denounces Jordan's execution of nine convicted terrorists",
+   "u": "https://www.jns.org/news/world/eu-denounces-jordans-execution-of-nine-convicted-terrorists",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "BiblePlaces Blog",
+   "t": "Weekend Roundup, Part 2",
+   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-325/",
+   "z": [
+    "EGYPT"
+   ]
+  },
   {
    "d": "2026-12-20",
    "k": "OTHER",
@@ -5498,17 +5647,6 @@
    ]
   },
   {
-   "d": "2026-12-13",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 2",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-324/",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
    "d": "2026-12-12",
    "k": "OTHER",
    "l": "DE",
@@ -5801,94 +5939,6 @@
    "s": "데일리굿뉴스",
    "t": "美 30세 미만 절반 \"이스라엘은 적국\"…세대별 인식 차이 뚜렷",
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=467331",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 차기 총리 후보에 \"탁월한 인물\" 호평",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467326",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "ARCH",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "그리스 절벽 위 수도원의 비밀…GOODTV, 유럽 기독교 유산 조명",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467342",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Israël : Gadi Eisenkot investi chef du gouvernement",
-   "u": "https://www.reforme.net/monde/israel-gadi-eisenkot-investi-chef-du-gouvernement/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 신임 총리와 통화…백악관 초청",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467357",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Vatican theologian says question of women deacons is ‘far from over’",
-   "u": "https://religionnews.com/2026/12/11/vatican-theologian-says-question-of-women-deacons-is-far-from-over/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Violences anti-chrétiennes en Cisjordanie, vitraux de Notre-Dame… L’actualité en bref",
-   "u": "https://www.reforme.net/actualites/violences-en-cisjordanie-vitraux-de-notre-dame-lactualite-en-bref/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Kenianischer Christ: „Traditionelle Unterstützung für Israel in Ostafrika bewahren“",
-   "u": "https://www.israelnetz.com/kenianischer-christ-traditionelle-unterstuetzung-fuer-israel-in-ostafrika-bewahren/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Terrorverdächtiger nach Angriff auf Soldaten erschossen",
-   "u": "https://www.israelnetz.com/terrorverdaechtiger-nach-angriff-auf-soldaten-erschossen/",
    "z": [
     "HOLY"
    ]
@@ -8999,5 +9049,5 @@
    }
   }
  ],
- "version": 75
+ "version": 76
 }

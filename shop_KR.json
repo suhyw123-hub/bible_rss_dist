@@ -1018,6 +1018,9 @@
    ]
   }
  ],
+ "features": {
+  "menu_cmall": false
+ },
  "hot": {
   "M": {
    "KO": [
@@ -1448,6 +1451,7 @@
     "EN": "Miracase iPhone 16 Pro Max Matte Case · Magnetic · Black",
     "KO": "Miracase 아이폰 16 프로 맥스 매트 케이스 · 마그네틱 · 블랙"
    },
+   "rw": 0,
    "sort": 10,
    "tg": {
     "CAT": [
@@ -1472,6 +1476,7 @@
     "EN": "Festive Cologne Duo",
     "KO": "페스티브 코롱 듀오"
    },
+   "rw": 1,
    "sort": 10,
    "tg": {
     "CAT": [
@@ -1507,6 +1512,7 @@
     "EN": "eBay UK item (test)",
     "KO": "이베이 영국 상품(시험)"
    },
+   "rw": 1,
    "sort": 20,
    "to": "2026-12-31",
    "url": "https://www.ebay.co.uk/itm/256020839990?_skw=Shopping&itmmeta=01M5KT6Z1BXCZW23G1KP6T4JEQ&hash=item3b9c07fe36:g:VHkAAOSwIjJmSH8B&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde%2FE3OmN54Zujfd%2B7kl9wwscgFq2vdHZtapq0qJ9qj1mb6kxbQ8lOsvaGDg0WYEOBql3N2BvvKkHzGM8HkYSyhE7ts53SHJNy4rLjtCdRSyJziwM75533%2Byyiej5sEcJYT7G4uIM7guLCWAwGMG8TB90Fu534Vj3ThPGZ6CQnNW6S3m27znFBmMZYU1Z%2FD9CF4ufvepg03sSPlf%2B6Tjb5LMuAfdawJv6xB%2F2AMT8j9HT%2BdFwYDzUm0aNm29Lz%2FKYXME%3D%7Ctkp%3ABlBMUIzxm_qsaA"
@@ -1526,6 +1532,7 @@
     "EN": "Starbucks gift voucher",
     "KO": "스타벅스 기프티콘"
    },
+   "rw": 1,
    "sort": 20,
    "tg": {
     "CAT": [
@@ -1559,6 +1566,7 @@
     "EN": "Coupang item (test)",
     "KO": "쿠팡 상품(시험)"
    },
+   "rw": 0,
    "sort": 30,
    "to": "2026-12-31",
    "url": "https://www.coupang.com/vp/products/9320256369?itemId=27623848954&vendorItemId=94586776590&sourceType=CAMPAIGN&campaignId=82&categoryId=221834&traceId=mvkn87q9"
@@ -1578,6 +1586,7 @@
     "EN": "Naver+ Store promotion",
     "KO": "네이버+ 스토어 프로모션"
    },
+   "rw": 1,
    "sort": 40,
    "to": "2026-12-31",
    "url": "https://shopping.naver.com/event/6abf135814c78778b150c9eb"
@@ -1598,6 +1607,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1626,6 +1636,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 19800,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1651,6 +1662,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 15900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1679,6 +1691,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 89000,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1707,6 +1720,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1735,6 +1749,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 9900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1763,6 +1778,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 19800,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CUSTOM": [
@@ -1788,6 +1804,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 24900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1819,6 +1836,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 8900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1847,6 +1865,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CUSTOM": [
@@ -1872,6 +1891,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 29900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1900,6 +1920,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 8900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "TRIP": [
@@ -1925,6 +1946,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 6900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "TRIP": [
@@ -1950,6 +1972,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1978,6 +2001,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 15900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -2005,6 +2029,7 @@
     "EN": "Amazon eGift Card",
     "KO": "아마존 e기프트카드"
    },
+   "rw": 0,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2035,6 +2060,7 @@
     "KO": "스타벅스 아메리카노 T 2잔"
    },
    "price": 9000,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2065,6 +2091,7 @@
     "KO": "개역개정 강대상 성경 대형"
    },
    "price": 98000,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2087,6 +2114,7 @@
     "KO": "삼다수 2L 12병"
    },
    "price": 12800,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2112,6 +2140,7 @@
     "KO": "여름성경학교 단체 티셔츠 20장"
    },
    "price": 160000,
+   "rw": 0,
    "sort": 50,
    "tg": {
     "PREP": [
@@ -2140,6 +2169,7 @@
     "KO": "교회 주방 행주 30매"
    },
    "price": 11900,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2165,6 +2195,7 @@
     "KO": "대형 들통 스테인리스 40cm"
    },
    "price": 69000,
+   "rw": 0,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2190,6 +2221,7 @@
     "KO": "KF94 마스크 대형 100매"
    },
    "price": 19900,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2212,6 +2244,7 @@
     "KO": "핸드크림 선물 세트 5종"
    },
    "price": 15900,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2249,6 +2282,7 @@
     "KO": "어린이 그림 성경"
    },
    "price": 18000,
+   "rw": 0,
    "sort": 50,
    "tg": {
     "AGE": [
@@ -2289,6 +2323,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 50,
    "tg": {
     "BOOK_SUB": [
@@ -2311,6 +2346,7 @@
     "KO": "블루투스 휴대용 스피커"
    },
    "price": 39000,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2346,6 +2382,7 @@
     "GALILEE"
    ],
    "price": 2890000,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "DAYS": [
@@ -2378,6 +2415,7 @@
     "EN": "Pre-filled Communion Cup & Wafer Set, 100",
     "KO": "성찬 컵·떡 세트 100개"
    },
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2403,6 +2441,7 @@
     "KO": "파리바게뜨 모바일 금액권 1만원"
    },
    "price": 10000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2433,6 +2472,7 @@
     "KO": "성찬기 세트 스테인리스 6인용"
    },
    "price": 128000,
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2458,6 +2498,7 @@
     "KO": "교회 행사용 떡 답례 세트 50개"
    },
    "price": 150000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2483,6 +2524,7 @@
     "KO": "선교 바자회 테이블보 5장"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2508,6 +2550,7 @@
     "KO": "대용량 물티슈 100매 10팩"
    },
    "price": 13900,
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2536,6 +2579,7 @@
     "KO": "일회용 수저 세트 500개"
    },
    "price": 21000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2561,6 +2605,7 @@
     "KO": "손소독제 펌프 500ml 6개"
    },
    "price": 16800,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2589,6 +2634,7 @@
     "KO": "립밤 3개 세트"
    },
    "price": 9900,
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2611,6 +2657,7 @@
     "KO": "성경 인물 퍼즐 100피스"
    },
    "price": 14000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "AGE": [
@@ -2642,6 +2689,7 @@
     "KO": "큰글 성경 개역개정 대 합본"
    },
    "price": 52000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "BOOK_SUB": [
@@ -2664,6 +2712,7 @@
     "KO": "무선 핀 마이크 2개"
    },
    "price": 59000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2690,6 +2739,7 @@
     "JERUSALEM"
    ],
    "price": 120000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "DAYS": [
@@ -2721,6 +2771,7 @@
     "EN": "VBS Beach Wall Cutout Set (6 pcs)",
     "KO": "여름성경학교 벽 장식 6종"
    },
+   "rw": 0,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2746,6 +2797,7 @@
     "KO": "배스킨라빈스 파인트 아이스크림"
    },
    "price": 9800,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2775,6 +2827,7 @@
     "KO": "예배당 헌금함 원목"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2797,6 +2850,7 @@
     "KO": "카누 미니 마일드 로스트 150T"
    },
    "price": 28900,
+   "rw": 0,
    "sort": 52,
    "to": "2026-12-05",
    "url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%88%84%20%EB%AF%B8%EB%8B%88%20%EB%A7%88%EC%9D%BC%EB%93%9C%20%EB%A1%9C%EC%8A%A4%ED%8A%B8%20150T",
@@ -2815,6 +2869,7 @@
     "KO": "성탄 장식 LED 별 전구"
    },
    "price": 24900,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2844,6 +2899,7 @@
     "KO": "접이식 의자 4개"
    },
    "price": 79000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2870,6 +2926,7 @@
     "KO": "보온 물통 대용량 12L"
    },
    "price": 45000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2895,6 +2952,7 @@
     "KO": "구급상자 가정용 세트"
    },
    "price": 27000,
+   "rw": 0,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2920,6 +2978,7 @@
     "KO": "바디로션 대용량 1L"
    },
    "price": 18900,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2945,6 +3004,7 @@
     "KO": "주일학교 색칠 공부 책"
    },
    "price": 6500,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "AGE": [
@@ -2976,6 +3036,7 @@
     "KO": "ESV 스터디 바이블 영문"
    },
    "price": 52000,
+   "rw": 0,
    "sort": 52,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=ESV%20%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%B0%94%EC%9D%B4%EB%B8%94%20%EC%98%81%EB%AC%B8"
@@ -2993,6 +3054,7 @@
     "KO": "빔 프로젝터 소형"
    },
    "price": 189000,
+   "rw": 0,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -3023,6 +3085,7 @@
     "JERUSALEM"
    ],
    "price": 2450000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "DAYS": [
@@ -3055,6 +3118,7 @@
     "EN": "Crystal Geyser Spring Water, 24-Pack",
     "KO": "크리스탈 가이저 생수 24병"
    },
+   "rw": 0,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3080,6 +3144,7 @@
     "KO": "CU 모바일 상품권 5천원"
    },
    "price": 5000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3106,6 +3171,7 @@
     "KO": "새찬송가 큰글 단본"
    },
    "price": 23000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "AGE": [
@@ -3134,6 +3200,7 @@
     "KO": "맥심 모카골드 커피믹스 250T"
    },
    "price": 31500,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3159,6 +3226,7 @@
     "KO": "행사용 이름표 목걸이 100개"
    },
    "price": 15900,
+   "rw": 0,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3184,6 +3252,7 @@
     "KO": "다용도 수납 정리함 3단"
    },
    "price": 29900,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3206,6 +3275,7 @@
     "KO": "전기 밥솥 30인용 업소용"
    },
    "price": 189000,
+   "rw": 0,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3232,6 +3302,7 @@
     "KO": "체온계 비접촉식"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3257,6 +3328,7 @@
     "KO": "샴푸 린스 선물 세트"
    },
    "price": 24900,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -3291,6 +3363,7 @@
     "KO": "어린이 찬양 CD 모음"
    },
    "price": 12000,
+   "rw": 0,
    "sort": 53,
    "tg": {
     "AGE": [
@@ -3328,6 +3401,7 @@
    "rank": 6,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 53,
    "tg": {
     "BOOK_SUB": [
@@ -3350,6 +3424,7 @@
     "KO": "성경 오디오 플레이어"
    },
    "price": 45000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "AGE": [
@@ -3382,6 +3457,7 @@
     "GALILEE"
    ],
    "price": 45000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "DAYS": [
@@ -3413,6 +3489,7 @@
     "EN": "Bounty Quick-Size Paper Towels",
     "KO": "바운티 키친타월 8롤"
    },
+   "rw": 0,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -3435,6 +3512,7 @@
     "KO": "투썸플레이스 케이크 교환권"
    },
    "price": 36000,
+   "rw": 1,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -3465,6 +3543,7 @@
     "KO": "강단 꽃꽂이 오아시스 20개"
    },
    "price": 18000,
+   "rw": 0,
    "sort": 54,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EA%B0%95%EB%8B%A8%20%EA%BD%83%EA%BD%82%EC%9D%B4%20%EC%98%A4%EC%95%84%EC%8B%9C%EC%8A%A4%2020%EA%B0%9C"
@@ -3482,6 +3561,7 @@
     "KO": "컵라면 육개장 사발면 24개"
    },
    "price": 19900,
+   "rw": 1,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -3507,6 +3587,7 @@
     "KO": "부활절 달걀 포장 상자 50개"
    },
    "price": 12500,
+   "rw": 1,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -3541,6 +3622,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 54,
    "tg": {
     "BOOK_SUB": [
@@ -3572,6 +3654,7 @@
     "EPHESUS"
    ],
    "price": 2490000,
+   "rw": 1,
    "sort": 54,
    "tg": {
     "DAYS": [
@@ -3604,6 +3687,7 @@
     "EN": "CAROTE Nonstick Frying Pan 8\"",
     "KO": "카로테 논스틱 프라이팬 20cm"
    },
+   "rw": 0,
    "sort": 55,
    "tg": {
     "CAT": [
@@ -3638,6 +3722,7 @@
     "CORINTH"
    ],
    "price": 2690000,
+   "rw": 1,
    "sort": 55,
    "tg": {
     "DAYS": [
@@ -3672,6 +3757,7 @@
     "KO": "하나님의 임재 연습"
    },
    "price": 9800,
+   "rw": 1,
    "sort": 55,
    "tg": {
     "BOOK_SUB": [
@@ -3696,6 +3782,7 @@
     "EN": "Mini First Aid Kit, 150 pcs",
     "KO": "휴대용 구급상자 150종"
    },
+   "rw": 0,
    "sort": 56,
    "tg": {
     "CAT": [
@@ -3732,6 +3819,7 @@
     "CAIRO"
    ],
    "price": 2390000,
+   "rw": 1,
    "sort": 56,
    "tg": {
     "DAYS": [
@@ -3767,6 +3855,7 @@
    "rank": 4,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 56,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%B2%9C%EB%A1%9C%EC%97%AD%EC%A0%95"
@@ -3786,6 +3875,7 @@
     "EN": "Shea Butter Hand Cream Gift Set",
     "KO": "시어버터 핸드크림 선물 세트"
    },
+   "rw": 0,
    "sort": 57,
    "tg": {
     "CAT": [
@@ -3828,6 +3918,7 @@
     "AMMAN"
    ],
    "price": 180000,
+   "rw": 1,
    "sort": 57,
    "tg": {
     "DAYS": [
@@ -3861,6 +3952,7 @@
     "KO": "산상수훈 강해"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 57,
    "tg": {
     "BOOK_SUB": [
@@ -3885,6 +3977,7 @@
     "EN": "The Complete Illustrated Children's Bible",
     "KO": "그림으로 보는 어린이 성경"
    },
+   "rw": 0,
    "sort": 58,
    "tg": {
     "AGE": [
@@ -3924,6 +4017,7 @@
     "ROME"
    ],
    "price": 69000,
+   "rw": 1,
    "sort": 58,
    "tg": {
     "DAYS": [
@@ -3956,6 +4050,7 @@
     "KO": "로마서 강해 1"
    },
    "price": 28000,
+   "rw": 0,
    "sort": 58,
    "tg": {
     "BOOK_SUB": [
@@ -3983,6 +4078,7 @@
     "EN": "ESV Single Column Journaling Bible",
     "KO": "ESV 노트 성경(저널링 바이블)"
    },
+   "rw": 0,
    "sort": 59,
    "tg": {
     "BOOK_SUB": [
@@ -4008,6 +4104,7 @@
     "JEJU"
    ],
    "price": 320000,
+   "rw": 1,
    "sort": 59,
    "tg": {
     "TOUR": [
@@ -4040,6 +4137,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 59,
    "tg": {
     "BOOK_SUB": [
@@ -4065,6 +4163,7 @@
     "EN": "Wireless Earbuds, Bluetooth 6.0",
     "KO": "블루투스 무선 이어폰"
    },
+   "rw": 0,
    "sort": 60,
    "tg": {
     "CAT": [
@@ -4100,6 +4199,7 @@
     "BUSAN"
    ],
    "price": 158000,
+   "rw": 1,
    "sort": 60,
    "tg": {
     "TOUR": [
@@ -4129,6 +4229,7 @@
     "KO": "조직신학 개론"
    },
    "price": 38000,
+   "rw": 0,
    "sort": 60,
    "tg": {
     "BOOK_SUB": [
@@ -4158,6 +4259,7 @@
     "TOKYO"
    ],
    "price": 890000,
+   "rw": 1,
    "sort": 61,
    "tg": {
     "DAYS": [
@@ -4193,6 +4295,7 @@
    "rank": 5,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 61,
    "tg": {
     "BOOK_SUB": [
@@ -4218,6 +4321,7 @@
     "DANANG"
    ],
    "price": 410000,
+   "rw": 1,
    "sort": 62,
    "tg": {
     "TOUR": [
@@ -4247,6 +4351,7 @@
     "KO": "5가지 사랑의 언어"
    },
    "price": 15000,
+   "rw": 0,
    "sort": 62,
    "tg": {
     "BOOK_SUB": [
@@ -4272,6 +4377,7 @@
     "KO": "고백록"
    },
    "price": 16000,
+   "rw": 1,
    "sort": 63,
    "tg": {
     "BOOK_SUB": [
@@ -4306,6 +4412,7 @@
     "BETHLEHEM"
    ],
    "price": 3390000,
+   "rw": 1,
    "sort": 63,
    "to": "",
    "tt": "SMALL",
@@ -4330,6 +4437,7 @@
    "rank": 7,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 64,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%ED%97%88%EB%93%9C%EC%8A%A8%20%ED%85%8C%EC%9D%BC%EB%9F%AC%EC%9D%98%20%EC%98%81%EC%A0%81%20%EB%B9%84%EB%B0%80"
@@ -4357,6 +4465,7 @@
     "ISTANBUL"
    ],
    "price": 2790000,
+   "rw": 1,
    "sort": 64,
    "to": "",
    "tt": "SMALL",
@@ -4381,6 +4490,7 @@
    "rank": 8,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 65,
    "tg": {
     "BOOK_SUB": [
@@ -4412,6 +4522,7 @@
     "JERUSALEM"
    ],
    "price": 2190000,
+   "rw": 1,
    "sort": 65,
    "to": "",
    "tt": "SMALL",
@@ -4433,6 +4544,7 @@
     "KO": "십대를 위한 큐티 첫걸음"
    },
    "price": 9000,
+   "rw": 0,
    "sort": 66,
    "tg": {
     "BOOK_SUB": [
@@ -4465,6 +4577,7 @@
     "ATHENS"
    ],
    "price": 2590000,
+   "rw": 1,
    "sort": 66,
    "to": "",
    "tt": "SMALL",
@@ -4489,6 +4602,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 67,
    "tg": {
     "BOOK_SUB": [
@@ -4515,6 +4629,7 @@
     "JERUSALEM"
    ],
    "price": 350000,
+   "rw": 1,
    "sort": 67,
    "to": "",
    "tt": "PRIVATE",
@@ -4539,6 +4654,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 68,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%B1%84%EC%8B%9D%EC%A3%BC%EC%9D%98%EC%9E%90"
@@ -4561,6 +4677,7 @@
     "TURKEY"
    ],
    "price": 520000,
+   "rw": 1,
    "sort": 68,
    "to": "",
    "tt": "PRIVATE",
@@ -4585,6 +4702,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 69,
    "tg": {
     "BOOK_SUB": [
@@ -4614,6 +4732,7 @@
     "ROME"
    ],
    "price": 980000,
+   "rw": 1,
    "sort": 69,
    "to": "",
    "tt": "PRIVATE",
@@ -4638,6 +4757,7 @@
    "rank": 4,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 70,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%AA%AC%EB%93%9C"
@@ -4660,6 +4780,7 @@
     "EGYPT"
    ],
    "price": 210000,
+   "rw": 1,
    "sort": 70,
    "to": "",
    "tt": "PRIVATE",
@@ -4684,6 +4805,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 71,
    "tg": {
     "BOOK_SUB": [
@@ -4717,6 +4839,7 @@
     "ROME"
    ],
    "price": 4590000,
+   "rw": 1,
    "sort": 71,
    "to": "",
    "tt": "CRUISE",
@@ -4741,6 +4864,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 72,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%B4%9D%20%EA%B7%A0%20%EC%87%A0"
@@ -4766,6 +4890,7 @@
     "CAIRO"
    ],
    "price": 3190000,
+   "rw": 1,
    "sort": 72,
    "to": "",
    "tt": "CRUISE",
@@ -4790,6 +4915,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 73,
    "tg": {
     "BOOK_SUB": [
@@ -4816,6 +4942,7 @@
     "BETHLEHEM"
    ],
    "price": 95000,
+   "rw": 1,
    "sort": 73,
    "to": "",
    "tt": "DAY",
@@ -4840,6 +4967,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 74,
    "to": "2026-12-05",
    "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%A3%BC%20%EC%9E%91%EC%9D%80%20%EC%8A%B5%EA%B4%80%EC%9D%98%20%ED%9E%98",
@@ -4863,6 +4991,7 @@
     "GALILEE"
    ],
    "price": 88000,
+   "rw": 1,
    "sort": 74,
    "to": "",
    "tt": "DAY",
@@ -4887,6 +5016,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 75,
    "tg": {
     "BOOK_SUB": [
@@ -4914,6 +5044,7 @@
     "CORINTH"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 75,
    "to": "",
    "tt": "DAY",
@@ -4938,6 +5069,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 76,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EC%9B%80%EB%B0%9B%EC%9D%84%20%EC%9A%A9%EA%B8%B0"
@@ -4960,6 +5092,7 @@
     "TURKEY"
    ],
    "price": 99000,
+   "rw": 1,
    "sort": 76,
    "to": "",
    "tt": "DAY",
@@ -4984,6 +5117,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 77,
    "tg": {
     "BOOK_SUB": [
@@ -5015,6 +5149,7 @@
     "GREECE"
    ],
    "price": 1590000,
+   "rw": 1,
    "sort": 77,
    "to": "",
    "tt": "PACKAGE",
@@ -5039,6 +5174,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 78,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EB%B6%80%EC%9D%98%20%EC%B6%94%EC%9B%94%EC%B0%A8%EC%84%A0"
@@ -5066,6 +5202,7 @@
     "JERUSALEM"
    ],
    "price": 4290000,
+   "rw": 1,
    "sort": 78,
    "to": "",
    "tt": "PACKAGE",
@@ -5090,6 +5227,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 79,
    "tg": {
     "BOOK_SUB": [
@@ -5121,6 +5259,7 @@
     "TURKEY"
    ],
    "price": 1990000,
+   "rw": 1,
    "sort": 79,
    "to": "",
    "tt": "PACKAGE",
@@ -5145,6 +5284,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 80,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%A0%80%EC%86%8D%EB%85%B8%ED%99%94%20%EC%8B%9D%EC%82%AC%EB%B2%95"
@@ -5170,6 +5310,7 @@
     "OSAKA"
    ],
    "price": 1090000,
+   "rw": 1,
    "sort": 80,
    "to": "",
    "tt": "SMALL",
@@ -5194,6 +5335,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 81,
    "tg": {
     "BOOK_SUB": [
@@ -5223,6 +5365,7 @@
     "FUKUOKA"
    ],
    "price": 790000,
+   "rw": 1,
    "sort": 81,
    "to": "",
    "tt": "SMALL",
@@ -5247,6 +5390,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 82,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%A7%91%EB%B0%A5%20%EA%B8%B0%EB%B3%B8%20%EB%B0%98%EC%B0%AC"
@@ -5272,6 +5416,7 @@
     "JEJU"
    ],
    "price": 450000,
+   "rw": 1,
    "sort": 82,
    "to": "",
    "tt": "SMALL",
@@ -5296,6 +5441,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 83,
    "tg": {
     "BOOK_SUB": [
@@ -5321,6 +5467,7 @@
     "CEBU"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 83,
    "to": "",
    "tt": "SMALL",
@@ -5345,6 +5492,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 84,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EA%B5%AC%EB%A6%84%EB%B9%B5"
@@ -5366,6 +5514,7 @@
     "BANGKOK"
    ],
    "price": 59000,
+   "rw": 1,
    "sort": 84,
    "to": "",
    "tt": "DAY",
@@ -5390,6 +5539,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 85,
    "tg": {
     "BOOK_SUB": [
@@ -5416,6 +5566,7 @@
     "DANANG"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 85,
    "to": "",
    "tt": "DAY",
@@ -5438,6 +5589,7 @@
     "HOCHIMINH"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 86,
    "to": "",
    "tt": "DAY",
@@ -5460,6 +5612,7 @@
     "TOKYO"
    ],
    "price": 98000,
+   "rw": 1,
    "sort": 87,
    "to": "",
    "tt": "DAY",
@@ -5482,6 +5635,7 @@
     "SEOUL"
    ],
    "price": 39000,
+   "rw": 1,
    "sort": 88,
    "to": "",
    "tt": "DAY",
@@ -5504,6 +5658,7 @@
     "NHATRANG"
    ],
    "price": 380000,
+   "rw": 1,
    "sort": 89,
    "to": "",
    "tt": "PRIVATE",
@@ -5526,6 +5681,7 @@
     "OKINAWA"
    ],
    "price": 560000,
+   "rw": 1,
    "sort": 90,
    "to": "",
    "tt": "PRIVATE",
@@ -5547,6 +5703,7 @@
     "HAWAII"
    ],
    "price": 420000,
+   "rw": 1,
    "sort": 91,
    "to": "",
    "tt": "PRIVATE",
@@ -5573,6 +5730,7 @@
     "SINGAPORE"
    ],
    "price": 1890000,
+   "rw": 1,
    "sort": 92,
    "to": "",
    "tt": "CRUISE",
@@ -5599,6 +5757,7 @@
     "FUKUOKA"
    ],
    "price": 1290000,
+   "rw": 1,
    "sort": 93,
    "to": "",
    "tt": "CRUISE",
@@ -5621,6 +5780,7 @@
     "HANOI"
    ],
    "price": 330000,
+   "rw": 1,
    "sort": 94,
    "to": "",
    "tt": "CRUISE",
@@ -5647,6 +5807,7 @@
     "PARIS"
    ],
    "price": 3290000,
+   "rw": 1,
    "sort": 95,
    "to": "",
    "tt": "PACKAGE",
@@ -5673,6 +5834,7 @@
     "TAIPEI"
    ],
    "price": 690000,
+   "rw": 1,
    "sort": 96,
    "to": "",
    "tt": "PACKAGE",
@@ -5698,6 +5860,7 @@
     "HONGKONG"
    ],
    "price": 750000,
+   "rw": 1,
    "sort": 97,
    "to": "",
    "tt": "PACKAGE",
@@ -5724,6 +5887,7 @@
     "GUAM"
    ],
    "price": 1190000,
+   "rw": 1,
    "sort": 98,
    "to": "",
    "tt": "PACKAGE",
@@ -5749,6 +5913,7 @@
     "SAPPORO"
    ],
    "price": 1350000,
+   "rw": 1,
    "sort": 99,
    "to": "",
    "tt": "PACKAGE",
@@ -5775,6 +5940,7 @@
     "PHUKET"
    ],
    "price": 990000,
+   "rw": 1,
    "sort": 100,
    "to": "",
    "tt": "PACKAGE",
@@ -5802,6 +5968,7 @@
     "BANGKOK"
    ],
    "price": 890000,
+   "rw": 1,
    "sort": 101,
    "to": "",
    "tt": "PACKAGE",
@@ -5824,6 +5991,7 @@
     "JERUSALEM"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 102,
    "to": "",
    "tt": "DAY",
@@ -5845,6 +6013,7 @@
     "JERUSALEM"
    ],
    "price": 52000,
+   "rw": 1,
    "sort": 103,
    "to": "",
    "tt": "PACKAGE",
@@ -5866,6 +6035,7 @@
     "JERUSALEM"
    ],
    "price": 24000,
+   "rw": 1,
    "sort": 104,
    "to": "",
    "tt": "PACKAGE",
@@ -5888,6 +6058,7 @@
     "GALILEE"
    ],
    "price": 115000,
+   "rw": 1,
    "sort": 105,
    "to": "",
    "tt": "DAY",
@@ -5910,6 +6081,7 @@
     "GALILEE"
    ],
    "price": 68000,
+   "rw": 1,
    "sort": 106,
    "to": "",
    "tt": "DAY",
@@ -5932,6 +6104,7 @@
     "NAZARETH"
    ],
    "price": 59000,
+   "rw": 1,
    "sort": 107,
    "to": "",
    "tt": "DAY",
@@ -5953,6 +6126,7 @@
     "BETHLEHEM"
    ],
    "price": 65000,
+   "rw": 1,
    "sort": 108,
    "to": "",
    "tt": "PACKAGE",
@@ -5976,6 +6150,7 @@
     "TURKEY"
    ],
    "price": 240000,
+   "rw": 1,
    "sort": 109,
    "to": "",
    "tt": "PRIVATE",
@@ -5999,6 +6174,7 @@
     "TURKEY"
    ],
    "price": 89000,
+   "rw": 1,
    "sort": 110,
    "to": "",
    "tt": "DAY",
@@ -6020,6 +6196,7 @@
     "ISTANBUL"
    ],
    "price": 35000,
+   "rw": 1,
    "sort": 111,
    "to": "",
    "tt": "PACKAGE",
@@ -6042,6 +6219,7 @@
     "TURKEY"
    ],
    "price": 290000,
+   "rw": 1,
    "sort": 112,
    "to": "",
    "tt": "PACKAGE",
@@ -6064,6 +6242,7 @@
     "CAPPADOCIA"
    ],
    "price": 92000,
+   "rw": 1,
    "sort": 113,
    "to": "",
    "tt": "DAY",
@@ -6086,6 +6265,7 @@
     "GREECE"
    ],
    "price": 42000,
+   "rw": 1,
    "sort": 114,
    "to": "",
    "tt": "PACKAGE",
@@ -6109,6 +6289,7 @@
     "GREECE"
    ],
    "price": 76000,
+   "rw": 1,
    "sort": 115,
    "to": "",
    "tt": "DAY",
@@ -6131,6 +6312,7 @@
     "GREECE"
    ],
    "price": 48000,
+   "rw": 1,
    "sort": 116,
    "to": "",
    "tt": "PACKAGE",
@@ -6154,6 +6336,7 @@
     "EGYPT"
    ],
    "price": 98000,
+   "rw": 1,
    "sort": 117,
    "to": "",
    "tt": "DAY",
@@ -6176,6 +6359,7 @@
     "CAIRO"
    ],
    "price": 54000,
+   "rw": 1,
    "sort": 118,
    "to": "",
    "tt": "DAY",
@@ -6199,6 +6383,7 @@
     "JORDAN"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 119,
    "to": "",
    "tt": "DAY",
@@ -6222,6 +6407,7 @@
     "JORDAN"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 120,
    "to": "",
    "tt": "DAY",
@@ -6243,6 +6429,7 @@
     "ROME"
    ],
    "price": 46000,
+   "rw": 1,
    "sort": 121,
    "to": "",
    "tt": "PACKAGE",
@@ -6264,6 +6451,7 @@
     "ROME"
    ],
    "price": 72000,
+   "rw": 1,
    "sort": 122,
    "to": "",
    "tt": "PACKAGE",
@@ -6286,6 +6474,7 @@
     "JEJU"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 123,
    "to": "",
    "tt": "DAY",
@@ -6307,6 +6496,7 @@
     "JEJU"
    ],
    "price": 18000,
+   "rw": 1,
    "sort": 124,
    "to": "",
    "tt": "PACKAGE",
@@ -6329,6 +6519,7 @@
     "BUSAN"
    ],
    "price": 20000,
+   "rw": 1,
    "sort": 125,
    "to": "",
    "tt": "DAY",
@@ -6350,6 +6541,7 @@
     "BUSAN"
    ],
    "price": 30000,
+   "rw": 1,
    "sort": 126,
    "to": "",
    "tt": "PACKAGE",
@@ -6371,6 +6563,7 @@
     "SEOUL"
    ],
    "price": 25000,
+   "rw": 1,
    "sort": 127,
    "to": "",
    "tt": "PACKAGE",
@@ -6392,6 +6585,7 @@
     "TOKYO"
    ],
    "price": 28000,
+   "rw": 1,
    "sort": 128,
    "to": "",
    "tt": "PACKAGE",
@@ -6414,6 +6608,7 @@
     "TOKYO"
    ],
    "price": 79000,
+   "rw": 1,
    "sort": 129,
    "to": "",
    "tt": "DAY",
@@ -6436,6 +6631,7 @@
     "OSAKA"
    ],
    "price": 33000,
+   "rw": 1,
    "sort": 130,
    "to": "",
    "tt": "DAY",
@@ -6458,6 +6654,7 @@
     "OSAKA"
    ],
    "price": 69000,
+   "rw": 1,
    "sort": 131,
    "to": "",
    "tt": "DAY",
@@ -6480,6 +6677,7 @@
     "FUKUOKA"
    ],
    "price": 65000,
+   "rw": 1,
    "sort": 132,
    "to": "",
    "tt": "DAY",
@@ -6501,6 +6699,7 @@
     "DANANG"
    ],
    "price": 45000,
+   "rw": 1,
    "sort": 133,
    "to": "",
    "tt": "PACKAGE",
@@ -6523,6 +6722,7 @@
     "HOCHIMINH"
    ],
    "price": 32000,
+   "rw": 1,
    "sort": 134,
    "to": "",
    "tt": "DAY",
@@ -6545,6 +6745,7 @@
     "HANOI"
    ],
    "price": 58000,
+   "rw": 1,
    "sort": 135,
    "to": "",
    "tt": "DAY",
@@ -6567,6 +6768,7 @@
     "BANGKOK"
    ],
    "price": 52000,
+   "rw": 1,
    "sort": 136,
    "to": "",
    "tt": "DAY",
@@ -6589,6 +6791,7 @@
     "CEBU"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 137,
    "to": "",
    "tt": "DAY",
@@ -6611,6 +6814,7 @@
     "TAIPEI"
    ],
    "price": 39000,
+   "rw": 1,
    "sort": 138,
    "to": "",
    "tt": "DAY",
@@ -6632,6 +6836,7 @@
     "SINGAPORE"
    ],
    "price": 27000,
+   "rw": 1,
    "sort": 139,
    "to": "",
    "tt": "PACKAGE",
@@ -6653,6 +6858,7 @@
     "HONGKONG"
    ],
    "price": 22000,
+   "rw": 1,
    "sort": 140,
    "to": "",
    "tt": "PACKAGE",
@@ -6674,6 +6880,7 @@
     "PARIS"
    ],
    "price": 29000,
+   "rw": 1,
    "sort": 141,
    "to": "",
    "tt": "PACKAGE",
@@ -6696,6 +6903,7 @@
     "PARIS"
    ],
    "price": 165000,
+   "rw": 1,
    "sort": 142,
    "to": "",
    "tt": "DAY",
@@ -6718,6 +6926,7 @@
     "GUAM"
    ],
    "price": 62000,
+   "rw": 1,
    "sort": 143,
    "to": "",
    "tt": "CRUISE",
@@ -6740,6 +6949,7 @@
     "HAWAII"
    ],
    "price": 88000,
+   "rw": 1,
    "sort": 144,
    "to": "",
    "tt": "DAY",
@@ -6762,6 +6972,7 @@
     "SAPPORO"
    ],
    "price": 72000,
+   "rw": 1,
    "sort": 145,
    "to": "",
    "tt": "DAY",
@@ -6784,6 +6995,7 @@
     "PHUKET"
    ],
    "price": 75000,
+   "rw": 1,
    "sort": 146,
    "to": "",
    "tt": "DAY",
@@ -6806,6 +7018,7 @@
     "NHATRANG"
    ],
    "price": 42000,
+   "rw": 1,
    "sort": 147,
    "to": "",
    "tt": "DAY",
@@ -6827,6 +7040,7 @@
     "OKINAWA"
    ],
    "price": 23000,
+   "rw": 1,
    "sort": 148,
    "to": "",
    "tt": "PACKAGE",
@@ -6854,6 +7068,7 @@
     "BETHLEHEM"
    ],
    "price": 707000,
+   "rw": 1,
    "sort": 900,
    "to": "",
    "tt": "FLIGHT",
@@ -6881,6 +7096,7 @@
     "BETHLEHEM"
    ],
    "price": 650000,
+   "rw": 1,
    "sort": 901,
    "to": "",
    "tt": "FLIGHT",
@@ -6902,6 +7118,7 @@
     "KO": "텔아비브 → 인천 대한항공 KE566"
    },
    "price": 673000,
+   "rw": 1,
    "sort": 902,
    "to": "",
    "tt": "FLIGHT",
@@ -6923,6 +7140,7 @@
     "KO": "텔아비브 → 인천 아시아나항공 OZ567"
    },
    "price": 619000,
+   "rw": 1,
    "sort": 903,
    "to": "",
    "tt": "FLIGHT",
@@ -6948,6 +7166,7 @@
     "AMMAN"
    ],
    "price": 716000,
+   "rw": 1,
    "sort": 904,
    "to": "",
    "tt": "FLIGHT",
@@ -6973,6 +7192,7 @@
     "AMMAN"
    ],
    "price": 659000,
+   "rw": 1,
    "sort": 905,
    "to": "",
    "tt": "FLIGHT",
@@ -6994,6 +7214,7 @@
     "KO": "암만 → 인천 대한항공 KE539"
    },
    "price": 688000,
+   "rw": 1,
    "sort": 906,
    "to": "",
    "tt": "FLIGHT",
@@ -7015,6 +7236,7 @@
     "KO": "암만 → 인천 아시아나항공 OZ540"
    },
    "price": 633000,
+   "rw": 1,
    "sort": 907,
    "to": "",
    "tt": "FLIGHT",
@@ -7040,6 +7262,7 @@
     "ISTANBUL"
    ],
    "price": 679000,
+   "rw": 1,
    "sort": 908,
    "to": "",
    "tt": "FLIGHT",
@@ -7065,6 +7288,7 @@
     "ISTANBUL"
    ],
    "price": 624000,
+   "rw": 1,
    "sort": 909,
    "to": "",
    "tt": "FLIGHT",
@@ -7086,6 +7310,7 @@
     "KO": "이스탄불 → 인천 대한항공 KE560"
    },
    "price": 645000,
+   "rw": 1,
    "sort": 910,
    "to": "",
    "tt": "FLIGHT",
@@ -7107,6 +7332,7 @@
     "KO": "이스탄불 → 인천 아시아나항공 OZ561"
    },
    "price": 593000,
+   "rw": 1,
    "sort": 911,
    "to": "",
    "tt": "FLIGHT",
@@ -7133,6 +7359,7 @@
     "CORINTH"
    ],
    "price": 740000,
+   "rw": 1,
    "sort": 912,
    "to": "",
    "tt": "FLIGHT",
@@ -7159,6 +7386,7 @@
     "CORINTH"
    ],
    "price": 680000,
+   "rw": 1,
    "sort": 913,
    "to": "",
    "tt": "FLIGHT",
@@ -7180,6 +7408,7 @@
     "KO": "아테네 → 인천 대한항공 KE541"
    },
    "price": 711000,
+   "rw": 1,
    "sort": 914,
    "to": "",
    "tt": "FLIGHT",
@@ -7201,6 +7430,7 @@
     "KO": "아테네 → 인천 아시아나항공 OZ542"
    },
    "price": 654000,
+   "rw": 1,
    "sort": 915,
    "to": "",
    "tt": "FLIGHT",
@@ -7225,6 +7455,7 @@
     "ROME"
    ],
    "price": 791000,
+   "rw": 1,
    "sort": 916,
    "to": "",
    "tt": "FLIGHT",
@@ -7249,6 +7480,7 @@
     "ROME"
    ],
    "price": 727000,
+   "rw": 1,
    "sort": 917,
    "to": "",
    "tt": "FLIGHT",
@@ -7270,6 +7502,7 @@
     "KO": "로마 → 인천 대한항공 KE536"
    },
    "price": 757000,
+   "rw": 1,
    "sort": 918,
    "to": "",
    "tt": "FLIGHT",
@@ -7291,6 +7524,7 @@
     "KO": "로마 → 인천 아시아나항공 OZ537"
    },
    "price": 696000,
+   "rw": 1,
    "sort": 919,
    "to": "",
    "tt": "FLIGHT",
@@ -7316,6 +7550,7 @@
     "CAIRO"
    ],
    "price": 763000,
+   "rw": 1,
    "sort": 920,
    "to": "",
    "tt": "FLIGHT",
@@ -7341,6 +7576,7 @@
     "CAIRO"
    ],
    "price": 702000,
+   "rw": 1,
    "sort": 921,
    "to": "",
    "tt": "FLIGHT",
@@ -7362,6 +7598,7 @@
     "KO": "카이로 → 인천 대한항공 KE525"
    },
    "price": 735000,
+   "rw": 1,
    "sort": 922,
    "to": "",
    "tt": "FLIGHT",
@@ -7383,6 +7620,7 @@
     "KO": "카이로 → 인천 아시아나항공 OZ526"
    },
    "price": 676000,
+   "rw": 1,
    "sort": 923,
    "to": "",
    "tt": "FLIGHT",
@@ -7407,6 +7645,7 @@
     "EPHESUS"
    ],
    "price": 740000,
+   "rw": 1,
    "sort": 924,
    "to": "",
    "tt": "FLIGHT",
@@ -7431,6 +7670,7 @@
     "EPHESUS"
    ],
    "price": 680000,
+   "rw": 1,
    "sort": 925,
    "to": "",
    "tt": "FLIGHT",
@@ -7452,6 +7692,7 @@
     "KO": "이즈미르 → 인천 대한항공 KE519"
    },
    "price": 711000,
+   "rw": 1,
    "sort": 926,
    "to": "",
    "tt": "FLIGHT",
@@ -7473,6 +7714,7 @@
     "KO": "이즈미르 → 인천 아시아나항공 OZ520"
    },
    "price": 654000,
+   "rw": 1,
    "sort": 927,
    "to": "",
    "tt": "FLIGHT",
@@ -7497,6 +7739,7 @@
     "CAPPADOCIA"
    ],
    "price": 763000,
+   "rw": 1,
    "sort": 928,
    "to": "",
    "tt": "FLIGHT",
@@ -7521,6 +7764,7 @@
     "CAPPADOCIA"
    ],
    "price": 702000,
+   "rw": 1,
    "sort": 929,
    "to": "",
    "tt": "FLIGHT",
@@ -7542,6 +7786,7 @@
     "KO": "네브셰히르 → 인천 대한항공 KE549"
    },
    "price": 735000,
+   "rw": 1,
    "sort": 930,
    "to": "",
    "tt": "FLIGHT",
@@ -7563,6 +7808,7 @@
     "KO": "네브셰히르 → 인천 아시아나항공 OZ550"
    },
    "price": 676000,
+   "rw": 1,
    "sort": 931,
    "to": "",
    "tt": "FLIGHT",
@@ -7587,6 +7833,7 @@
     "THESSALONIKI"
    ],
    "price": 810000,
+   "rw": 1,
    "sort": 932,
    "to": "",
    "tt": "FLIGHT",
@@ -7611,6 +7858,7 @@
     "THESSALONIKI"
    ],
    "price": 745000,
+   "rw": 1,
    "sort": 933,
    "to": "",
    "tt": "FLIGHT",
@@ -7632,6 +7880,7 @@
     "KO": "데살로니가 → 인천 대한항공 KE549"
    },
    "price": 782000,
+   "rw": 1,
    "sort": 934,
    "to": "",
    "tt": "FLIGHT",
@@ -7653,6 +7902,7 @@
     "KO": "데살로니가 → 인천 아시아나항공 OZ550"
    },
    "price": 719000,
+   "rw": 1,
    "sort": 935,
    "to": "",
    "tt": "FLIGHT",
@@ -7677,6 +7927,7 @@
     "TOKYO"
    ],
    "price": 163000,
+   "rw": 1,
    "sort": 936,
    "to": "",
    "tt": "FLIGHT",
@@ -7701,6 +7952,7 @@
     "TOKYO"
    ],
    "price": 150000,
+   "rw": 1,
    "sort": 937,
    "to": "",
    "tt": "FLIGHT",
@@ -7722,6 +7974,7 @@
     "KO": "도쿄 → 인천 대한항공 KE572"
    },
    "price": 130000,
+   "rw": 1,
    "sort": 938,
    "to": "",
    "tt": "FLIGHT",
@@ -7743,6 +7996,7 @@
     "KO": "도쿄 → 인천 아시아나항공 OZ573"
    },
    "price": 119000,
+   "rw": 1,
    "sort": 939,
    "to": "",
    "tt": "FLIGHT",
@@ -7767,6 +8021,7 @@
     "TOKYO"
    ],
    "price": 147000,
+   "rw": 1,
    "sort": 940,
    "to": "",
    "tt": "FLIGHT",
@@ -7791,6 +8046,7 @@
     "TOKYO"
    ],
    "price": 135000,
+   "rw": 1,
    "sort": 941,
    "to": "",
    "tt": "FLIGHT",
@@ -7812,6 +8068,7 @@
     "KO": "도쿄 → 김포 대한항공 KE582"
    },
    "price": 113000,
+   "rw": 1,
    "sort": 942,
    "to": "",
    "tt": "FLIGHT",
@@ -7833,6 +8090,7 @@
     "KO": "도쿄 → 김포 아시아나항공 OZ583"
    },
    "price": 104000,
+   "rw": 1,
    "sort": 943,
    "to": "",
    "tt": "FLIGHT",
@@ -7857,6 +8115,7 @@
     "TOKYO"
    ],
    "price": 147000,
+   "rw": 1,
    "sort": 944,
    "to": "",
    "tt": "FLIGHT",
@@ -7881,6 +8140,7 @@
     "TOKYO"
    ],
    "price": 135000,
+   "rw": 1,
    "sort": 945,
    "to": "",
    "tt": "FLIGHT",
@@ -7905,6 +8165,7 @@
     "BUSAN"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 946,
    "to": "",
    "tt": "FLIGHT",
@@ -7929,6 +8190,7 @@
     "BUSAN"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 947,
    "to": "",
    "tt": "FLIGHT",
@@ -7953,6 +8215,7 @@
     "OSAKA"
    ],
    "price": 135000,
+   "rw": 1,
    "sort": 948,
    "to": "",
    "tt": "FLIGHT",
@@ -7977,6 +8240,7 @@
     "OSAKA"
    ],
    "price": 124000,
+   "rw": 1,
    "sort": 949,
    "to": "",
    "tt": "FLIGHT",
@@ -7998,6 +8262,7 @@
     "KO": "오사카 → 인천 대한항공 KE547"
    },
    "price": 102000,
+   "rw": 1,
    "sort": 950,
    "to": "",
    "tt": "FLIGHT",
@@ -8019,6 +8284,7 @@
     "KO": "오사카 → 인천 아시아나항공 OZ548"
    },
    "price": 94000,
+   "rw": 1,
    "sort": 951,
    "to": "",
    "tt": "FLIGHT",
@@ -8043,6 +8309,7 @@
     "OSAKA"
    ],
    "price": 119000,
+   "rw": 1,
    "sort": 952,
    "to": "",
    "tt": "FLIGHT",
@@ -8067,6 +8334,7 @@
     "OSAKA"
    ],
    "price": 109000,
+   "rw": 1,
    "sort": 953,
    "to": "",
    "tt": "FLIGHT",
@@ -8088,6 +8356,7 @@
     "KO": "오사카 → 김포 대한항공 KE557"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 954,
    "to": "",
    "tt": "FLIGHT",
@@ -8109,6 +8378,7 @@
     "KO": "오사카 → 김포 아시아나항공 OZ558"
    },
    "price": 78000,
+   "rw": 1,
    "sort": 955,
    "to": "",
    "tt": "FLIGHT",
@@ -8133,6 +8403,7 @@
     "OSAKA"
    ],
    "price": 119000,
+   "rw": 1,
    "sort": 956,
    "to": "",
    "tt": "FLIGHT",
@@ -8157,6 +8428,7 @@
     "OSAKA"
    ],
    "price": 109000,
+   "rw": 1,
    "sort": 957,
    "to": "",
    "tt": "FLIGHT",
@@ -8181,6 +8453,7 @@
     "BUSAN"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 958,
    "to": "",
    "tt": "FLIGHT",
@@ -8205,6 +8478,7 @@
     "BUSAN"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 959,
    "to": "",
    "tt": "FLIGHT",
@@ -8229,6 +8503,7 @@
     "FUKUOKA"
    ],
    "price": 107000,
+   "rw": 1,
    "sort": 960,
    "to": "",
    "tt": "FLIGHT",
@@ -8253,6 +8528,7 @@
     "FUKUOKA"
    ],
    "price": 99000,
+   "rw": 1,
    "sort": 961,
    "to": "",
    "tt": "FLIGHT",
@@ -8274,6 +8550,7 @@
     "KO": "후쿠오카 → 인천 대한항공 KE550"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 962,
    "to": "",
    "tt": "FLIGHT",
@@ -8295,6 +8572,7 @@
     "KO": "후쿠오카 → 인천 아시아나항공 OZ551"
    },
    "price": 78000,
+   "rw": 1,
    "sort": 963,
    "to": "",
    "tt": "FLIGHT",
@@ -8319,6 +8597,7 @@
     "FUKUOKA"
    ],
    "price": 91000,
+   "rw": 1,
    "sort": 964,
    "to": "",
    "tt": "FLIGHT",
@@ -8343,6 +8622,7 @@
     "FUKUOKA"
    ],
    "price": 83000,
+   "rw": 1,
    "sort": 965,
    "to": "",
    "tt": "FLIGHT",
@@ -8367,6 +8647,7 @@
     "BUSAN"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 966,
    "to": "",
    "tt": "FLIGHT",
@@ -8391,6 +8672,7 @@
     "BUSAN"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 967,
    "to": "",
    "tt": "FLIGHT",
@@ -8415,6 +8697,7 @@
     "SAPPORO"
    ],
    "price": 191000,
+   "rw": 1,
    "sort": 968,
    "to": "",
    "tt": "FLIGHT",
@@ -8439,6 +8722,7 @@
     "SAPPORO"
    ],
    "price": 176000,
+   "rw": 1,
    "sort": 969,
    "to": "",
    "tt": "FLIGHT",
@@ -8460,6 +8744,7 @@
     "KO": "삿포로 → 인천 대한항공 KE554"
    },
    "price": 158000,
+   "rw": 1,
    "sort": 970,
    "to": "",
    "tt": "FLIGHT",
@@ -8481,6 +8766,7 @@
     "KO": "삿포로 → 인천 아시아나항공 OZ555"
    },
    "price": 145000,
+   "rw": 1,
    "sort": 971,
    "to": "",
    "tt": "FLIGHT",
@@ -8505,6 +8791,7 @@
     "OKINAWA"
    ],
    "price": 169000,
+   "rw": 1,
    "sort": 972,
    "to": "",
    "tt": "FLIGHT",
@@ -8529,6 +8816,7 @@
     "OKINAWA"
    ],
    "price": 155000,
+   "rw": 1,
    "sort": 973,
    "to": "",
    "tt": "FLIGHT",
@@ -8550,6 +8838,7 @@
     "KO": "오키나와 → 인천 대한항공 KE539"
    },
    "price": 135000,
+   "rw": 1,
    "sort": 974,
    "to": "",
    "tt": "FLIGHT",
@@ -8571,6 +8860,7 @@
     "KO": "오키나와 → 인천 아시아나항공 OZ540"
    },
    "price": 124000,
+   "rw": 1,
    "sort": 975,
    "to": "",
    "tt": "FLIGHT",
@@ -8595,6 +8885,7 @@
     "DANANG"
    ],
    "price": 303000,
+   "rw": 1,
    "sort": 976,
    "to": "",
    "tt": "FLIGHT",
@@ -8619,6 +8910,7 @@
     "DANANG"
    ],
    "price": 279000,
+   "rw": 1,
    "sort": 977,
    "to": "",
    "tt": "FLIGHT",
@@ -8640,6 +8932,7 @@
     "KO": "다낭 → 인천 대한항공 KE521"
    },
    "price": 270000,
+   "rw": 1,
    "sort": 978,
    "to": "",
    "tt": "FLIGHT",
@@ -8661,6 +8954,7 @@
     "KO": "다낭 → 인천 아시아나항공 OZ522"
    },
    "price": 248000,
+   "rw": 1,
    "sort": 979,
    "to": "",
    "tt": "FLIGHT",
@@ -8685,6 +8979,7 @@
     "NHATRANG"
    ],
    "price": 331000,
+   "rw": 1,
    "sort": 980,
    "to": "",
    "tt": "FLIGHT",
@@ -8709,6 +9004,7 @@
     "NHATRANG"
    ],
    "price": 305000,
+   "rw": 1,
    "sort": 981,
    "to": "",
    "tt": "FLIGHT",
@@ -8730,6 +9026,7 @@
     "KO": "나트랑 → 인천 대한항공 KE557"
    },
    "price": 298000,
+   "rw": 1,
    "sort": 982,
    "to": "",
    "tt": "FLIGHT",
@@ -8751,6 +9048,7 @@
     "KO": "나트랑 → 인천 아시아나항공 OZ558"
    },
    "price": 274000,
+   "rw": 1,
    "sort": 983,
    "to": "",
    "tt": "FLIGHT",
@@ -8775,6 +9073,7 @@
     "HANOI"
    ],
    "price": 298000,
+   "rw": 1,
    "sort": 984,
    "to": "",
    "tt": "FLIGHT",
@@ -8799,6 +9098,7 @@
     "HANOI"
    ],
    "price": 274000,
+   "rw": 1,
    "sort": 985,
    "to": "",
    "tt": "FLIGHT",
@@ -8820,6 +9120,7 @@
     "KO": "하노이 → 인천 대한항공 KE535"
    },
    "price": 264000,
+   "rw": 1,
    "sort": 986,
    "to": "",
    "tt": "FLIGHT",
@@ -8841,6 +9142,7 @@
     "KO": "하노이 → 인천 아시아나항공 OZ536"
    },
    "price": 243000,
+   "rw": 1,
    "sort": 987,
    "to": "",
    "tt": "FLIGHT",
@@ -8865,6 +9167,7 @@
     "HOCHIMINH"
    ],
    "price": 343000,
+   "rw": 1,
    "sort": 988,
    "to": "",
    "tt": "FLIGHT",
@@ -8889,6 +9192,7 @@
     "HOCHIMINH"
    ],
    "price": 315000,
+   "rw": 1,
    "sort": 989,
    "to": "",
    "tt": "FLIGHT",
@@ -8910,6 +9214,7 @@
     "KO": "호찌민 → 인천 대한항공 KE552"
    },
    "price": 309000,
+   "rw": 1,
    "sort": 990,
    "to": "",
    "tt": "FLIGHT",
@@ -8931,6 +9236,7 @@
     "KO": "호찌민 → 인천 아시아나항공 OZ553"
    },
    "price": 284000,
+   "rw": 1,
    "sort": 991,
    "to": "",
    "tt": "FLIGHT",
@@ -8955,6 +9261,7 @@
     "BANGKOK"
    ],
    "price": 359000,
+   "rw": 1,
    "sort": 992,
    "to": "",
    "tt": "FLIGHT",
@@ -8979,6 +9286,7 @@
     "BANGKOK"
    ],
    "price": 331000,
+   "rw": 1,
    "sort": 993,
    "to": "",
    "tt": "FLIGHT",
@@ -9000,6 +9308,7 @@
     "KO": "방콕 → 인천 대한항공 KE536"
    },
    "price": 326000,
+   "rw": 1,
    "sort": 994,
    "to": "",
    "tt": "FLIGHT",
@@ -9021,6 +9330,7 @@
     "KO": "방콕 → 인천 아시아나항공 OZ537"
    },
    "price": 300000,
+   "rw": 1,
    "sort": 995,
    "to": "",
    "tt": "FLIGHT",
@@ -9045,6 +9355,7 @@
     "PHUKET"
    ],
    "price": 399000,
+   "rw": 1,
    "sort": 996,
    "to": "",
    "tt": "FLIGHT",
@@ -9069,6 +9380,7 @@
     "PHUKET"
    ],
    "price": 367000,
+   "rw": 1,
    "sort": 997,
    "to": "",
    "tt": "FLIGHT",
@@ -9090,6 +9402,7 @@
     "KO": "푸껫 → 인천 대한항공 KE551"
    },
    "price": 365000,
+   "rw": 1,
    "sort": 998,
    "to": "",
    "tt": "FLIGHT",
@@ -9111,6 +9424,7 @@
     "KO": "푸껫 → 인천 아시아나항공 OZ552"
    },
    "price": 336000,
+   "rw": 1,
    "sort": 999,
    "to": "",
    "tt": "FLIGHT",
@@ -9135,6 +9449,7 @@
     "CEBU"
    ],
    "price": 287000,
+   "rw": 1,
    "sort": 1000,
    "to": "",
    "tt": "FLIGHT",
@@ -9159,6 +9474,7 @@
     "CEBU"
    ],
    "price": 264000,
+   "rw": 1,
    "sort": 1001,
    "to": "",
    "tt": "FLIGHT",
@@ -9180,6 +9496,7 @@
     "KO": "세부 → 인천 대한항공 KE522"
    },
    "price": 253000,
+   "rw": 1,
    "sort": 1002,
    "to": "",
    "tt": "FLIGHT",
@@ -9201,6 +9518,7 @@
     "KO": "세부 → 인천 아시아나항공 OZ523"
    },
    "price": 233000,
+   "rw": 1,
    "sort": 1003,
    "to": "",
    "tt": "FLIGHT",
@@ -9225,6 +9543,7 @@
     "TAIPEI"
    ],
    "price": 180000,
+   "rw": 1,
    "sort": 1004,
    "to": "",
    "tt": "FLIGHT",
@@ -9249,6 +9568,7 @@
     "TAIPEI"
    ],
    "price": 166000,
+   "rw": 1,
    "sort": 1005,
    "to": "",
    "tt": "FLIGHT",
@@ -9270,6 +9590,7 @@
     "KO": "타이베이 → 인천 대한항공 KE553"
    },
    "price": 147000,
+   "rw": 1,
    "sort": 1006,
    "to": "",
    "tt": "FLIGHT",
@@ -9291,6 +9612,7 @@
     "KO": "타이베이 → 인천 아시아나항공 OZ554"
    },
    "price": 135000,
+   "rw": 1,
    "sort": 1007,
    "to": "",
    "tt": "FLIGHT",
@@ -9315,6 +9637,7 @@
     "HONGKONG"
    ],
    "price": 247000,
+   "rw": 1,
    "sort": 1008,
    "to": "",
    "tt": "FLIGHT",
@@ -9339,6 +9662,7 @@
     "HONGKONG"
    ],
    "price": 227000,
+   "rw": 1,
    "sort": 1009,
    "to": "",
    "tt": "FLIGHT",
@@ -9360,6 +9684,7 @@
     "KO": "홍콩 → 인천 대한항공 KE538"
    },
    "price": 214000,
+   "rw": 1,
    "sort": 1010,
    "to": "",
    "tt": "FLIGHT",
@@ -9381,6 +9706,7 @@
     "KO": "홍콩 → 인천 아시아나항공 OZ539"
    },
    "price": 197000,
+   "rw": 1,
    "sort": 1011,
    "to": "",
    "tt": "FLIGHT",
@@ -9405,6 +9731,7 @@
     "SINGAPORE"
    ],
    "price": 393000,
+   "rw": 1,
    "sort": 1012,
    "to": "",
    "tt": "FLIGHT",
@@ -9429,6 +9756,7 @@
     "SINGAPORE"
    ],
    "price": 361000,
+   "rw": 1,
    "sort": 1013,
    "to": "",
    "tt": "FLIGHT",
@@ -9450,6 +9778,7 @@
     "KO": "싱가포르 → 인천 대한항공 KE554"
    },
    "price": 359000,
+   "rw": 1,
    "sort": 1014,
    "to": "",
    "tt": "FLIGHT",
@@ -9471,6 +9800,7 @@
     "KO": "싱가포르 → 인천 아시아나항공 OZ555"
    },
    "price": 331000,
+   "rw": 1,
    "sort": 1015,
    "to": "",
    "tt": "FLIGHT",
@@ -9495,6 +9825,7 @@
     "GUAM"
    ],
    "price": 292000,
+   "rw": 1,
    "sort": 1016,
    "to": "",
    "tt": "FLIGHT",
@@ -9519,6 +9850,7 @@
     "GUAM"
    ],
    "price": 269000,
+   "rw": 1,
    "sort": 1017,
    "to": "",
    "tt": "FLIGHT",
@@ -9540,6 +9872,7 @@
     "KO": "괌 → 인천 대한항공 KE553"
    },
    "price": 258000,
+   "rw": 1,
    "sort": 1018,
    "to": "",
    "tt": "FLIGHT",
@@ -9561,6 +9894,7 @@
     "KO": "괌 → 인천 아시아나항공 OZ554"
    },
    "price": 238000,
+   "rw": 1,
    "sort": 1019,
    "to": "",
    "tt": "FLIGHT",
@@ -9585,6 +9919,7 @@
     "HAWAII"
    ],
    "price": 511000,
+   "rw": 1,
    "sort": 1020,
    "to": "",
    "tt": "FLIGHT",
@@ -9609,6 +9944,7 @@
     "HAWAII"
    ],
    "price": 470000,
+   "rw": 1,
    "sort": 1021,
    "to": "",
    "tt": "FLIGHT",
@@ -9630,6 +9966,7 @@
     "KO": "호놀룰루 → 인천 대한항공 KE546"
    },
    "price": 477000,
+   "rw": 1,
    "sort": 1022,
    "to": "",
    "tt": "FLIGHT",
@@ -9651,6 +9988,7 @@
     "KO": "호놀룰루 → 인천 아시아나항공 OZ547"
    },
    "price": 439000,
+   "rw": 1,
    "sort": 1023,
    "to": "",
    "tt": "FLIGHT",
@@ -9675,6 +10013,7 @@
     "PARIS"
    ],
    "price": 819000,
+   "rw": 1,
    "sort": 1024,
    "to": "",
    "tt": "FLIGHT",
@@ -9699,6 +10038,7 @@
     "PARIS"
    ],
    "price": 753000,
+   "rw": 1,
    "sort": 1025,
    "to": "",
    "tt": "FLIGHT",
@@ -9720,6 +10060,7 @@
     "KO": "파리 → 인천 대한항공 KE547"
    },
    "price": 785000,
+   "rw": 1,
    "sort": 1026,
    "to": "",
    "tt": "FLIGHT",
@@ -9741,6 +10082,7 @@
     "KO": "파리 → 인천 아시아나항공 OZ548"
    },
    "price": 722000,
+   "rw": 1,
    "sort": 1027,
    "to": "",
    "tt": "FLIGHT",
@@ -9765,6 +10107,7 @@
     "JEJU"
    ],
    "price": 102000,
+   "rw": 1,
    "sort": 1028,
    "to": "",
    "tt": "FLIGHT",
@@ -9789,6 +10132,7 @@
     "JEJU"
    ],
    "price": 94000,
+   "rw": 1,
    "sort": 1029,
    "to": "",
    "tt": "FLIGHT",
@@ -9810,6 +10154,7 @@
     "KO": "제주 → 인천 대한항공 KE546"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 1030,
    "to": "",
    "tt": "FLIGHT",
@@ -9831,6 +10176,7 @@
     "KO": "제주 → 인천 아시아나항공 OZ547"
    },
    "price": 78000,
+   "rw": 1,
    "sort": 1031,
    "to": "",
    "tt": "FLIGHT",
@@ -9855,6 +10201,7 @@
     "JEJU"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1032,
    "to": "",
    "tt": "FLIGHT",
@@ -9879,6 +10226,7 @@
     "JEJU"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 1033,
    "to": "",
    "tt": "FLIGHT",
@@ -9900,6 +10248,7 @@
     "KO": "제주 → 김포 대한항공 KE556"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 1034,
    "to": "",
    "tt": "FLIGHT",
@@ -9921,6 +10270,7 @@
     "KO": "제주 → 김포 아시아나항공 OZ557"
    },
    "price": 78000,
+   "rw": 1,
    "sort": 1035,
    "to": "",
    "tt": "FLIGHT",
@@ -9945,6 +10295,7 @@
     "BUSAN"
    ],
    "price": 91000,
+   "rw": 1,
    "sort": 1040,
    "to": "",
    "tt": "FLIGHT",
@@ -9969,6 +10320,7 @@
     "BUSAN"
    ],
    "price": 83000,
+   "rw": 1,
    "sort": 1041,
    "to": "",
    "tt": "FLIGHT",
@@ -9990,6 +10342,7 @@
     "KO": "부산 → 인천 대한항공 KE568"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 1042,
    "to": "",
    "tt": "FLIGHT",
@@ -10011,6 +10364,7 @@
     "KO": "부산 → 인천 아시아나항공 OZ569"
    },
    "price": 78000,
+   "rw": 1,
    "sort": 1043,
    "to": "",
    "tt": "FLIGHT",
@@ -10035,6 +10389,7 @@
     "BUSAN"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1044,
    "to": "",
    "tt": "FLIGHT",
@@ -10059,6 +10414,7 @@
     "BUSAN"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 1045,
    "to": "",
    "tt": "FLIGHT",
@@ -10080,6 +10436,7 @@
     "KO": "부산 → 김포 대한항공 KE578"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 1046,
    "to": "",
    "tt": "FLIGHT",
@@ -10101,6 +10458,7 @@
     "KO": "부산 → 김포 아시아나항공 OZ579"
    },
    "price": 78000,
+   "rw": 1,
    "sort": 1047,
    "to": "",
    "tt": "FLIGHT",
@@ -10125,6 +10483,7 @@
     "ROME"
    ],
    "price": 247000,
+   "rw": 1,
    "sort": 1048,
    "to": "",
    "tt": "FLIGHT",
@@ -10149,6 +10508,7 @@
     "ROME"
    ],
    "price": 227000,
+   "rw": 1,
    "sort": 1049,
    "to": "",
    "tt": "FLIGHT",
@@ -10176,6 +10536,7 @@
     "BETHLEHEM"
    ],
    "price": 247000,
+   "rw": 1,
    "sort": 1050,
    "to": "",
    "tt": "FLIGHT",
@@ -10203,6 +10564,7 @@
     "BETHLEHEM"
    ],
    "price": 227000,
+   "rw": 1,
    "sort": 1051,
    "to": "",
    "tt": "FLIGHT",
@@ -10229,6 +10591,7 @@
     "CORINTH"
    ],
    "price": 152000,
+   "rw": 1,
    "sort": 1052,
    "to": "",
    "tt": "FLIGHT",
@@ -10255,6 +10618,7 @@
     "CORINTH"
    ],
    "price": 140000,
+   "rw": 1,
    "sort": 1053,
    "to": "",
    "tt": "FLIGHT",
@@ -10282,6 +10646,7 @@
     "BETHLEHEM"
    ],
    "price": 152000,
+   "rw": 1,
    "sort": 1054,
    "to": "",
    "tt": "FLIGHT",
@@ -10309,6 +10674,7 @@
     "BETHLEHEM"
    ],
    "price": 140000,
+   "rw": 1,
    "sort": 1055,
    "to": "",
    "tt": "FLIGHT",
@@ -10334,6 +10700,7 @@
     "ISTANBUL"
    ],
    "price": 158000,
+   "rw": 1,
    "sort": 1056,
    "to": "",
    "tt": "FLIGHT",
@@ -10359,6 +10726,7 @@
     "ISTANBUL"
    ],
    "price": 145000,
+   "rw": 1,
    "sort": 1057,
    "to": "",
    "tt": "FLIGHT",
@@ -10386,6 +10754,7 @@
     "BETHLEHEM"
    ],
    "price": 158000,
+   "rw": 1,
    "sort": 1058,
    "to": "",
    "tt": "FLIGHT",
@@ -10413,6 +10782,7 @@
     "BETHLEHEM"
    ],
    "price": 145000,
+   "rw": 1,
    "sort": 1059,
    "to": "",
    "tt": "FLIGHT",
@@ -10439,6 +10809,7 @@
     "CORINTH"
    ],
    "price": 119000,
+   "rw": 1,
    "sort": 1060,
    "to": "",
    "tt": "FLIGHT",
@@ -10465,6 +10836,7 @@
     "CORINTH"
    ],
    "price": 109000,
+   "rw": 1,
    "sort": 1061,
    "to": "",
    "tt": "FLIGHT",
@@ -10490,6 +10862,7 @@
     "ISTANBUL"
    ],
    "price": 119000,
+   "rw": 1,
    "sort": 1062,
    "to": "",
    "tt": "FLIGHT",
@@ -10515,6 +10888,7 @@
     "ISTANBUL"
    ],
    "price": 109000,
+   "rw": 1,
    "sort": 1063,
    "to": "",
    "tt": "FLIGHT",
@@ -10539,6 +10913,7 @@
     "ROME"
    ],
    "price": 147000,
+   "rw": 1,
    "sort": 1064,
    "to": "",
    "tt": "FLIGHT",
@@ -10563,6 +10938,7 @@
     "ROME"
    ],
    "price": 135000,
+   "rw": 1,
    "sort": 1065,
    "to": "",
    "tt": "FLIGHT",
@@ -10589,6 +10965,7 @@
     "CORINTH"
    ],
    "price": 147000,
+   "rw": 1,
    "sort": 1066,
    "to": "",
    "tt": "FLIGHT",
@@ -10615,6 +10992,7 @@
     "CORINTH"
    ],
    "price": 135000,
+   "rw": 1,
    "sort": 1067,
    "to": "",
    "tt": "FLIGHT",
@@ -10640,6 +11018,7 @@
     "AMMAN"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1068,
    "to": "",
    "tt": "FLIGHT",
@@ -10665,6 +11044,7 @@
     "AMMAN"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1069,
    "to": "",
    "tt": "FLIGHT",
@@ -10690,6 +11070,7 @@
     "CAIRO"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1070,
    "to": "",
    "tt": "FLIGHT",
@@ -10715,6 +11096,7 @@
     "CAIRO"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1071,
    "to": "",
    "tt": "FLIGHT",
@@ -10740,6 +11122,7 @@
     "ISTANBUL"
    ],
    "price": 169000,
+   "rw": 1,
    "sort": 1072,
    "to": "",
    "tt": "FLIGHT",
@@ -10765,6 +11148,7 @@
     "ISTANBUL"
    ],
    "price": 155000,
+   "rw": 1,
    "sort": 1073,
    "to": "",
    "tt": "FLIGHT",
@@ -10790,6 +11174,7 @@
     "AMMAN"
    ],
    "price": 169000,
+   "rw": 1,
    "sort": 1074,
    "to": "",
    "tt": "FLIGHT",
@@ -10815,6 +11200,7 @@
     "AMMAN"
    ],
    "price": 155000,
+   "rw": 1,
    "sort": 1075,
    "to": "",
    "tt": "FLIGHT",
@@ -10839,6 +11225,7 @@
     "EPHESUS"
    ],
    "price": 102000,
+   "rw": 1,
    "sort": 1076,
    "to": "",
    "tt": "FLIGHT",
@@ -10863,6 +11250,7 @@
     "EPHESUS"
    ],
    "price": 94000,
+   "rw": 1,
    "sort": 1077,
    "to": "",
    "tt": "FLIGHT",
@@ -10888,6 +11276,7 @@
     "ISTANBUL"
    ],
    "price": 102000,
+   "rw": 1,
    "sort": 1078,
    "to": "",
    "tt": "FLIGHT",
@@ -10913,6 +11302,7 @@
     "ISTANBUL"
    ],
    "price": 94000,
+   "rw": 1,
    "sort": 1079,
    "to": "",
    "tt": "FLIGHT",
@@ -10937,6 +11327,7 @@
     "CAPPADOCIA"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1080,
    "to": "",
    "tt": "FLIGHT",
@@ -10961,6 +11352,7 @@
     "CAPPADOCIA"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1081,
    "to": "",
    "tt": "FLIGHT",
@@ -10986,6 +11378,7 @@
     "ISTANBUL"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1082,
    "to": "",
    "tt": "FLIGHT",
@@ -11011,6 +11404,7 @@
     "ISTANBUL"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1083,
    "to": "",
    "tt": "FLIGHT",
@@ -11035,6 +11429,7 @@
     "THESSALONIKI"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1084,
    "to": "",
    "tt": "FLIGHT",
@@ -11059,6 +11454,7 @@
     "THESSALONIKI"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 1085,
    "to": "",
    "tt": "FLIGHT",
@@ -11085,6 +11481,7 @@
     "CORINTH"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1086,
    "to": "",
    "tt": "FLIGHT",
@@ -11111,6 +11508,7 @@
     "CORINTH"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 1087,
    "to": "",
    "tt": "FLIGHT",
@@ -11135,6 +11533,7 @@
     "HOCHIMINH"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1088,
    "to": "",
    "tt": "FLIGHT",
@@ -11159,6 +11558,7 @@
     "HOCHIMINH"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1089,
    "to": "",
    "tt": "FLIGHT",
@@ -11183,6 +11583,7 @@
     "DANANG"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1090,
    "to": "",
    "tt": "FLIGHT",
@@ -11207,6 +11608,7 @@
     "DANANG"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1091,
    "to": "",
    "tt": "FLIGHT",
@@ -11231,6 +11633,7 @@
     "DANANG"
    ],
    "price": 107000,
+   "rw": 1,
    "sort": 1092,
    "to": "",
    "tt": "FLIGHT",
@@ -11255,6 +11658,7 @@
     "DANANG"
    ],
    "price": 99000,
+   "rw": 1,
    "sort": 1093,
    "to": "",
    "tt": "FLIGHT",
@@ -11279,6 +11683,7 @@
     "HANOI"
    ],
    "price": 107000,
+   "rw": 1,
    "sort": 1094,
    "to": "",
    "tt": "FLIGHT",
@@ -11303,6 +11708,7 @@
     "HANOI"
    ],
    "price": 99000,
+   "rw": 1,
    "sort": 1095,
    "to": "",
    "tt": "FLIGHT",
@@ -11327,6 +11733,7 @@
     "PHUKET"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1096,
    "to": "",
    "tt": "FLIGHT",
@@ -11351,6 +11758,7 @@
     "PHUKET"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1097,
    "to": "",
    "tt": "FLIGHT",
@@ -11375,6 +11783,7 @@
     "BANGKOK"
    ],
    "price": 113000,
+   "rw": 1,
    "sort": 1098,
    "to": "",
    "tt": "FLIGHT",
@@ -11399,6 +11808,7 @@
     "BANGKOK"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1099,
    "to": "",
    "tt": "FLIGHT",
@@ -11423,6 +11833,7 @@
     "SAPPORO"
    ],
    "price": 124000,
+   "rw": 1,
    "sort": 1100,
    "to": "",
    "tt": "FLIGHT",
@@ -11447,6 +11858,7 @@
     "SAPPORO"
    ],
    "price": 114000,
+   "rw": 1,
    "sort": 1101,
    "to": "",
    "tt": "FLIGHT",
@@ -11471,6 +11883,7 @@
     "TOKYO"
    ],
    "price": 124000,
+   "rw": 1,
    "sort": 1102,
    "to": "",
    "tt": "FLIGHT",
@@ -11495,6 +11908,7 @@
     "TOKYO"
    ],
    "price": 114000,
+   "rw": 1,
    "sort": 1103,
    "to": "",
    "tt": "FLIGHT",
@@ -11519,6 +11933,7 @@
     "OKINAWA"
    ],
    "price": 158000,
+   "rw": 1,
    "sort": 1104,
    "to": "",
    "tt": "FLIGHT",
@@ -11543,6 +11958,7 @@
     "OKINAWA"
    ],
    "price": 145000,
+   "rw": 1,
    "sort": 1105,
    "to": "",
    "tt": "FLIGHT",
@@ -11567,6 +11983,7 @@
     "OSAKA"
    ],
    "price": 158000,
+   "rw": 1,
    "sort": 1106,
    "to": "",
    "tt": "FLIGHT",
@@ -11591,6 +12008,7 @@
     "OSAKA"
    ],
    "price": 145000,
+   "rw": 1,
    "sort": 1107,
    "to": "",
    "tt": "FLIGHT",
@@ -11615,6 +12033,7 @@
     "BUSAN"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1108,
    "to": "",
    "tt": "FLIGHT",
@@ -11639,6 +12058,7 @@
     "BUSAN"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 1109,
    "to": "",
    "tt": "FLIGHT",
@@ -11663,6 +12083,7 @@
     "JEJU"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1110,
    "to": "",
    "tt": "FLIGHT",
@@ -11687,6 +12108,7 @@
     "JEJU"
    ],
    "price": 78000,
+   "rw": 1,
    "sort": 1111,
    "to": "",
    "tt": "FLIGHT",
@@ -11710,6 +12132,7 @@
     "JERUSALEM"
    ],
    "price": 180000,
+   "rw": 1,
    "sort": 1112,
    "to": "",
    "tt": "STAY",
@@ -11733,6 +12156,7 @@
     "JERUSALEM"
    ],
    "price": 306000,
+   "rw": 1,
    "sort": 1113,
    "to": "",
    "tt": "STAY",
@@ -11756,6 +12180,7 @@
     "JERUSALEM"
    ],
    "price": 81000,
+   "rw": 1,
    "sort": 1114,
    "to": "",
    "tt": "STAY",
@@ -11779,6 +12204,7 @@
     "JERUSALEM"
    ],
    "price": 90000,
+   "rw": 1,
    "sort": 1115,
    "to": "",
    "tt": "CAR",
@@ -11802,6 +12228,7 @@
     "JERUSALEM"
    ],
    "price": 171000,
+   "rw": 1,
    "sort": 1116,
    "to": "",
    "tt": "CAR",
@@ -11825,6 +12252,7 @@
     "GALILEE"
    ],
    "price": 180000,
+   "rw": 1,
    "sort": 1117,
    "to": "",
    "tt": "STAY",
@@ -11848,6 +12276,7 @@
     "GALILEE"
    ],
    "price": 306000,
+   "rw": 1,
    "sort": 1118,
    "to": "",
    "tt": "STAY",
@@ -11871,6 +12300,7 @@
     "GALILEE"
    ],
    "price": 81000,
+   "rw": 1,
    "sort": 1119,
    "to": "",
    "tt": "STAY",
@@ -11894,6 +12324,7 @@
     "GALILEE"
    ],
    "price": 90000,
+   "rw": 1,
    "sort": 1120,
    "to": "",
    "tt": "CAR",
@@ -11917,6 +12348,7 @@
     "GALILEE"
    ],
    "price": 171000,
+   "rw": 1,
    "sort": 1121,
    "to": "",
    "tt": "CAR",
@@ -11940,6 +12372,7 @@
     "JORDAN"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1122,
    "to": "",
    "tt": "STAY",
@@ -11963,6 +12396,7 @@
     "JORDAN"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1123,
    "to": "",
    "tt": "STAY",
@@ -11986,6 +12420,7 @@
     "JORDAN"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1124,
    "to": "",
    "tt": "STAY",
@@ -12009,6 +12444,7 @@
     "JORDAN"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1125,
    "to": "",
    "tt": "CAR",
@@ -12032,6 +12468,7 @@
     "JORDAN"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1126,
    "to": "",
    "tt": "CAR",
@@ -12055,6 +12492,7 @@
     "TURKEY"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1127,
    "to": "",
    "tt": "STAY",
@@ -12078,6 +12516,7 @@
     "TURKEY"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1128,
    "to": "",
    "tt": "STAY",
@@ -12101,6 +12540,7 @@
     "TURKEY"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1129,
    "to": "",
    "tt": "STAY",
@@ -12124,6 +12564,7 @@
     "TURKEY"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1130,
    "to": "",
    "tt": "CAR",
@@ -12147,6 +12588,7 @@
     "TURKEY"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1131,
    "to": "",
    "tt": "CAR",
@@ -12170,6 +12612,7 @@
     "GREECE"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1132,
    "to": "",
    "tt": "STAY",
@@ -12193,6 +12636,7 @@
     "GREECE"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1133,
    "to": "",
    "tt": "STAY",
@@ -12216,6 +12660,7 @@
     "GREECE"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1134,
    "to": "",
    "tt": "STAY",
@@ -12239,6 +12684,7 @@
     "GREECE"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1135,
    "to": "",
    "tt": "CAR",
@@ -12262,6 +12708,7 @@
     "GREECE"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1136,
    "to": "",
    "tt": "CAR",
@@ -12285,6 +12732,7 @@
     "ROME"
    ],
    "price": 170000,
+   "rw": 1,
    "sort": 1137,
    "to": "",
    "tt": "STAY",
@@ -12308,6 +12756,7 @@
     "ROME"
    ],
    "price": 289000,
+   "rw": 1,
    "sort": 1138,
    "to": "",
    "tt": "STAY",
@@ -12331,6 +12780,7 @@
     "ROME"
    ],
    "price": 76000,
+   "rw": 1,
    "sort": 1139,
    "to": "",
    "tt": "STAY",
@@ -12354,6 +12804,7 @@
     "ROME"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1140,
    "to": "",
    "tt": "CAR",
@@ -12377,6 +12828,7 @@
     "ROME"
    ],
    "price": 161000,
+   "rw": 1,
    "sort": 1141,
    "to": "",
    "tt": "CAR",
@@ -12400,6 +12852,7 @@
     "EGYPT"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1142,
    "to": "",
    "tt": "STAY",
@@ -12423,6 +12876,7 @@
     "EGYPT"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1143,
    "to": "",
    "tt": "STAY",
@@ -12446,6 +12900,7 @@
     "EGYPT"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1144,
    "to": "",
    "tt": "STAY",
@@ -12469,6 +12924,7 @@
     "EGYPT"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1145,
    "to": "",
    "tt": "CAR",
@@ -12492,6 +12948,7 @@
     "EGYPT"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1146,
    "to": "",
    "tt": "CAR",
@@ -12515,6 +12972,7 @@
     "NAZARETH"
    ],
    "price": 180000,
+   "rw": 1,
    "sort": 1147,
    "to": "",
    "tt": "STAY",
@@ -12538,6 +12996,7 @@
     "NAZARETH"
    ],
    "price": 306000,
+   "rw": 1,
    "sort": 1148,
    "to": "",
    "tt": "STAY",
@@ -12561,6 +13020,7 @@
     "NAZARETH"
    ],
    "price": 81000,
+   "rw": 1,
    "sort": 1149,
    "to": "",
    "tt": "STAY",
@@ -12584,6 +13044,7 @@
     "NAZARETH"
    ],
    "price": 90000,
+   "rw": 1,
    "sort": 1150,
    "to": "",
    "tt": "CAR",
@@ -12607,6 +13068,7 @@
     "NAZARETH"
    ],
    "price": 171000,
+   "rw": 1,
    "sort": 1151,
    "to": "",
    "tt": "CAR",
@@ -12630,6 +13092,7 @@
     "BETHLEHEM"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1152,
    "to": "",
    "tt": "STAY",
@@ -12653,6 +13116,7 @@
     "BETHLEHEM"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1153,
    "to": "",
    "tt": "STAY",
@@ -12676,6 +13140,7 @@
     "BETHLEHEM"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1154,
    "to": "",
    "tt": "STAY",
@@ -12699,6 +13164,7 @@
     "BETHLEHEM"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1155,
    "to": "",
    "tt": "CAR",
@@ -12722,6 +13188,7 @@
     "BETHLEHEM"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1156,
    "to": "",
    "tt": "CAR",
@@ -12745,6 +13212,7 @@
     "AMMAN"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1157,
    "to": "",
    "tt": "STAY",
@@ -12768,6 +13236,7 @@
     "AMMAN"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1158,
    "to": "",
    "tt": "STAY",
@@ -12791,6 +13260,7 @@
     "AMMAN"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1159,
    "to": "",
    "tt": "STAY",
@@ -12814,6 +13284,7 @@
     "AMMAN"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1160,
    "to": "",
    "tt": "CAR",
@@ -12837,6 +13308,7 @@
     "AMMAN"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1161,
    "to": "",
    "tt": "CAR",
@@ -12860,6 +13332,7 @@
     "ISTANBUL"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1162,
    "to": "",
    "tt": "STAY",
@@ -12883,6 +13356,7 @@
     "ISTANBUL"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1163,
    "to": "",
    "tt": "STAY",
@@ -12906,6 +13380,7 @@
     "ISTANBUL"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1164,
    "to": "",
    "tt": "STAY",
@@ -12929,6 +13404,7 @@
     "ISTANBUL"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1165,
    "to": "",
    "tt": "CAR",
@@ -12952,6 +13428,7 @@
     "ISTANBUL"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1166,
    "to": "",
    "tt": "CAR",
@@ -12975,6 +13452,7 @@
     "EPHESUS"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1167,
    "to": "",
    "tt": "STAY",
@@ -12998,6 +13476,7 @@
     "EPHESUS"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1168,
    "to": "",
    "tt": "STAY",
@@ -13021,6 +13500,7 @@
     "EPHESUS"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1169,
    "to": "",
    "tt": "STAY",
@@ -13044,6 +13524,7 @@
     "EPHESUS"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1170,
    "to": "",
    "tt": "CAR",
@@ -13067,6 +13548,7 @@
     "EPHESUS"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1171,
    "to": "",
    "tt": "CAR",
@@ -13090,6 +13572,7 @@
     "CAPPADOCIA"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1172,
    "to": "",
    "tt": "STAY",
@@ -13113,6 +13596,7 @@
     "CAPPADOCIA"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1173,
    "to": "",
    "tt": "STAY",
@@ -13136,6 +13620,7 @@
     "CAPPADOCIA"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1174,
    "to": "",
    "tt": "STAY",
@@ -13159,6 +13644,7 @@
     "CAPPADOCIA"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1175,
    "to": "",
    "tt": "CAR",
@@ -13182,6 +13668,7 @@
     "CAPPADOCIA"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1176,
    "to": "",
    "tt": "CAR",
@@ -13205,6 +13692,7 @@
     "ATHENS"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1177,
    "to": "",
    "tt": "STAY",
@@ -13228,6 +13716,7 @@
     "ATHENS"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1178,
    "to": "",
    "tt": "STAY",
@@ -13251,6 +13740,7 @@
     "ATHENS"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1179,
    "to": "",
    "tt": "STAY",
@@ -13274,6 +13764,7 @@
     "ATHENS"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1180,
    "to": "",
    "tt": "CAR",
@@ -13297,6 +13788,7 @@
     "ATHENS"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1181,
    "to": "",
    "tt": "CAR",
@@ -13320,6 +13812,7 @@
     "CORINTH"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1182,
    "to": "",
    "tt": "STAY",
@@ -13343,6 +13836,7 @@
     "CORINTH"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1183,
    "to": "",
    "tt": "STAY",
@@ -13366,6 +13860,7 @@
     "CORINTH"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1184,
    "to": "",
    "tt": "STAY",
@@ -13389,6 +13884,7 @@
     "CORINTH"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1185,
    "to": "",
    "tt": "CAR",
@@ -13412,6 +13908,7 @@
     "CORINTH"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1186,
    "to": "",
    "tt": "CAR",
@@ -13435,6 +13932,7 @@
     "THESSALONIKI"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1187,
    "to": "",
    "tt": "STAY",
@@ -13458,6 +13956,7 @@
     "THESSALONIKI"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1188,
    "to": "",
    "tt": "STAY",
@@ -13481,6 +13980,7 @@
     "THESSALONIKI"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1189,
    "to": "",
    "tt": "STAY",
@@ -13504,6 +14004,7 @@
     "THESSALONIKI"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1190,
    "to": "",
    "tt": "CAR",
@@ -13527,6 +14028,7 @@
     "THESSALONIKI"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1191,
    "to": "",
    "tt": "CAR",
@@ -13550,6 +14052,7 @@
     "CAIRO"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1192,
    "to": "",
    "tt": "STAY",
@@ -13573,6 +14076,7 @@
     "CAIRO"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1193,
    "to": "",
    "tt": "STAY",
@@ -13596,6 +14100,7 @@
     "CAIRO"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1194,
    "to": "",
    "tt": "STAY",
@@ -13619,6 +14124,7 @@
     "CAIRO"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1195,
    "to": "",
    "tt": "CAR",
@@ -13642,6 +14148,7 @@
     "CAIRO"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1196,
    "to": "",
    "tt": "CAR",
@@ -13665,6 +14172,7 @@
     "TOKYO"
    ],
    "price": 120000,
+   "rw": 1,
    "sort": 1197,
    "to": "",
    "tt": "STAY",
@@ -13688,6 +14196,7 @@
     "TOKYO"
    ],
    "price": 204000,
+   "rw": 1,
    "sort": 1198,
    "to": "",
    "tt": "STAY",
@@ -13711,6 +14220,7 @@
     "TOKYO"
    ],
    "price": 54000,
+   "rw": 1,
    "sort": 1199,
    "to": "",
    "tt": "STAY",
@@ -13734,6 +14244,7 @@
     "TOKYO"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1200,
    "to": "",
    "tt": "CAR",
@@ -13757,6 +14268,7 @@
     "TOKYO"
    ],
    "price": 114000,
+   "rw": 1,
    "sort": 1201,
    "to": "",
    "tt": "CAR",
@@ -13780,6 +14292,7 @@
     "OSAKA"
    ],
    "price": 120000,
+   "rw": 1,
    "sort": 1202,
    "to": "",
    "tt": "STAY",
@@ -13803,6 +14316,7 @@
     "OSAKA"
    ],
    "price": 204000,
+   "rw": 1,
    "sort": 1203,
    "to": "",
    "tt": "STAY",
@@ -13826,6 +14340,7 @@
     "OSAKA"
    ],
    "price": 54000,
+   "rw": 1,
    "sort": 1204,
    "to": "",
    "tt": "STAY",
@@ -13849,6 +14364,7 @@
     "OSAKA"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1205,
    "to": "",
    "tt": "CAR",
@@ -13872,6 +14388,7 @@
     "OSAKA"
    ],
    "price": 114000,
+   "rw": 1,
    "sort": 1206,
    "to": "",
    "tt": "CAR",
@@ -13895,6 +14412,7 @@
     "FUKUOKA"
    ],
    "price": 120000,
+   "rw": 1,
    "sort": 1207,
    "to": "",
    "tt": "STAY",
@@ -13918,6 +14436,7 @@
     "FUKUOKA"
    ],
    "price": 204000,
+   "rw": 1,
    "sort": 1208,
    "to": "",
    "tt": "STAY",
@@ -13941,6 +14460,7 @@
     "FUKUOKA"
    ],
    "price": 54000,
+   "rw": 1,
    "sort": 1209,
    "to": "",
    "tt": "STAY",
@@ -13964,6 +14484,7 @@
     "FUKUOKA"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1210,
    "to": "",
    "tt": "CAR",
@@ -13987,6 +14508,7 @@
     "FUKUOKA"
    ],
    "price": 114000,
+   "rw": 1,
    "sort": 1211,
    "to": "",
    "tt": "CAR",
@@ -14010,6 +14532,7 @@
     "SAPPORO"
    ],
    "price": 120000,
+   "rw": 1,
    "sort": 1212,
    "to": "",
    "tt": "STAY",
@@ -14033,6 +14556,7 @@
     "SAPPORO"
    ],
    "price": 204000,
+   "rw": 1,
    "sort": 1213,
    "to": "",
    "tt": "STAY",
@@ -14056,6 +14580,7 @@
     "SAPPORO"
    ],
    "price": 54000,
+   "rw": 1,
    "sort": 1214,
    "to": "",
    "tt": "STAY",
@@ -14079,6 +14604,7 @@
     "SAPPORO"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1215,
    "to": "",
    "tt": "CAR",
@@ -14102,6 +14628,7 @@
     "SAPPORO"
    ],
    "price": 114000,
+   "rw": 1,
    "sort": 1216,
    "to": "",
    "tt": "CAR",
@@ -14125,6 +14652,7 @@
     "OKINAWA"
    ],
    "price": 120000,
+   "rw": 1,
    "sort": 1217,
    "to": "",
    "tt": "STAY",
@@ -14148,6 +14676,7 @@
     "OKINAWA"
    ],
    "price": 204000,
+   "rw": 1,
    "sort": 1218,
    "to": "",
    "tt": "STAY",
@@ -14171,6 +14700,7 @@
     "OKINAWA"
    ],
    "price": 54000,
+   "rw": 1,
    "sort": 1219,
    "to": "",
    "tt": "STAY",
@@ -14194,6 +14724,7 @@
     "OKINAWA"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1220,
    "to": "",
    "tt": "CAR",
@@ -14217,6 +14748,7 @@
     "OKINAWA"
    ],
    "price": 114000,
+   "rw": 1,
    "sort": 1221,
    "to": "",
    "tt": "CAR",
@@ -14240,6 +14772,7 @@
     "DANANG"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1222,
    "to": "",
    "tt": "STAY",
@@ -14263,6 +14796,7 @@
     "DANANG"
    ],
    "price": 102000,
+   "rw": 1,
    "sort": 1223,
    "to": "",
    "tt": "STAY",
@@ -14286,6 +14820,7 @@
     "DANANG"
    ],
    "price": 27000,
+   "rw": 1,
    "sort": 1224,
    "to": "",
    "tt": "STAY",
@@ -14309,6 +14844,7 @@
     "DANANG"
    ],
    "price": 30000,
+   "rw": 1,
    "sort": 1225,
    "to": "",
    "tt": "CAR",
@@ -14332,6 +14868,7 @@
     "DANANG"
    ],
    "price": 57000,
+   "rw": 1,
    "sort": 1226,
    "to": "",
    "tt": "CAR",
@@ -14355,6 +14892,7 @@
     "NHATRANG"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1227,
    "to": "",
    "tt": "STAY",
@@ -14378,6 +14916,7 @@
     "NHATRANG"
    ],
    "price": 102000,
+   "rw": 1,
    "sort": 1228,
    "to": "",
    "tt": "STAY",
@@ -14401,6 +14940,7 @@
     "NHATRANG"
    ],
    "price": 27000,
+   "rw": 1,
    "sort": 1229,
    "to": "",
    "tt": "STAY",
@@ -14424,6 +14964,7 @@
     "NHATRANG"
    ],
    "price": 30000,
+   "rw": 1,
    "sort": 1230,
    "to": "",
    "tt": "CAR",
@@ -14447,6 +14988,7 @@
     "NHATRANG"
    ],
    "price": 57000,
+   "rw": 1,
    "sort": 1231,
    "to": "",
    "tt": "CAR",
@@ -14470,6 +15012,7 @@
     "HANOI"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1232,
    "to": "",
    "tt": "STAY",
@@ -14493,6 +15036,7 @@
     "HANOI"
    ],
    "price": 102000,
+   "rw": 1,
    "sort": 1233,
    "to": "",
    "tt": "STAY",
@@ -14516,6 +15060,7 @@
     "HANOI"
    ],
    "price": 27000,
+   "rw": 1,
    "sort": 1234,
    "to": "",
    "tt": "STAY",
@@ -14539,6 +15084,7 @@
     "HANOI"
    ],
    "price": 30000,
+   "rw": 1,
    "sort": 1235,
    "to": "",
    "tt": "CAR",
@@ -14562,6 +15108,7 @@
     "HANOI"
    ],
    "price": 57000,
+   "rw": 1,
    "sort": 1236,
    "to": "",
    "tt": "CAR",
@@ -14585,6 +15132,7 @@
     "HOCHIMINH"
    ],
    "price": 60000,
+   "rw": 1,
    "sort": 1237,
    "to": "",
    "tt": "STAY",
@@ -14608,6 +15156,7 @@
     "HOCHIMINH"
    ],
    "price": 102000,
+   "rw": 1,
    "sort": 1238,
    "to": "",
    "tt": "STAY",
@@ -14631,6 +15180,7 @@
     "HOCHIMINH"
    ],
    "price": 27000,
+   "rw": 1,
    "sort": 1239,
    "to": "",
    "tt": "STAY",
@@ -14654,6 +15204,7 @@
     "HOCHIMINH"
    ],
    "price": 30000,
+   "rw": 1,
    "sort": 1240,
    "to": "",
    "tt": "CAR",
@@ -14677,6 +15228,7 @@
     "HOCHIMINH"
    ],
    "price": 57000,
+   "rw": 1,
    "sort": 1241,
    "to": "",
    "tt": "CAR",
@@ -14700,6 +15252,7 @@
     "BANGKOK"
    ],
    "price": 65000,
+   "rw": 1,
    "sort": 1242,
    "to": "",
    "tt": "STAY",
@@ -14723,6 +15276,7 @@
     "BANGKOK"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1243,
    "to": "",
    "tt": "STAY",
@@ -14746,6 +15300,7 @@
     "BANGKOK"
    ],
    "price": 29000,
+   "rw": 1,
    "sort": 1244,
    "to": "",
    "tt": "STAY",
@@ -14769,6 +15324,7 @@
     "BANGKOK"
    ],
    "price": 32000,
+   "rw": 1,
    "sort": 1245,
    "to": "",
    "tt": "CAR",
@@ -14792,6 +15348,7 @@
     "BANGKOK"
    ],
    "price": 61000,
+   "rw": 1,
    "sort": 1246,
    "to": "",
    "tt": "CAR",
@@ -14815,6 +15372,7 @@
     "PHUKET"
    ],
    "price": 65000,
+   "rw": 1,
    "sort": 1247,
    "to": "",
    "tt": "STAY",
@@ -14838,6 +15396,7 @@
     "PHUKET"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1248,
    "to": "",
    "tt": "STAY",
@@ -14861,6 +15420,7 @@
     "PHUKET"
    ],
    "price": 29000,
+   "rw": 1,
    "sort": 1249,
    "to": "",
    "tt": "STAY",
@@ -14884,6 +15444,7 @@
     "PHUKET"
    ],
    "price": 32000,
+   "rw": 1,
    "sort": 1250,
    "to": "",
    "tt": "CAR",
@@ -14907,6 +15468,7 @@
     "PHUKET"
    ],
    "price": 61000,
+   "rw": 1,
    "sort": 1251,
    "to": "",
    "tt": "CAR",
@@ -14930,6 +15492,7 @@
     "CEBU"
    ],
    "price": 70000,
+   "rw": 1,
    "sort": 1252,
    "to": "",
    "tt": "STAY",
@@ -14953,6 +15516,7 @@
     "CEBU"
    ],
    "price": 119000,
+   "rw": 1,
    "sort": 1253,
    "to": "",
    "tt": "STAY",
@@ -14976,6 +15540,7 @@
     "CEBU"
    ],
    "price": 31000,
+   "rw": 1,
    "sort": 1254,
    "to": "",
    "tt": "STAY",
@@ -14999,6 +15564,7 @@
     "CEBU"
    ],
    "price": 35000,
+   "rw": 1,
    "sort": 1255,
    "to": "",
    "tt": "CAR",
@@ -15022,6 +15588,7 @@
     "CEBU"
    ],
    "price": 66000,
+   "rw": 1,
    "sort": 1256,
    "to": "",
    "tt": "CAR",
@@ -15045,6 +15612,7 @@
     "TAIPEI"
    ],
    "price": 110000,
+   "rw": 1,
    "sort": 1257,
    "to": "",
    "tt": "STAY",
@@ -15068,6 +15636,7 @@
     "TAIPEI"
    ],
    "price": 187000,
+   "rw": 1,
    "sort": 1258,
    "to": "",
    "tt": "STAY",
@@ -15091,6 +15660,7 @@
     "TAIPEI"
    ],
    "price": 49000,
+   "rw": 1,
    "sort": 1259,
    "to": "",
    "tt": "STAY",
@@ -15114,6 +15684,7 @@
     "TAIPEI"
    ],
    "price": 55000,
+   "rw": 1,
    "sort": 1260,
    "to": "",
    "tt": "CAR",
@@ -15137,6 +15708,7 @@
     "TAIPEI"
    ],
    "price": 104000,
+   "rw": 1,
    "sort": 1261,
    "to": "",
    "tt": "CAR",
@@ -15160,6 +15732,7 @@
     "HONGKONG"
    ],
    "price": 190000,
+   "rw": 1,
    "sort": 1262,
    "to": "",
    "tt": "STAY",
@@ -15183,6 +15756,7 @@
     "HONGKONG"
    ],
    "price": 323000,
+   "rw": 1,
    "sort": 1263,
    "to": "",
    "tt": "STAY",
@@ -15206,6 +15780,7 @@
     "HONGKONG"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1264,
    "to": "",
    "tt": "STAY",
@@ -15229,6 +15804,7 @@
     "HONGKONG"
    ],
    "price": 95000,
+   "rw": 1,
    "sort": 1265,
    "to": "",
    "tt": "CAR",
@@ -15252,6 +15828,7 @@
     "HONGKONG"
    ],
    "price": 180000,
+   "rw": 1,
    "sort": 1266,
    "to": "",
    "tt": "CAR",
@@ -15275,6 +15852,7 @@
     "SINGAPORE"
    ],
    "price": 200000,
+   "rw": 1,
    "sort": 1267,
    "to": "",
    "tt": "STAY",
@@ -15298,6 +15876,7 @@
     "SINGAPORE"
    ],
    "price": 340000,
+   "rw": 1,
    "sort": 1268,
    "to": "",
    "tt": "STAY",
@@ -15321,6 +15900,7 @@
     "SINGAPORE"
    ],
    "price": 90000,
+   "rw": 1,
    "sort": 1269,
    "to": "",
    "tt": "STAY",
@@ -15344,6 +15924,7 @@
     "SINGAPORE"
    ],
    "price": 100000,
+   "rw": 1,
    "sort": 1270,
    "to": "",
    "tt": "CAR",
@@ -15367,6 +15948,7 @@
     "SINGAPORE"
    ],
    "price": 190000,
+   "rw": 1,
    "sort": 1271,
    "to": "",
    "tt": "CAR",
@@ -15390,6 +15972,7 @@
     "GUAM"
    ],
    "price": 240000,
+   "rw": 1,
    "sort": 1272,
    "to": "",
    "tt": "STAY",
@@ -15413,6 +15996,7 @@
     "GUAM"
    ],
    "price": 408000,
+   "rw": 1,
    "sort": 1273,
    "to": "",
    "tt": "STAY",
@@ -15436,6 +16020,7 @@
     "GUAM"
    ],
    "price": 108000,
+   "rw": 1,
    "sort": 1274,
    "to": "",
    "tt": "STAY",
@@ -15459,6 +16044,7 @@
     "GUAM"
    ],
    "price": 120000,
+   "rw": 1,
    "sort": 1275,
    "to": "",
    "tt": "CAR",
@@ -15482,6 +16068,7 @@
     "GUAM"
    ],
    "price": 228000,
+   "rw": 1,
    "sort": 1276,
    "to": "",
    "tt": "CAR",
@@ -15505,6 +16092,7 @@
     "HAWAII"
    ],
    "price": 260000,
+   "rw": 1,
    "sort": 1277,
    "to": "",
    "tt": "STAY",
@@ -15528,6 +16116,7 @@
     "HAWAII"
    ],
    "price": 442000,
+   "rw": 1,
    "sort": 1278,
    "to": "",
    "tt": "STAY",
@@ -15551,6 +16140,7 @@
     "HAWAII"
    ],
    "price": 117000,
+   "rw": 1,
    "sort": 1279,
    "to": "",
    "tt": "STAY",
@@ -15574,6 +16164,7 @@
     "HAWAII"
    ],
    "price": 130000,
+   "rw": 1,
    "sort": 1280,
    "to": "",
    "tt": "CAR",
@@ -15597,6 +16188,7 @@
     "HAWAII"
    ],
    "price": 247000,
+   "rw": 1,
    "sort": 1281,
    "to": "",
    "tt": "CAR",
@@ -15620,6 +16212,7 @@
     "PARIS"
    ],
    "price": 190000,
+   "rw": 1,
    "sort": 1282,
    "to": "",
    "tt": "STAY",
@@ -15643,6 +16236,7 @@
     "PARIS"
    ],
    "price": 323000,
+   "rw": 1,
    "sort": 1283,
    "to": "",
    "tt": "STAY",
@@ -15666,6 +16260,7 @@
     "PARIS"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1284,
    "to": "",
    "tt": "STAY",
@@ -15689,6 +16284,7 @@
     "PARIS"
    ],
    "price": 95000,
+   "rw": 1,
    "sort": 1285,
    "to": "",
    "tt": "CAR",
@@ -15712,6 +16308,7 @@
     "PARIS"
    ],
    "price": 180000,
+   "rw": 1,
    "sort": 1286,
    "to": "",
    "tt": "CAR",
@@ -15735,6 +16332,7 @@
     "JEJU"
    ],
    "price": 90000,
+   "rw": 1,
    "sort": 1287,
    "to": "",
    "tt": "STAY",
@@ -15758,6 +16356,7 @@
     "JEJU"
    ],
    "price": 153000,
+   "rw": 1,
    "sort": 1288,
    "to": "",
    "tt": "STAY",
@@ -15781,6 +16380,7 @@
     "JEJU"
    ],
    "price": 40000,
+   "rw": 1,
    "sort": 1289,
    "to": "",
    "tt": "STAY",
@@ -15804,6 +16404,7 @@
     "JEJU"
    ],
    "price": 45000,
+   "rw": 1,
    "sort": 1290,
    "to": "",
    "tt": "CAR",
@@ -15827,6 +16428,7 @@
     "JEJU"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1291,
    "to": "",
    "tt": "CAR",
@@ -15850,6 +16452,7 @@
     "BUSAN"
    ],
    "price": 90000,
+   "rw": 1,
    "sort": 1292,
    "to": "",
    "tt": "STAY",
@@ -15873,6 +16476,7 @@
     "BUSAN"
    ],
    "price": 153000,
+   "rw": 1,
    "sort": 1293,
    "to": "",
    "tt": "STAY",
@@ -15896,6 +16500,7 @@
     "BUSAN"
    ],
    "price": 40000,
+   "rw": 1,
    "sort": 1294,
    "to": "",
    "tt": "STAY",
@@ -15919,6 +16524,7 @@
     "BUSAN"
    ],
    "price": 45000,
+   "rw": 1,
    "sort": 1295,
    "to": "",
    "tt": "CAR",
@@ -15942,6 +16548,7 @@
     "BUSAN"
    ],
    "price": 85000,
+   "rw": 1,
    "sort": 1296,
    "to": "",
    "tt": "CAR",
@@ -15966,6 +16573,7 @@
     "BUSAN"
    ],
    "price": 59800,
+   "rw": 1,
    "sort": 1297,
    "to": "",
    "tt": "RIDE",
@@ -15990,6 +16598,7 @@
     "BUSAN"
    ],
    "price": 36000,
+   "rw": 1,
    "sort": 1298,
    "to": "",
    "tt": "RIDE",
@@ -16014,6 +16623,7 @@
     "JEJU"
    ],
    "price": 62000,
+   "rw": 1,
    "sort": 1299,
    "to": "",
    "tt": "RIDE",
@@ -16038,6 +16648,7 @@
     "JERUSALEM"
    ],
    "price": 8000,
+   "rw": 1,
    "sort": 1300,
    "to": "",
    "tt": "RIDE",
@@ -16062,6 +16673,7 @@
     "GALILEE"
    ],
    "price": 15000,
+   "rw": 1,
    "sort": 1301,
    "to": "",
    "tt": "RIDE",
@@ -16086,6 +16698,7 @@
     "NAZARETH"
    ],
    "price": 14000,
+   "rw": 1,
    "sort": 1302,
    "to": "",
    "tt": "RIDE",
@@ -16111,6 +16724,7 @@
     "AMMAN"
    ],
    "price": 22000,
+   "rw": 1,
    "sort": 1303,
    "to": "",
    "tt": "RIDE",
@@ -16135,6 +16749,7 @@
     "EGYPT"
    ],
    "price": 28000,
+   "rw": 1,
    "sort": 1304,
    "to": "",
    "tt": "RIDE",
@@ -16159,6 +16774,7 @@
     "EPHESUS"
    ],
    "price": 35000,
+   "rw": 1,
    "sort": 1305,
    "to": "",
    "tt": "RIDE",
@@ -16183,6 +16799,7 @@
     "CORINTH"
    ],
    "price": 12000,
+   "rw": 1,
    "sort": 1306,
    "to": "",
    "tt": "RIDE",
@@ -16207,6 +16824,7 @@
     "THESSALONIKI"
    ],
    "price": 65000,
+   "rw": 1,
    "sort": 1307,
    "to": "",
    "tt": "RIDE",
@@ -16231,6 +16849,7 @@
     "OSAKA"
    ],
    "price": 135000,
+   "rw": 1,
    "sort": 1308,
    "to": "",
    "tt": "RIDE",
@@ -16255,6 +16874,7 @@
     "FUKUOKA"
    ],
    "price": 145000,
+   "rw": 1,
    "sort": 1309,
    "to": "",
    "tt": "RIDE",
@@ -16279,6 +16899,7 @@
     "DANANG"
    ],
    "price": 48000,
+   "rw": 1,
    "sort": 1310,
    "to": "",
    "tt": "RIDE",
@@ -16303,6 +16924,7 @@
     "NHATRANG"
    ],
    "price": 26000,
+   "rw": 1,
    "sort": 1311,
    "to": "",
    "tt": "RIDE",
@@ -16327,6 +16949,7 @@
     "PHUKET"
    ],
    "price": 33000,
+   "rw": 1,
    "sort": 1312,
    "to": "",
    "tt": "RIDE",
@@ -17503,6 +18126,107 @@
   }
  ],
  "pnews": [
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "248 aftershocks follow 5.7 magnitude earthquake in eastern Türkiye",
+   "u": "https://www.dailysabah.com/turkiye/248-aftershocks-follow-57-magnitude-earthquake-in-eastern-turkiye/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "5.7 magnitude earthquake hits eastern Türkiye, injuring 5 people",
+   "u": "https://www.dailysabah.com/turkiye/57-magnitude-earthquake-hits-eastern-turkiye-injuring-5-people/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Subzero temperatures hit 64 provinces across Türkiye overnight",
+   "u": "https://www.dailysabah.com/turkiye/subzero-temperatures-hit-64-provinces-across-turkiye-overnight/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye treats Gaza infant suffering from fluid buildup in skull",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-treats-gaza-infant-suffering-from-fluid-buildup-in-skull/news",
+   "z": [
+    "HOLY",
+    "JORDAN",
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid tells French FM Israel working to boost Gaza aid, but it must reach 'children, not Hamas'",
+   "u": "https://www.jns.org/news/israel-news/lapid-tells-french-fm-israel-working-to-boost-gaza-aid-but-it-must-reach-children-not-hamas",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Who controls Israel’s maritime lifeline?",
+   "u": "https://www.jns.org/opinion/joseph-milstein/who-controls-israels-maritime-lifeline",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The Mar-a-Lago meeting: Agenda, priorities and timing",
+   "u": "https://www.jns.org/analysis/the-mar-a-lago-meeting-agenda-priorities-and-timing",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "EU denounces Jordan's execution of nine convicted terrorists",
+   "u": "https://www.jns.org/news/world/eu-denounces-jordans-execution-of-nine-convicted-terrorists",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "BiblePlaces Blog",
+   "t": "Weekend Roundup, Part 2",
+   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-325/",
+   "z": [
+    "EGYPT"
+   ]
+  },
   {
    "d": "2026-12-20",
    "k": "OTHER",
@@ -19315,17 +20039,6 @@
    ]
   },
   {
-   "d": "2026-12-13",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 2",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-324/",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
    "d": "2026-12-12",
    "k": "OTHER",
    "l": "DE",
@@ -19618,94 +20331,6 @@
    "s": "데일리굿뉴스",
    "t": "美 30세 미만 절반 \"이스라엘은 적국\"…세대별 인식 차이 뚜렷",
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=467331",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 차기 총리 후보에 \"탁월한 인물\" 호평",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467326",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "ARCH",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "그리스 절벽 위 수도원의 비밀…GOODTV, 유럽 기독교 유산 조명",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467342",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Israël : Gadi Eisenkot investi chef du gouvernement",
-   "u": "https://www.reforme.net/monde/israel-gadi-eisenkot-investi-chef-du-gouvernement/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 신임 총리와 통화…백악관 초청",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467357",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Vatican theologian says question of women deacons is ‘far from over’",
-   "u": "https://religionnews.com/2026/12/11/vatican-theologian-says-question-of-women-deacons-is-far-from-over/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Violences anti-chrétiennes en Cisjordanie, vitraux de Notre-Dame… L’actualité en bref",
-   "u": "https://www.reforme.net/actualites/violences-en-cisjordanie-vitraux-de-notre-dame-lactualite-en-bref/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Kenianischer Christ: „Traditionelle Unterstützung für Israel in Ostafrika bewahren“",
-   "u": "https://www.israelnetz.com/kenianischer-christ-traditionelle-unterstuetzung-fuer-israel-in-ostafrika-bewahren/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Terrorverdächtiger nach Angriff auf Soldaten erschossen",
-   "u": "https://www.israelnetz.com/terrorverdaechtiger-nach-angriff-auf-soldaten-erschossen/",
    "z": [
     "HOLY"
    ]
@@ -22816,5 +23441,5 @@
    }
   }
  ],
- "version": 75
+ "version": 76
 }

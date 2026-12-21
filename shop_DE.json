@@ -1105,6 +1105,9 @@
    ]
   }
  ],
+ "features": {
+  "menu_cmall": false
+ },
  "hot": {
   "M": {
    "KO": [
@@ -1535,6 +1538,7 @@
     "EN": "eBay UK item (test)",
     "KO": "이베이 영국 상품(시험)"
    },
+   "rw": 1,
    "sort": 20,
    "to": "2026-12-31",
    "url": "https://www.ebay.co.uk/itm/256020839990?_skw=Shopping&itmmeta=01M5KT6Z1BXCZW23G1KP6T4JEQ&hash=item3b9c07fe36:g:VHkAAOSwIjJmSH8B&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde%2FE3OmN54Zujfd%2B7kl9wwscgFq2vdHZtapq0qJ9qj1mb6kxbQ8lOsvaGDg0WYEOBql3N2BvvKkHzGM8HkYSyhE7ts53SHJNy4rLjtCdRSyJziwM75533%2Byyiej5sEcJYT7G4uIM7guLCWAwGMG8TB90Fu534Vj3ThPGZ6CQnNW6S3m27znFBmMZYU1Z%2FD9CF4ufvepg03sSPlf%2B6Tjb5LMuAfdawJv6xB%2F2AMT8j9HT%2BdFwYDzUm0aNm29Lz%2FKYXME%3D%7Ctkp%3ABlBMUIzxm_qsaA"
@@ -1554,6 +1558,7 @@
     "KO": "탄산수 1.5L 6병"
    },
    "price": 3,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -1578,6 +1583,7 @@
     "KO": "커피 메이커 1.2L"
    },
    "price": 40,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -1606,6 +1612,7 @@
     "KO": "접이식 의자 4개"
    },
    "price": 89,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -1633,6 +1640,7 @@
     "KO": "제단 초 10개"
    },
    "price": 25,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -1660,6 +1668,7 @@
     "KO": "블루투스 스피커"
    },
    "price": 30,
+   "rw": 1,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -1687,6 +1696,7 @@
     "KO": "상품권 25유로"
    },
    "price": 25,
+   "rw": 1,
    "sort": 55,
    "tg": {
     "CAT": [
@@ -1818,6 +1828,107 @@
  ],
  "menus_of": "DE",
  "pnews": [
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "248 aftershocks follow 5.7 magnitude earthquake in eastern Türkiye",
+   "u": "https://www.dailysabah.com/turkiye/248-aftershocks-follow-57-magnitude-earthquake-in-eastern-turkiye/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "5.7 magnitude earthquake hits eastern Türkiye, injuring 5 people",
+   "u": "https://www.dailysabah.com/turkiye/57-magnitude-earthquake-hits-eastern-turkiye-injuring-5-people/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Subzero temperatures hit 64 provinces across Türkiye overnight",
+   "u": "https://www.dailysabah.com/turkiye/subzero-temperatures-hit-64-provinces-across-turkiye-overnight/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye treats Gaza infant suffering from fluid buildup in skull",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-treats-gaza-infant-suffering-from-fluid-buildup-in-skull/news",
+   "z": [
+    "HOLY",
+    "JORDAN",
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid tells French FM Israel working to boost Gaza aid, but it must reach 'children, not Hamas'",
+   "u": "https://www.jns.org/news/israel-news/lapid-tells-french-fm-israel-working-to-boost-gaza-aid-but-it-must-reach-children-not-hamas",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Who controls Israel’s maritime lifeline?",
+   "u": "https://www.jns.org/opinion/joseph-milstein/who-controls-israels-maritime-lifeline",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The Mar-a-Lago meeting: Agenda, priorities and timing",
+   "u": "https://www.jns.org/analysis/the-mar-a-lago-meeting-agenda-priorities-and-timing",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "EU denounces Jordan's execution of nine convicted terrorists",
+   "u": "https://www.jns.org/news/world/eu-denounces-jordans-execution-of-nine-convicted-terrorists",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "BiblePlaces Blog",
+   "t": "Weekend Roundup, Part 2",
+   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-325/",
+   "z": [
+    "EGYPT"
+   ]
+  },
   {
    "d": "2026-12-20",
    "k": "OTHER",
@@ -3630,17 +3741,6 @@
    ]
   },
   {
-   "d": "2026-12-13",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 2",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-324/",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
    "d": "2026-12-12",
    "k": "OTHER",
    "l": "DE",
@@ -3933,94 +4033,6 @@
    "s": "데일리굿뉴스",
    "t": "美 30세 미만 절반 \"이스라엘은 적국\"…세대별 인식 차이 뚜렷",
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=467331",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 차기 총리 후보에 \"탁월한 인물\" 호평",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467326",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "ARCH",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "그리스 절벽 위 수도원의 비밀…GOODTV, 유럽 기독교 유산 조명",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467342",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Israël : Gadi Eisenkot investi chef du gouvernement",
-   "u": "https://www.reforme.net/monde/israel-gadi-eisenkot-investi-chef-du-gouvernement/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 신임 총리와 통화…백악관 초청",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467357",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Vatican theologian says question of women deacons is ‘far from over’",
-   "u": "https://religionnews.com/2026/12/11/vatican-theologian-says-question-of-women-deacons-is-far-from-over/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Violences anti-chrétiennes en Cisjordanie, vitraux de Notre-Dame… L’actualité en bref",
-   "u": "https://www.reforme.net/actualites/violences-en-cisjordanie-vitraux-de-notre-dame-lactualite-en-bref/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Kenianischer Christ: „Traditionelle Unterstützung für Israel in Ostafrika bewahren“",
-   "u": "https://www.israelnetz.com/kenianischer-christ-traditionelle-unterstuetzung-fuer-israel-in-ostafrika-bewahren/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Terrorverdächtiger nach Angriff auf Soldaten erschossen",
-   "u": "https://www.israelnetz.com/terrorverdaechtiger-nach-angriff-auf-soldaten-erschossen/",
    "z": [
     "HOLY"
    ]
@@ -7131,5 +7143,5 @@
    }
   }
  ],
- "version": 75
+ "version": 76
 }

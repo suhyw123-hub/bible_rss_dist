@@ -1129,6 +1129,9 @@
    ]
   }
  ],
+ "features": {
+  "menu_cmall": false
+ },
  "hot": {
   "M": {
    "KO": [
@@ -1559,6 +1562,7 @@
     "EN": "Starbucks gift voucher",
     "KO": "스타벅스 기프티콘"
    },
+   "rw": 1,
    "sort": 20,
    "tg": {
     "CAT": [
@@ -1592,6 +1596,7 @@
     "EN": "Coupang item (test)",
     "KO": "쿠팡 상품(시험)"
    },
+   "rw": 0,
    "sort": 30,
    "to": "2026-12-31",
    "url": "https://www.coupang.com/vp/products/9320256369?itemId=27623848954&vendorItemId=94586776590&sourceType=CAMPAIGN&campaignId=82&categoryId=221834&traceId=mvkn87q9"
@@ -1611,6 +1616,7 @@
     "EN": "Naver+ Store promotion",
     "KO": "네이버+ 스토어 프로모션"
    },
+   "rw": 1,
    "sort": 40,
    "to": "2026-12-31",
    "url": "https://shopping.naver.com/event/6abf135814c78778b150c9eb"
@@ -1631,6 +1637,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1659,6 +1666,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 19800,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1684,6 +1692,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 15900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1712,6 +1721,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 89000,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1740,6 +1750,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1768,6 +1779,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 9900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1796,6 +1808,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 19800,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CUSTOM": [
@@ -1821,6 +1834,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 24900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1852,6 +1866,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 8900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1880,6 +1895,7 @@
    },
    "pa": "2026-11-19 20:31",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CUSTOM": [
@@ -1905,6 +1921,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 29900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -1933,6 +1950,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 8900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "TRIP": [
@@ -1958,6 +1976,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 6900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "TRIP": [
@@ -1983,6 +2002,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 12900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -2011,6 +2031,7 @@
    },
    "pa": "2026-11-19 21:00",
    "price": 15900,
+   "rw": 0,
    "sort": 40,
    "tg": {
     "CAT": [
@@ -2036,6 +2057,7 @@
     "KO": "삼다수 2L 12병"
    },
    "price": 12800,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2061,6 +2083,7 @@
     "KO": "여름성경학교 단체 티셔츠 20장"
    },
    "price": 160000,
+   "rw": 0,
    "sort": 50,
    "tg": {
     "PREP": [
@@ -2089,6 +2112,7 @@
     "KO": "대형 들통 스테인리스 40cm"
    },
    "price": 69000,
+   "rw": 0,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2114,6 +2138,7 @@
     "KO": "KF94 마스크 대형 100매"
    },
    "price": 19900,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2136,6 +2161,7 @@
     "KO": "어린이 그림 성경"
    },
    "price": 18000,
+   "rw": 0,
    "sort": 50,
    "tg": {
     "AGE": [
@@ -2176,6 +2202,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 50,
    "tg": {
     "BOOK_SUB": [
@@ -2198,6 +2225,7 @@
     "KO": "블루투스 휴대용 스피커"
    },
    "price": 39000,
+   "rw": 1,
    "sort": 50,
    "tg": {
     "CAT": [
@@ -2224,6 +2252,7 @@
     "KO": "성찬기 세트 스테인리스 6인용"
    },
    "price": 128000,
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2249,6 +2278,7 @@
     "KO": "선교 바자회 테이블보 5장"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2274,6 +2304,7 @@
     "KO": "대용량 물티슈 100매 10팩"
    },
    "price": 13900,
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2302,6 +2333,7 @@
     "KO": "일회용 수저 세트 500개"
    },
    "price": 21000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2327,6 +2359,7 @@
     "KO": "립밤 3개 세트"
    },
    "price": 9900,
+   "rw": 0,
    "sort": 51,
    "tg": {
     "CAT": [
@@ -2349,6 +2382,7 @@
     "KO": "성경 인물 퍼즐 100피스"
    },
    "price": 14000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "AGE": [
@@ -2380,6 +2414,7 @@
     "KO": "큰글 성경 개역개정 대 합본"
    },
    "price": 52000,
+   "rw": 1,
    "sort": 51,
    "tg": {
     "BOOK_SUB": [
@@ -2402,6 +2437,7 @@
     "KO": "예배당 헌금함 원목"
    },
    "price": 85000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2424,6 +2460,7 @@
     "KO": "카누 미니 마일드 로스트 150T"
    },
    "price": 28900,
+   "rw": 0,
    "sort": 52,
    "to": "2026-12-05",
    "url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%88%84%20%EB%AF%B8%EB%8B%88%20%EB%A7%88%EC%9D%BC%EB%93%9C%20%EB%A1%9C%EC%8A%A4%ED%8A%B8%20150T",
@@ -2442,6 +2479,7 @@
     "KO": "접이식 의자 4개"
    },
    "price": 79000,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2468,6 +2506,7 @@
     "KO": "구급상자 가정용 세트"
    },
    "price": 27000,
+   "rw": 0,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2493,6 +2532,7 @@
     "KO": "바디로션 대용량 1L"
    },
    "price": 18900,
+   "rw": 1,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2521,6 +2561,7 @@
     "KO": "ESV 스터디 바이블 영문"
    },
    "price": 52000,
+   "rw": 0,
    "sort": 52,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=ESV%20%EC%8A%A4%ED%84%B0%EB%94%94%20%EB%B0%94%EC%9D%B4%EB%B8%94%20%EC%98%81%EB%AC%B8"
@@ -2538,6 +2579,7 @@
     "KO": "빔 프로젝터 소형"
    },
    "price": 189000,
+   "rw": 0,
    "sort": 52,
    "tg": {
     "CAT": [
@@ -2560,6 +2602,7 @@
     "KO": "맥심 모카골드 커피믹스 250T"
    },
    "price": 31500,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -2585,6 +2628,7 @@
     "KO": "행사용 이름표 목걸이 100개"
    },
    "price": 15900,
+   "rw": 0,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -2610,6 +2654,7 @@
     "KO": "전기 밥솥 30인용 업소용"
    },
    "price": 189000,
+   "rw": 0,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -2636,6 +2681,7 @@
     "KO": "체온계 비접촉식"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "CAT": [
@@ -2661,6 +2707,7 @@
     "KO": "어린이 찬양 CD 모음"
    },
    "price": 12000,
+   "rw": 0,
    "sort": 53,
    "tg": {
     "AGE": [
@@ -2698,6 +2745,7 @@
    "rank": 6,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 53,
    "tg": {
     "BOOK_SUB": [
@@ -2720,6 +2768,7 @@
     "KO": "성경 오디오 플레이어"
    },
    "price": 45000,
+   "rw": 1,
    "sort": 53,
    "tg": {
     "AGE": [
@@ -2748,6 +2797,7 @@
     "KO": "강단 꽃꽂이 오아시스 20개"
    },
    "price": 18000,
+   "rw": 0,
    "sort": 54,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EA%B0%95%EB%8B%A8%20%EA%BD%83%EA%BD%82%EC%9D%B4%20%EC%98%A4%EC%95%84%EC%8B%9C%EC%8A%A4%2020%EA%B0%9C"
@@ -2765,6 +2815,7 @@
     "KO": "부활절 달걀 포장 상자 50개"
    },
    "price": 12500,
+   "rw": 1,
    "sort": 54,
    "tg": {
     "CAT": [
@@ -2799,6 +2850,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 54,
    "tg": {
     "BOOK_SUB": [
@@ -2824,6 +2876,7 @@
     "KO": "하나님의 임재 연습"
    },
    "price": 9800,
+   "rw": 1,
    "sort": 55,
    "tg": {
     "BOOK_SUB": [
@@ -2852,6 +2905,7 @@
    "rank": 4,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 56,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%B2%9C%EB%A1%9C%EC%97%AD%EC%A0%95"
@@ -2872,6 +2926,7 @@
     "KO": "산상수훈 강해"
    },
    "price": 32000,
+   "rw": 1,
    "sort": 57,
    "tg": {
     "BOOK_SUB": [
@@ -2897,6 +2952,7 @@
     "KO": "로마서 강해 1"
    },
    "price": 28000,
+   "rw": 0,
    "sort": 58,
    "tg": {
     "BOOK_SUB": [
@@ -2925,6 +2981,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 59,
    "tg": {
     "BOOK_SUB": [
@@ -2951,6 +3008,7 @@
     "KO": "조직신학 개론"
    },
    "price": 38000,
+   "rw": 0,
    "sort": 60,
    "tg": {
     "BOOK_SUB": [
@@ -2979,6 +3037,7 @@
    "rank": 5,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 61,
    "tg": {
     "BOOK_SUB": [
@@ -3004,6 +3063,7 @@
     "KO": "5가지 사랑의 언어"
    },
    "price": 15000,
+   "rw": 0,
    "sort": 62,
    "tg": {
     "BOOK_SUB": [
@@ -3029,6 +3089,7 @@
     "KO": "고백록"
    },
    "price": 16000,
+   "rw": 1,
    "sort": 63,
    "tg": {
     "BOOK_SUB": [
@@ -3057,6 +3118,7 @@
    "rank": 7,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 64,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%ED%97%88%EB%93%9C%EC%8A%A8%20%ED%85%8C%EC%9D%BC%EB%9F%AC%EC%9D%98%20%EC%98%81%EC%A0%81%20%EB%B9%84%EB%B0%80"
@@ -3080,6 +3142,7 @@
    "rank": 8,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 65,
    "tg": {
     "BOOK_SUB": [
@@ -3105,6 +3168,7 @@
     "KO": "십대를 위한 큐티 첫걸음"
    },
    "price": 9000,
+   "rw": 0,
    "sort": 66,
    "tg": {
     "BOOK_SUB": [
@@ -3133,6 +3197,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 67,
    "tg": {
     "BOOK_SUB": [
@@ -3161,6 +3226,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 68,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%B1%84%EC%8B%9D%EC%A3%BC%EC%9D%98%EC%9E%90"
@@ -3184,6 +3250,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 69,
    "tg": {
     "BOOK_SUB": [
@@ -3212,6 +3279,7 @@
    "rank": 4,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 70,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%AA%AC%EB%93%9C"
@@ -3235,6 +3303,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 71,
    "tg": {
     "BOOK_SUB": [
@@ -3263,6 +3332,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 72,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%B4%9D%20%EA%B7%A0%20%EC%87%A0"
@@ -3286,6 +3356,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 73,
    "tg": {
     "BOOK_SUB": [
@@ -3314,6 +3385,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 74,
    "to": "2026-12-05",
    "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%A3%BC%20%EC%9E%91%EC%9D%80%20%EC%8A%B5%EA%B4%80%EC%9D%98%20%ED%9E%98",
@@ -3338,6 +3410,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 75,
    "tg": {
     "BOOK_SUB": [
@@ -3366,6 +3439,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 76,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EC%9B%80%EB%B0%9B%EC%9D%84%20%EC%9A%A9%EA%B8%B0"
@@ -3389,6 +3463,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 77,
    "tg": {
     "BOOK_SUB": [
@@ -3417,6 +3492,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 78,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EB%B6%80%EC%9D%98%20%EC%B6%94%EC%9B%94%EC%B0%A8%EC%84%A0"
@@ -3440,6 +3516,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 79,
    "tg": {
     "BOOK_SUB": [
@@ -3468,6 +3545,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 80,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%A0%80%EC%86%8D%EB%85%B8%ED%99%94%20%EC%8B%9D%EC%82%AC%EB%B2%95"
@@ -3491,6 +3569,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 81,
    "tg": {
     "BOOK_SUB": [
@@ -3519,6 +3598,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 82,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EC%A7%91%EB%B0%A5%20%EA%B8%B0%EB%B3%B8%20%EB%B0%98%EC%B0%AC"
@@ -3542,6 +3622,7 @@
    "rank": 1,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 83,
    "tg": {
     "BOOK_SUB": [
@@ -3570,6 +3651,7 @@
    "rank": 2,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 0,
    "sort": 84,
    "to": "",
    "url": "https://www.coupang.com/np/search?q=%EA%B5%AC%EB%A6%84%EB%B9%B5"
@@ -3593,6 +3675,7 @@
    "rank": 3,
    "rank_at": "2026-11-20",
    "rank_by": "시험 순위",
+   "rw": 1,
    "sort": 85,
    "tg": {
     "BOOK_SUB": [
@@ -4522,6 +4605,107 @@
   }
  ],
  "pnews": [
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "248 aftershocks follow 5.7 magnitude earthquake in eastern Türkiye",
+   "u": "https://www.dailysabah.com/turkiye/248-aftershocks-follow-57-magnitude-earthquake-in-eastern-turkiye/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "5.7 magnitude earthquake hits eastern Türkiye, injuring 5 people",
+   "u": "https://www.dailysabah.com/turkiye/57-magnitude-earthquake-hits-eastern-turkiye-injuring-5-people/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Subzero temperatures hit 64 provinces across Türkiye overnight",
+   "u": "https://www.dailysabah.com/turkiye/subzero-temperatures-hit-64-provinces-across-turkiye-overnight/news",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Daily Sabah — Türkiye",
+   "t": "Türkiye treats Gaza infant suffering from fluid buildup in skull",
+   "u": "https://www.dailysabah.com/turkiye/turkiye-treats-gaza-infant-suffering-from-fluid-buildup-in-skull/news",
+   "z": [
+    "HOLY",
+    "JORDAN",
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid tells French FM Israel working to boost Gaza aid, but it must reach 'children, not Hamas'",
+   "u": "https://www.jns.org/news/israel-news/lapid-tells-french-fm-israel-working-to-boost-gaza-aid-but-it-must-reach-children-not-hamas",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Who controls Israel’s maritime lifeline?",
+   "u": "https://www.jns.org/opinion/joseph-milstein/who-controls-israels-maritime-lifeline",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The Mar-a-Lago meeting: Agenda, priorities and timing",
+   "u": "https://www.jns.org/analysis/the-mar-a-lago-meeting-agenda-priorities-and-timing",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "EU denounces Jordan's execution of nine convicted terrorists",
+   "u": "https://www.jns.org/news/world/eu-denounces-jordans-execution-of-nine-convicted-terrorists",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "BiblePlaces Blog",
+   "t": "Weekend Roundup, Part 2",
+   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-325/",
+   "z": [
+    "EGYPT"
+   ]
+  },
   {
    "d": "2026-12-20",
    "k": "OTHER",
@@ -6334,17 +6518,6 @@
    ]
   },
   {
-   "d": "2026-12-13",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 2",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-324/",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
    "d": "2026-12-12",
    "k": "OTHER",
    "l": "DE",
@@ -6637,94 +6810,6 @@
    "s": "데일리굿뉴스",
    "t": "美 30세 미만 절반 \"이스라엘은 적국\"…세대별 인식 차이 뚜렷",
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=467331",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 차기 총리 후보에 \"탁월한 인물\" 호평",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467326",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "ARCH",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "그리스 절벽 위 수도원의 비밀…GOODTV, 유럽 기독교 유산 조명",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467342",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Israël : Gadi Eisenkot investi chef du gouvernement",
-   "u": "https://www.reforme.net/monde/israel-gadi-eisenkot-investi-chef-du-gouvernement/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 신임 총리와 통화…백악관 초청",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467357",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Vatican theologian says question of women deacons is ‘far from over’",
-   "u": "https://religionnews.com/2026/12/11/vatican-theologian-says-question-of-women-deacons-is-far-from-over/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Violences anti-chrétiennes en Cisjordanie, vitraux de Notre-Dame… L’actualité en bref",
-   "u": "https://www.reforme.net/actualites/violences-en-cisjordanie-vitraux-de-notre-dame-lactualite-en-bref/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Kenianischer Christ: „Traditionelle Unterstützung für Israel in Ostafrika bewahren“",
-   "u": "https://www.israelnetz.com/kenianischer-christ-traditionelle-unterstuetzung-fuer-israel-in-ostafrika-bewahren/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Terrorverdächtiger nach Angriff auf Soldaten erschossen",
-   "u": "https://www.israelnetz.com/terrorverdaechtiger-nach-angriff-auf-soldaten-erschossen/",
    "z": [
     "HOLY"
    ]
@@ -9835,5 +9920,5 @@
    }
   }
  ],
- "version": 75
+ "version": 76
 }
