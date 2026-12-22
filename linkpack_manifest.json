@@ -1,5 +1,5 @@
 {
- "latest": 44,
+ "latest": 45,
  "full": true,
  "releases": [
   {
@@ -2364,7 +2364,7 @@
    "lang": "EN",
    "variant": "-",
    "note": "",
-   "title": "대선지서 설명문 (1,785편)",
+   "title": "대선지서 설명문 (9,699편)",
    "version": 1,
    "bytes": null,
    "made_at": "2026-11-06 23:51"
@@ -2375,7 +2375,7 @@
    "lang": "KO",
    "variant": "-",
    "note": "",
-   "title": "대선지서 설명문 (4,785편)",
+   "title": "대선지서 설명문 (9,699편)",
    "version": 4,
    "bytes": null,
    "made_at": "2026-11-28 00:43"
@@ -2386,7 +2386,7 @@
    "lang": "KO",
    "variant": "-",
    "note": "",
-   "title": "소선지서 설명문 (1,652편)",
+   "title": "소선지서 설명문 (2,836편)",
    "version": 3,
    "bytes": null,
    "made_at": "2026-11-28 00:43"
@@ -2408,7 +2408,7 @@
    "lang": "KO",
    "variant": "-",
    "note": "",
-   "title": "바울서신 설명문 (10,165편)",
+   "title": "바울서신 설명문 (10,116편)",
    "version": 2,
    "bytes": null,
    "made_at": "2026-11-22 23:23"
@@ -2441,7 +2441,7 @@
    "lang": "EN",
    "variant": "-",
    "note": "",
-   "title": "오경 설명문 (17,627편)",
+   "title": "오경 설명문 (20,014편)",
    "version": 2,
    "bytes": null,
    "made_at": "2026-11-20 15:48"
@@ -2529,7 +2529,7 @@
    "lang": "EN",
    "variant": "-",
    "note": "",
-   "title": "시가서 설명문 (24편)",
+   "title": "시가서 설명문 (14,364편)",
    "version": 1,
    "bytes": null,
    "made_at": "2026-11-06 23:51"
@@ -2870,7 +2870,7 @@
    "lang": "-",
    "variant": "-",
    "note": "",
-   "title": "영상 연결 — 승인된 영상 주소 131,569편과 그 연결",
+   "title": "영상 연결 — 승인된 영상 주소 139,681편과 그 연결",
    "version": 1,
    "bytes": 13512056,
    "made_at": "2026-11-03 08:08"
