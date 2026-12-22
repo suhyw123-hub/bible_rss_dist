@@ -1736,6 +1736,7 @@
    "notice": {},
    "ps": "DATE",
    "pt": 0,
+   "rw": 1,
    "search": "https://www.ebay.co.uk/sch/i.html?_nkw={q}",
    "sort": 20,
    "text": 1
@@ -1761,6 +1762,7 @@
    "notice": {},
    "ps": "DATE",
    "pt": 0,
+   "rw": 1,
    "search": "https://www.otto.de/suche/{q}/",
    "sort": 911,
    "text": 1
@@ -1794,6 +1796,7 @@
    "notice": {},
    "ps": "DATE",
    "pt": 0,
+   "rw": 1,
    "search": "",
    "sort": 956,
    "text": 1
@@ -1828,6 +1831,293 @@
  ],
  "menus_of": "DE",
  "pnews": [
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Extremistische Siedler randalieren in palästinensischer Ortschaft",
+   "u": "https://www.israelnetz.com/extremistische-siedler-randalieren-in-palaestinensischer-ortschaft/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Jordanien: Hinrichtungen nach Angriff auf christlichen Trauerzug",
+   "u": "https://www.israelnetz.com/jordanien-hinrichtungen-nach-angriff-auf-christlichen-trauerzug/",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Außenminister Barrot bei Treffen mit Lapid in Jerusalem: Frankreich will bessere Beziehungen zu Israel",
+   "u": "https://www.israelnetz.com/aussenminister-barrot-bei-treffen-mit-lapid-in-jerusalem-frankreich-will-bessere-beziehungen-zu-israel/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Lieberman: Wenn Hamas in drei Monaten nicht entwaffnet ist, übernimmt Israel das",
+   "u": "https://www.israelnetz.com/lieberman-wenn-hamas-in-drei-monaten-nicht-entwaffnet-ist-uebernimmt-israel-das/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Ein sprachlich brillantes Buch, das gefährlich ist",
+   "u": "https://www.israelnetz.com/ein-sprachlich-brillantes-buch-das-gefaehrlich-ist/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Lateinischer Patriarch von Jerusalem besucht Gaza",
+   "u": "https://www.israelnetz.com/lateinischer-patriarch-von-jerusalem-besucht-gaza/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Rom Braslavski in Berlin: „Gott gab mir Kraft“",
+   "u": "https://www.israelnetz.com/rom-braslavski-in-berlin-gott-gab-mir-kraft/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Christmas 2026 – Do not be afraid of the Child of Bethlehem",
+   "u": "https://cmc-terrasanta.org/en/media/custodia/42157/christmas-2026-–-do-not-be-afraid-of-the-child-of-bethlehem",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "‘Letting Tucker Carlsons of world drive narrative is a problem,’ Huckabee Sanders says",
+   "u": "https://www.jns.org/news/u-s-news/letting-tucker-carlsons-of-world-drive-narrative-is-a-problem-huckabee-sanders-says",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "King of Morocco sends personal message to Eisenkot",
+   "u": "https://www.jns.org/news/israel-news/king-of-morocco-sends-personal-message-to-eisenkot",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel will act to ensure Hamas disarmament if it does not lay down arms, Eisenkot tells Board of Peace",
+   "u": "https://www.jns.org/news/israel-news/israel-will-act-to-ensure-hamas-disarmament-if-it-does-not-lay-down-arms-eisenkot-tells-board-of-peace",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Board of Peace's Mladenov meets with FM Lapid",
+   "u": "https://www.jns.org/news/israel-news/board-of-peaces-mladenov-meets-with-fm-lapid",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Herzog meets with Nepal’s FM, expresses ‘deep regret’ over Syria strike",
+   "u": "https://www.jns.org/news/israel-news/herzog-meets-with-nepals-fm-expresses-deep-regret-over-syria-strike",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel breaks ground on court complex for Oct. 7 massacre trials",
+   "u": "https://www.jns.org/news/israel-news/israel-breaks-ground-on-court-complex-for-oct-7-massacre-trials",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The undefined solution",
+   "u": "https://www.jns.org/opinion/josh-katzen/the-unknown-solution",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Palestinian Authority should have been brought down 'long ago,' Smotrich tells JNS",
+   "u": "https://www.jns.org/news/israel-news/palestinian-authority-should-have-been-brought-down-long-ago-smotrich-tells-jns",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Why the Iranian regime still stands",
+   "u": "https://www.jns.org/opinion/raviv-laor/why-the-iranian-regime-still-stands",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot’s toughest trip",
+   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/eisenkots-toughest-trip",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Hochul endorses Ocasio-Cortez for Senate",
+   "u": "https://www.jns.org/news/u-s-news/hochul-endorses-ocasio-cortez-for-senate",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "The 'other' Bethlehem: Why people travel to a tiny Welsh village to mail their Christmas cards",
+   "u": "https://www.christianpost.com/news/the-story-of-the-other-bethlehem-in-a-tiny-welsh-village.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "요르단, 그리스정교회 테러범 3명 사형 집행",
+   "u": "https://www.christiantoday.co.kr/news/379485",
+   "z": [
+    "JORDAN",
+    "GREECE"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "pro Medienmagazin",
+   "t": "Jordanien: Drei Männer nach Anschlag auf Kirche hingerichtet",
+   "u": "https://www.pro-medienmagazin.de/jordanien-drei-maenner-nach-anschlag-auf-kirche-hingerichtet/",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack, deadliest in decades",
+   "u": "https://www.christianpost.com/news/jordan-hangs-3-men-who-killed-10-in-greek-orthodox-church-attack.html",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "요르단, 정교회 성당 테러범 등 9명 사형 집행",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467745",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "갈릴리 가나 등 대대적 정비 나선다",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60919",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Jordanie : neuf personnes exécutées dont les auteurs de l'attaque d'une église",
+   "u": "https://www.infochretienne.com/articles/jordanie-neuf-personnes-executees-dont-les-auteurs-de-lattaque-dune-eglise/",
+   "z": [
+    "JORDAN"
+   ]
+  },
   {
    "d": "2026-12-20",
    "k": "OTHER",
@@ -3747,292 +4037,6 @@
    "s": "Israelnetz",
    "t": "Nach Eisenkots Amtsantritt als Premier: Ägyptens Präsident Al-Sisi bestätigt Verpflichtung gegenüber Frieden mit Israel",
    "u": "https://www.israelnetz.com/nach-eisenkots-amtsantritt-als-premierminister-aegyptischer-praesident-al-sisi-bestaetigt-verpflichtung-gegenueber-frieden-mit-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-12",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Prosor, who 'knows Washington, can make Israel’s case in any room,' an 'outstanding choice' for Israeli envoy to US, Conference of Presidents leaders say",
-   "u": "https://www.jns.org/news/u-s-news/prosor-who-knows-washington-can-make-israels-case-in-any-room-an-outstanding-choice-for-israeli-envoy-to-us-conference-of-presidents-leaders-say",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-12",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot decides to appoint Ron Prosor as Israel’s ambassador to the US",
-   "u": "https://www.jns.org/news/israel-news/eisenkot-decides-to-appoint-ron-prosor-as-israels-ambassador-to-the-us",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-12",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Trump’s demand to normalize ties with Israel stalls US civil nuclear deal with Riyadh",
-   "u": "https://www.jns.org/news/u-s-news/trumps-demand-to-normalize-ties-with-israel-stalls-us-civil-nuclear-deal-with-riyadh",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Can Eisenkot pivot to focus on Israel’s foes rather than Netanyahu?",
-   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/can-eisenkot-pivot-to-focus-on-israels-foes-rather-than-netanyahu",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
-   "u": "https://religionnews.com/2026/12/11/eisenkot-wins-vote-to-become-israels-new-prime-minister-and-other-mideast-news/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Palo Alto Networks kauft drei israelische Start-ups",
-   "u": "https://www.israelnetz.com/palo-alto-networks-kauft-drei-israelische-start-ups/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Israelische Google-Nutzer: Iran und Fußball-WM besonders gefragt",
-   "u": "https://www.israelnetz.com/israelische-google-nutzer-iran-und-fussball-wm-besonders-gefragt/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Nach Auto-Anschlag im Mai: Armee zerstört Haus von Attentäter bei Hebron",
-   "u": "https://www.israelnetz.com/nach-auto-anschlag-im-mai-armee-zerstoert-haus-von-attentaeter-bei-hebron/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Friedensnobelpreis an Pillay verliehen",
-   "u": "https://www.israelnetz.com/friedensnobelpreis-an-pillay-verliehen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Terra Santa News 11/12/2026",
-   "u": "https://cmc-terrasanta.org/en/media/news/42089/terra-santa-news-11-12-2026",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Snow blankets Ankara as severe weather hits Türkiye",
-   "u": "https://www.dailysabah.com/turkiye/snow-blankets-ankara-as-severe-weather-hits-turkiye/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye restores skeleton of world’s second-largest whale species",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-restores-skeleton-of-worlds-second-largest-whale-species/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye extradites organized crime suspect from Serbia",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-extradites-organized-crime-suspect-from-serbia/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Turkish gendarmerie seize counterfeit dollar materials in Istanbul",
-   "u": "https://www.dailysabah.com/turkiye/investigations/turkish-gendarmerie-seize-counterfeit-dollar-materials-in-istanbul",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye Diyanet Foundation supports 163 students in Gaza",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-diyanet-foundation-supports-163-students-in-gaza/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "White House made its first menorah from Truman-era wood in light of US relationship with Israel",
-   "u": "https://www.jns.org/feature/white-house-made-its-first-menorah-from-truman-era-wood-in-light-of-us-relationship-with-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Keep Turkey out of F-35 program, Illinois Democrat says",
-   "u": "https://www.jns.org/news/u-s-news/keep-turkey-out-of-f-35-program-illinois-democrat-says",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Dems congratulate Eisenkot, make demands on Gaza, ‘settler violence’",
-   "u": "https://www.jns.org/news/u-s-news/dems-congratulate-eisenkot-make-demands-on-gaza-settler-violence",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "American singer Don McLean, a lifelong friend of Israel, dies at 81",
-   "u": "https://www.jns.org/feature/american-singer-don-mclean-a-lifelong-friend-of-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Bethlehem Catholic school closes amid Islamist pressure",
-   "u": "https://www.jns.org/news/israel-news/bethlehem-catholic-school-closes-amid-islamist-pressure",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "USAID records raise fresh concerns over aid oversight in Gaza, Judea and Samaria",
-   "u": "https://www.jns.org/news/u-s-news/usaid-records-raise-fresh-concerns-over-aid-oversight-in-gaza-judea-and-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Africa: Israel’s next economic frontier",
-   "u": "https://www.jns.org/analysis/africa-israels-next-economic-frontier",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot pledges to serve all Israelis as his Cabinet holds first meeting",
-   "u": "https://www.jns.org/news/israel-news/eisenkot-pledges-to-serve-all-israelis-as-his-cabinet-holds-first-meeting",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The Chanukah that changed Jerusalem",
-   "u": "https://www.jns.org/feature/the-chanukah-that-changed-jerusalem",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 새 연립정부 출범…네타냐후 19년 집권 막 내려",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467337",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "美 30세 미만 절반 \"이스라엘은 적국\"…세대별 인식 차이 뚜렷",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467331",
    "z": [
     "HOLY"
    ]
