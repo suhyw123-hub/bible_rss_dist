@@ -1633,6 +1633,349 @@
  "menus_of": "*",
  "pnews": [
   {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Deutscher Botschafter feiert 50 Jahre militärisches Verbindungsbüro",
+   "u": "https://www.israelnetz.com/deutscher-botschafter-feiert-50-jahre-militaerisches-verbindungsbuero/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Großbritannien: Verhaftungen wegen Terror sechsmal höher als in der EU",
+   "u": "https://www.israelnetz.com/grossbritannien-verhaftungen-wegen-terror-sechsmal-hoeher-als-in-der-eu/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Mehr als 100.000 anerkannte Terror-Opfer leben in Israel",
+   "u": "https://www.israelnetz.com/mehr-als-100-000-anerkannte-terror-opfer-leben-in-israel/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Brandbombe bei Protesten gegen Regierung: Vier Demonstranten in Jerusalem festgenommen",
+   "u": "https://www.israelnetz.com/brandbombe-bei-protesten-gegen-regierung-vier-demonstranten-in-jerusalem-festgenommen/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Nach Einbruch in Elbit-Standort in Großbritannien 2024: USA verbieten vier „Palestine Action“-Mitgliedern die Einreise",
+   "u": "https://www.israelnetz.com/nach-einbruch-in-elbit-standort-in-grossbritannien-2024-usa-verhaengen-einreiseverbot-gegen-vier-palestine-action-mitglieder/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Christians of the Holy Land: joyful witnesses to the meaning of Christmas!",
+   "u": "https://cmc-terrasanta.org/en/media/christmas/42169/christians-of-the-holy-land:-joyful-witnesses-to-the-meaning-of-christmas",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Santa Claus arrives in Jerusalem, in the old city, on a camel",
+   "u": "https://cmc-terrasanta.org/en/media/christmas/42171/santa-claus-arrives-in-jerusalem,-in-the-old-city,-on-a-camel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Bibi benched",
+   "u": "https://www.jns.org/opinion/thane-rosenbaum/bibi-benched",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "America can lead from behind in the Middle East",
+   "u": "https://www.jns.org/opinion/or-horvitz/america-can-lead-from-behind-in-the-middle-east",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid speaks with Belgian FM who called for sanctions against Israel",
+   "u": "https://www.jns.org/news/israel-news/lapid-speaks-with-belgian-fm-who-called-for-sanctions-against-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Netanyahu aide to JNS: Ex-PM conditioned Gaza police on Hamas disarming",
+   "u": "https://www.jns.org/news/israel-news/netanyahu-aide-to-jns-ex-pm-conditioned-gaza-police-on-hamas-disarming",
+   "z": [
+    "HOLY",
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel eases Jerusalem access for Palestinian Christians ahead of Christmas",
+   "u": "https://www.jns.org/news/israel-news/israel-eases-jerusalem-access-for-palestinian-christians-ahead-of-christmas",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel no longer ‘state of the Jews,’ says Palestinian National Council member",
+   "u": "https://www.jns.org/news/israel-news/israel-no-longer-state-of-the-jews-says-palestinian-national-council-member",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The contradictory policies of Eisenkot and Lapid can’t reinvent diplomacy",
+   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/the-contradictory-policies-of-eisenkot-and-lapid-cant-reinvent-diplomacy",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Christmas expected to see 140,000 Christian tourists in the Holy Land",
+   "u": "https://www.jns.org/news/israel-news/christmas-expected-to-see-140-000-christian-tourists-in-the-holy-land",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Ra’am MK seeks to repeal restrictions on teachers with Palestinian Authority degrees",
+   "u": "https://www.jns.org/news/israel-news/raam-mk-seeks-to-repeal-restrictions-on-teachers-with-palestinian-authority-degrees",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The battle over the United Nations leadership and Israel",
+   "u": "https://www.jns.org/opinion/brian-mcdonald/the-battle-over-the-united-nations-leadership-and-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "El-Sayed says it honors Holocaust victims to accuse Israel of ‘genocide’",
+   "u": "https://www.jns.org/news/u-s-news/el-sayed-says-it-honors-holocaust-victims-to-accuse-israel-of-genocide",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Netanyahu accuses Eisenkot of Gaza concessions, reiterates 'red lines'",
+   "u": "https://www.jns.org/news/israel-news/netanyahu-accuses-eisenkot-of-gaza-concessions-reiterates-red-lines",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Welcome to Israel in the Newspeak era",
+   "u": "https://www.jns.org/opinion/column/yisrael-medad/welcome-to-israel-in-the-newspeak-era",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "US embassies warn Americans in Mideast of Iran, Houthi threats",
+   "u": "https://www.jns.org/news/u-s-news/us-embassies-warn-americans-in-mideast-of-iran-houthi-threats",
+   "z": [
+    "HOLY",
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christianity Daily",
+   "t": "Jordan Executes 3 Men for Deadliest Attack on Christian Community in Decades",
+   "u": "https://www.christianitydaily.com/news/jordan-executes-3-men-for-deadliest-attack-on-christian-community.html",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
+   "u": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Pebble Mosaic Floor Unearthed in Northern Greece",
+   "u": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
+   "z": [
+    "GREECE"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Ligonier Ministries",
+   "t": "Who Was Joseph of Nazareth?",
+   "u": "https://feeds.ligonier.org/~/977402678/0/ligonierministriesblog",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "JA",
+   "s": "クリスチャントゥデイ",
+   "t": "１０人死亡のヨルダン教会銃撃事件、実行犯３人の死刑執行　過激思想を信奉か",
+   "u": "https://www.christiantoday.co.jp/articles/36624/20261222/jordan-executes-three-men-over-orthodox-church-shooting.htm",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "그리스도의 땅에서 희망을 찾는 팔레스타인 기독교인들",
+   "u": "https://www.christiandaily.co.kr/news/169650",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "Jordan executes three over Greek Orthodox Church attack",
+   "u": "https://www.christiantoday.com/news/jordan-executes-three-over-greek-orthodox-church-attack",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
+   "u": "https://religionnews.com/2026/12/21/talarico-meets-with-pope-leo-at-the-vatican-and-praises-his-leadership-on-migrants/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Holy Land’s top Catholic leader visits flooded camp in Gaza",
+   "u": "https://religionnews.com/2026/12/21/holy-lands-top-catholic-leader-visits-flooded-camp-in-gaza/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-21",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "‘Never Vance’ chants and a rift over Israel: Four takeaways from AmFest 2026",
+   "u": "https://religionnews.com/2026/12/21/four-takeaways-from-amfest-2026/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
    "d": "2026-12-21",
    "k": "OTHER",
    "l": "DE",
@@ -3498,348 +3841,6 @@
    "u": "https://www.dailysabah.com/turkiye/turkiye-cuts-infant-mortality-rate-by-44-since-2009/news",
    "z": [
     "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "'UK sanctions Israel amid trade with Turkish-occupied Cyprus'",
-   "u": "https://www.jns.org/news/world/uk-sanctions-israel-amid-trade-with-turkish-occupied-cyprus",
-   "z": [
-    "HOLY",
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "It’s time for another misleading and very Palestinian Christmas",
-   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/its-time-for-another-misleading-and-very-palestinian-christmas",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Mamdani talks to religious, ethnic groups, including Jews, in unusually baroque detail",
-   "u": "https://www.jns.org/feature/mamdani-talks-to-religious-ethnic-groups-including-jews-in-unusually-baroque-detail",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Keeping Holocaust play on Broadway is ‘most valuable path forward,’ co-producer Jonah Platt tells JNS",
-   "u": "https://www.jns.org/news/u-s-news/keeping-holocaust-play-on-broadway-is-most-valuable-path-forward-co-producer-jonah-platt-tells-jns",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "‘Incredibly hopeful,’ Gottheimer tells JNS after recent meetings in Israel",
-   "u": "https://www.jns.org/news/u-s-news/incredibly-hopeful-gottheimer-tells-jns-after-recent-meetings-in-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "ICE vows to deport mosque leader convicted of attack in Israel",
-   "u": "https://www.jns.org/news/u-s-news/ice-vows-to-deport-mosque-leader-convicted-of-attack-in-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "State Department launches center named for late SC senator, Israel supporter",
-   "u": "https://www.jns.org/news/u-s-news/state-department-launches-center-named-for-late-sc-senator-israel-supporter",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Canadian man who put anti-Israel stickers on Jewish business, donation box guilty of mischief",
-   "u": "https://www.jns.org/news/world/canadian-man-who-put-anti-israel-stickers-on-jewish-business-donation-box-guilty-of-mischief",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "'Project Nexus': Israel advances toward the quantum computing era",
-   "u": "https://www.jns.org/news/israel-news/project-nexus-israel-advances-toward-the-quantum-computing-era",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Liberman snubbed Iran briefing, Eisenkot derailed chance to strike, says outgoing Israeli defense minister",
-   "u": "https://www.jns.org/news/israel-news/liberman-snubbed-iran-briefing-eisenkot-derailed-chance-to-strike-says-outgoing-israeli-defense-minister",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli forces nab nine suspected Hamas affiliates in Jerusalem's Old City",
-   "u": "https://www.jns.org/news/israel-news/israeli-forces-nab-nine-suspected-hamas-affiliates-in-jerusalems-old-city",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Old Kingdom Pharaoh’s Tomb Explored in Abusir",
-   "u": "https://archaeology.org/news/2026/12/14/old-kingdom-pharaohs-tomb-explored-in-abusir/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 새 정부 출범 불구 가자 공습 계속…민간인 희생 속출",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467402",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 내주 이스라엘 신임 총리와 첫 회동…이란전 분수령",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467391",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Info Chrétienne Flux",
-   "t": "Pourquoi Hanoukka célèbre la reconquête du Temple de Jérusalem ?",
-   "u": "https://www.infochretienne.com/articles/pourquoi-hanoukka-celebre-la-reconquete-du-temple-de-jerusalem/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "요르단 교회 지도자들, 성탄절 공개 행사 취소… “희생자 애도와 연대”",
-   "u": "https://www.christiantoday.co.kr/news/379311",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 새 정부, 우크라 외무장관 공식 초청…지지 기조 재확인",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467447",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christianity Today » Feed",
-   "t": "After Settler Attack on Palestinian Churches, Evangelicals Call for Action",
-   "u": "https://www.christianitytoday.com/2026/12/after-settler-attack-on-palestinian-churches-evangelicals-call-for-action/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Tourist trains take travelers across Türkiye’s landscapes",
-   "u": "https://www.dailysabah.com/turkiye/tourist-trains-take-travelers-across-turkiyes-landscapes/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Study finds Turkish youth value parenthood but seek readiness",
-   "u": "https://www.dailysabah.com/turkiye/study-finds-turkish-youth-value-parenthood-but-seek-readiness/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The ICJ will exonerate Israel, provided it follows its own reasoning",
-   "u": "https://www.jns.org/opinion/paul-schneider/the-icj-will-exonerate-israel-provided-it-follows-its-own-reasoning",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Lapid's remarks on 'settler attacks' draw praise from Egyptian FM",
-   "u": "https://www.jns.org/news/world/lapids-remarks-on-settler-attacks-draw-praise-from-egyptian-fm",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Pennsylvania philanthropists establish Alan Dabrow Memorial Scholarship",
-   "u": "https://www.jns.org/wire/ Jewish-National-Fund-USA/pennsylvania-philanthropists-establish-alan-dabrow-memorial-scholarship",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Lebanese Christian diaspora leaders visit Israel amid renewed U.S. peace push",
-   "u": "https://www.jns.org/news/israel-news/lebanese-christian-diaspora-leaders-visit-israel-amid-renewed-u-s-peace-push",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "In first address to world leaders as FM, Lapid rejects Palestinian state",
-   "u": "https://www.jns.org/news/israel-news/in-first-address-to-world-leaders-as-fm-lapid-rejects-palestinian-state",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Sa’ar warns against sacrificing Israel’s national interests to appease foreign leaders",
-   "u": "https://www.jns.org/news/israel-news/saar-warns-against-sacrificing-israels-national-interests-to-appease-foreign-leaders",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli FM Lapid: No Palestinian state 'in the coming years'",
-   "u": "https://www.jns.org/news/israel-news/israeli-fm-lapid-no-palestinian-state-in-the-coming-years",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "India-Middle East-Europe trade link to see 'significant progress' in coming years",
-   "u": "https://www.jns.org/news/israel-news/india-middle-east-europe-trade-link-to-see-significant-progress-in-coming-years",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel Tax Authority strike ends after disrupting border crossings",
-   "u": "https://www.jns.org/news/israel-news/israel-tax-authority-strike-ends-after-disrupting-border-crossings",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel’s new finance minister pledges economic shift, faces $55 billion defense budget",
-   "u": "https://www.jns.org/news/israel-news/israels-new-finance-minister-pledges-economic-shift-faces-55-billion-defense-budget",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-12",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Nach Eisenkots Amtsantritt als Premier: Ägyptens Präsident Al-Sisi bestätigt Verpflichtung gegenüber Frieden mit Israel",
-   "u": "https://www.israelnetz.com/nach-eisenkots-amtsantritt-als-premierminister-aegyptischer-praesident-al-sisi-bestaetigt-verpflichtung-gegenueber-frieden-mit-israel/",
-   "z": [
-    "HOLY"
    ]
   }
  ],
@@ -6948,5 +6949,5 @@
    }
   }
  ],
- "version": 76
+ "version": 84
 }
