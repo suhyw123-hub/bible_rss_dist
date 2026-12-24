@@ -1078,6 +1078,33 @@
  "features": {
   "menu_cmall": false
  },
+ "home": {
+  "BOOK": {
+   "": [
+    169,
+    171,
+    170,
+    172,
+    173,
+    73
+   ]
+  },
+  "REC": {
+   "": [
+    72,
+    71,
+    65,
+    66,
+    67,
+    64,
+    74,
+    68,
+    69,
+    70,
+    58
+   ]
+  }
+ },
  "hot": {
   "M": {
    "KO": [
@@ -2168,6 +2195,305 @@
  "menus_of": "BR",
  "pnews": [
   {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "JA",
+   "s": "クリスチャントゥデイ",
+   "t": "キリストは「仮庵の祭り」に生まれたのか 聖書の三大祭りからひもとくクリスマスの核心 山崎純二",
+   "u": "https://www.christiantoday.co.jp/articles/36629/20261223/yamazaki-jun-christmas.htm",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Siedlerin spendet Niere an vierjähriges palästinensisches Mädchen",
+   "u": "https://www.israelnetz.com/siedlerin-spendet-niere-an-vierjaehriges-palaestinensisches-maedchen/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Jerusalem: Lapid informiert nepalesischen Außenminister Khanal über Ermittlungen nach Tod von vier Blauhelmen",
+   "u": "https://www.israelnetz.com/jerusalem-lapid-informiert-nepalesischen-aussenminister-khanal-ueber-stand-der-ermittlungen-nach-tod-von-vier-blauhelmen/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Palästinensische Berichte: 16-Jähriger bei Konfrontation mit Armee nahe Tubas im Westjordanland getötet",
+   "u": "https://www.israelnetz.com/palaestinensische-berichte-16-jaehriger-bei-konfrontation-mit-armee-nahe-tubas-im-westjordanland-getoetet/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "Israelnetz",
+   "t": "Hybrider Antisemitismus: Einträchtig gegen Israels Existenz",
+   "u": "https://www.israelnetz.com/hybrider-antisemitismus-eintraechtig-gegen-israels-existenz/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The map that Washington and Israel share",
+   "u": "https://www.jns.org/opinion/yigal-dilmoni/the-map-that-washington-and-israel-share",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot: Not in Israel's interest to make Turkey an enemy",
+   "u": "https://www.jns.org/news/israel-news/eisenkot-not-in-israels-interest-to-make-turkey-an-enemy",
+   "z": [
+    "HOLY",
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot’s first 10 days",
+   "u": "https://www.jns.org/opinion/column/mitchell-bard/eisenkots-first-10-days",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot’s disastrous committee appointments",
+   "u": "https://www.jns.org/opinion/morton-a-klein/eisenkots-disastrous-committee-appointments",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Trump downplays Turkish threat to Israel with Erdoğan assurances, expert says",
+   "u": "https://www.jns.org/news/u-s-news/trump-downplays-turkish-threat-to-israel-with-erdogan-assurances-expert-says",
+   "z": [
+    "HOLY",
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid, sports minister discuss return of international competitions to Israel",
+   "u": "https://www.jns.org/news/israel-news/lapid-sports-minister-discuss-return-of-international-competitions-to-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot touches down in Israel after Trump meeting",
+   "u": "https://www.jns.org/news/israel-news/eisenkot-touches-down-in-israel-after-trump-meeting",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Distance doesn't grant Israel's enemies 'immunity,' Liberman tells IAF grads",
+   "u": "https://www.jns.org/news/israel-news/distance-doesnt-grant-israels-enemies-immunity-liberman-tells-iaf-grads",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot is the new kid on the block—but he comes prepared",
+   "u": "https://www.jns.org/analysis/eisenkot-is-the-new-kid-on-the-block-but-he-comes-prepared",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Undercover Israeli forces arrest five terror suspects in Samaria",
+   "u": "https://www.jns.org/news/israel-news/undercover-israeli-forces-arrest-five-terror-suspects-in-samaria",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Former DM Katz: 'Ground will shake' if Israel pulls out of Syria security zone",
+   "u": "https://www.jns.org/news/israel-news/former-dm-katz-ground-will-shake-if-israel-pulls-out-of-syria-security-zone",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "750-Year-Old Persian Lime Identified in Israel",
+   "u": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "트럼프, 이스라엘 새 총리와 첫 회담… 이란 대응·가자 평화안 등 논의",
+   "u": "https://www.christiantoday.co.kr/news/379531",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "'성탄의 땅' 이스라엘…12월 순례객 14만 명 방문 전망",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467891",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "트럼프, 이스라엘 새 총리와 첫 회담…\"이란 공격 당장 계획 없어\"",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467883",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "pro Medienmagazin",
+   "t": "Lateinischer Patriarch von Jerusalem besucht Gaza",
+   "u": "https://www.pro-medienmagazin.de/lateinischer-patriarch-von-jerusalem-besucht-gaza/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "성지 예루살렘, 나사렛, 베들레헴 등지 크리스마스 축제 펼친다",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60936",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Evangeliques.info",
+   "t": "Les Églises évangéliques d’Israël fêtent les 20 ans de leur Convention, et espèrent toujours être reconnues par l’État",
+   "u": "https://www.evangeliques.info/2026/12/23/eglises-evangeliques-israel-20-ans/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Is Israel experiencing its own Jan. 6? How religion is shaping Netanyahu’s protest movement.",
+   "u": "https://religionnews.com/2026/12/23/is-israel-experiencing-its-own-jan-6-how-religion-is-shaping-netanyahus-protest-movement/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "요르단, 기독교인 10명 숨진 교회 총격 사건 범인 3명 사형",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467866",
+   "z": [
+    "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Israel’s prime minister condemns anti-government protest that turned violent",
+   "u": "https://religionnews.com/2026/12/22/israels-prime-minister-condemns-anti-government-protest-that-turned-violent/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "A Vatican Nativity inspired by Hindu art seen by some as blasphemous",
+   "u": "https://religionnews.com/2026/12/22/a-vatican-nativity-inspired-by-hindu-art-seen-by-some-as-blasphemous/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
    "d": "2026-12-22",
    "k": "OTHER",
    "l": "DE",
@@ -2561,17 +2887,6 @@
    "s": "Israelnetz",
    "t": "Ein sprachlich brillantes Buch, das gefährlich ist",
    "u": "https://www.israelnetz.com/ein-sprachlich-brillantes-buch-das-gefaehrlich-ist/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Lateinischer Patriarch von Jerusalem besucht Gaza",
-   "u": "https://www.israelnetz.com/lateinischer-patriarch-von-jerusalem-besucht-gaza/",
    "z": [
     "HOLY"
    ]
@@ -2982,6 +3297,17 @@
    "s": "BiblePlaces Blog",
    "t": "Weekend Roundup, Part 1",
    "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-1-320/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Daily International",
+   "t": "Catholic school in West Bank to appeal in case of Muslim girls wearing hijabs",
+   "u": "https://www.christiandaily.com/news/catholic-school-in-west-bank-to-appeal-in-case-of-muslim-girls-wearing-hijabs",
    "z": [
     "HOLY"
    ]
@@ -4077,305 +4403,6 @@
    "u": "https://www.israelnetz.com/aussenminister-lapid-bei-pressekonferenz-mit-eu-aussenbeauftragter-kallas-in-jerusalem-israel-ist-kein-apartheidstaat/",
    "z": [
     "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Feuer in Jerusalemer Hochhaus: Zahlreiche Menschen evakuiert",
-   "u": "https://www.israelnetz.com/feuer-in-jerusalemer-hochhaus-zahlreiche-menschen-evakuiert/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Vatikan: Kardinal Parolin fordert iranischen Präsidenten Peseschkian in Telefonat zum Dialog auf",
-   "u": "https://www.israelnetz.com/vatikan-kardinal-parolin-fordert-iranischen-praesidenten-peseschkian-in-telefonat-zum-dialog-auf/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Sechs Jahre nach Normalisierung: Marokko entsendet Botschafterin Sineb Benthalia nach Israel",
-   "u": "https://www.israelnetz.com/sechs-jahre-nach-normalisierung-marokko-entsendet-botschafterin-sineb-benthalia-nach-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "EuroLeague: Israelische Basketball-Teams können Heimspiele ab zweiter Januarhälfte wieder in Israel austragen",
-   "u": "https://www.israelnetz.com/beschluss-der-euroleague-israelische-basketball-teams-koennen-heimspiele-ab-zweiterjanuarhaelfte-wieder-in-israel-austragen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "The Christians of the Holy Land: between challenges and hope",
-   "u": "https://cmc-terrasanta.org/en/media/news/42097/the-christians-of-the-holy-land:-between-challenges-and-hope",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "‘A very optimistic day,’ says lawyer suing Mamdani for records on Israel, Jew-hatred",
-   "u": "https://www.jns.org/news/u-s-news/a-very-optimistic-day-says-lawyer-suing-mamdani-for-records-on-israel-jew-hatred",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Beyond the celebrations: The multiple challenges facing Gadi Eisenkot",
-   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/beyond-the-celebrations-the-multiple-challenges-facing-gadi-eisenkot",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Trump calls Eisenkot 'a great warrior,' expects Iran talks at meeting next week",
-   "u": "https://www.jns.org/news/u-s-news/trump-calls-eisenkot-a-great-warrior-expects-iran-talks-at-meeting-next-week",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot’s moment of truth: From military victory to strategic transformation",
-   "u": "https://www.jns.org/opinion/erfan-fard/eisenkots-moment-of-truth-from-military-victory-to-strategic-transformation",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Hebron woman arrested for online incitement",
-   "u": "https://www.jns.org/news/israel-news/hebron-woman-arrested-for-online-incitement",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Turkey, the F-35 and the sale Washington will regret",
-   "u": "https://www.jns.org/opinion/daniel-winston/turkey-the-f-35-and-the-sale-washington-will-regret",
-   "z": [
-    "HOLY",
-    "ASIA_MINOR",
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli forces crack down on suspected Hamas supporters in large-scale Jerusalem operation",
-   "u": "https://www.jns.org/news/israel-news/israeli-forces-crack-down-on-suspected-hamas-supporters-in-large-scale-jerusalem-operation",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Turkey on ‘positive course’ to return to F-35 program",
-   "u": "https://www.jns.org/news/world/turkey-on-positive-course-to-return-to-f-35-program",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye uncovers $1.5B in illegal betting sweep, detains 1,000",
-   "u": "https://www.dailysabah.com/turkiye/investigations/turkiye-uncovers-15b-in-illegal-betting-sweep-detains-1000",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul warns residents as storm brings strong winds",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbul-warns-residents-as-storm-brings-strong-winds",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye raises travel aid limit for students in 2027",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-raises-travel-aid-limit-for-students-in-2027/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye detains 31 over $103M fake citizenship scheme",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-detains-31-over-103m-fake-citizenship-scheme/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Local Governor’s Tomb Uncovered in Egypt",
-   "u": "https://archaeology.org/news/2026/12/15/local-governors-tomb-uncovered-in-egypt/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독일보 : Top News",
-   "t": "30년 이어온 ‘베들레헴 거리’… 성탄의 의미를 전하다",
-   "u": "https://www.christiandaily.co.kr/news/169257",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "성탄의 주인을 알리다…윤도현 ‘베들레헴 프로젝트’ 발표",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467476",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독교타임즈",
-   "t": "[카이로스] 성탄의 자리에서 내일의 소망을",
-   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60888",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Headlines",
-   "t": "5 Things to Know About Gadi Eisenkot, Israel’s New Prime Minister",
-   "u": "https://www.crosswalk.com/headlines/contributors/michael-foust/5-things-to-know-about-gadi-eisenkot-israels-new-prime-minister.html",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Prosor wird Botschafter in den USA",
-   "u": "https://www.israelnetz.com/prosor-wird-botschafter-in-den-usa/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "KADEM connects women entrepreneurs with Türkiye’s startup ecosystem",
-   "u": "https://www.dailysabah.com/turkiye/kadem-connects-women-entrepreneurs-with-turkiyes-startup-ecosystem/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Emine Erdoğan’s 2026 agenda spans climate, children, culture",
-   "u": "https://www.dailysabah.com/turkiye/emine-erdogans-2026-agenda-spans-climate-children-culture/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye simplifies residence permit extensions for int'l students",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-simplifies-residence-permit-extensions-for-intl-students/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye cuts infant mortality rate by 44% since 2009",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-cuts-infant-mortality-rate-by-44-since-2009/news",
-   "z": [
-    "ASIA_MINOR"
    ]
   }
  ],
@@ -7484,5 +7511,5 @@
    }
   }
  ],
- "version": 84
+ "version": 88
 }
