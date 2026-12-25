@@ -1640,6 +1640,327 @@
  "menus_of": "*",
  "pnews": [
   {
+   "d": "2026-12-24",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Bethlehem: a Christmas that the wars do not defeat",
+   "u": "https://cmc-terrasanta.org/en/media/news/42199/bethlehem:-a-christmas-that-the-wars-do-not-defeat",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Christmas in Gaza: to cultivate hope and to build humanity",
+   "u": "https://cmc-terrasanta.org/en/media/christmas/42185/christmas-in-gaza:-to-cultivate-hope-and-to-build-humanity",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel’s existential struggle",
+   "u": "https://www.jns.org/opinion/column/melanie-phillips/israels-existential-struggle",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot briefs Security Cabinet on potential Iran campaign",
+   "u": "https://www.jns.org/news/israel-news/eisenkot-briefs-security-cabinet-on-potential-iran-campaign",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Ben-Gvir assails Tibi as anti-government protests reach Taybeh",
+   "u": "https://www.jns.org/news/israel-news/ben-gvir-assails-tibi-as-anti-government-protests-reach-taybeh",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Anti-government protesters block Begin Highway in Jerusalem",
+   "u": "https://www.jns.org/news/israel-news/anti-government-protesters-block-begin-highway-in-jerusalem",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Anti-government protests block roads across Israel",
+   "u": "https://www.jns.org/news/israel-news/anti-government-protests-block-roads-across-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Standing on the right side",
+   "u": "https://www.jns.org/opinion/mark-levin/standing-on-the-right-side",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "‘We’re not a vassal state’ to Turkey, Israel won’t tolerate Erdoğan’s ‘expansionism, imperialism,’ Netanyahu tells JNS",
+   "u": "https://www.jns.org/news/israel-news/were-not-a-vassal-state-to-turkey-israel-wont-tolerate-erdogans-expansionism-imperialism-netanyahu-tells-jns",
+   "z": [
+    "HOLY",
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Warriors of Israel: Finding strength after the battlefield",
+   "u": "https://www.jns.org/feature/warriors-of-israel-finding-strength-after-the-battlefield",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Liberman: Iranian threat poses danger to whole world, not just Israel",
+   "u": "https://www.jns.org/news/israel-news/liberman-iranian-threat-poses-danger-to-whole-world-not-just-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli, Moroccan ambassadors pen joint op-ed in Panama",
+   "u": "https://www.jns.org/news/israel-news/israeli-moroccan-ambassadors-pen-joint-op-ed-in-panama",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Why Israel postponed its strike on Iran",
+   "u": "https://www.jns.org/opinion/amit-segal/why-israel-postponed-its-strike-on-iran",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot at Mossad headquarters: Israel has yet to achieve victory",
+   "u": "https://www.jns.org/news/israel-news/eisenkot-at-mossad-headquarters-israel-has-yet-to-achieve-victory",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli forces arrest 120 terror suspects in Judea and Samaria over past week",
+   "u": "https://www.jns.org/news/israel-news/israeli-forces-arrest-120-terror-suspects-in-judea-and-samaria-over-past-week",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Latin patriarch arrives in Bethlehem for Christmas Eve celebrations",
+   "u": "https://www.jns.org/news/israel-news/latin-patriarch-arrives-in-bethlehem-for-christmas-eve-celebrations",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Will Lebanon’s government confront Hezbollah or surrender to its pressure?",
+   "u": "https://www.jns.org/opinion/oded-ailam/will-lebanons-government-confront-hezbollah-or-surrender-to-its-pressure",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Brad Lander, who posts Torah videos, defends El-Sayed claim to honor Holocaust victims by accusing Israel of ‘genocide’",
+   "u": "https://www.jns.org/news/u-s-news/brad-lander-who-posts-torah-videos-defends-el-sayed-claim-to-honor-holocaust-victims-by-accusing-israel-of-genocide",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Did Israel run Gaza aid network through private shell firms? MK demands answers",
+   "u": "https://www.jns.org/news/israel-news/did-israel-run-gaza-aid-network-through-private-shell-firms-mk-demands-answers",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "À Bethléem, une exposition sur la Nativité attire des milliers de visiteurs, dont des musulmans de la région",
+   "u": "https://www.infochretienne.com/articles/a-bethleem-une-exposition-sur-la-nativite-attire-des-milliers-de-visiteurs-dont-des-musulmans-de-la-region/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Le patriarche latin de Jérusalem salue le ton du nouveau gouvernement israélien",
+   "u": "https://www.infochretienne.com/articles/le-patriarche-latin-de-jerusalem-salue-le-ton-du-nouveau-gouvernement-israelien/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "“땅에는 평화”… 전쟁 속에서도 성탄의 기쁨 나누는 예루살렘",
+   "u": "https://www.christiantoday.co.kr/news/379556",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "How Pope Leo XIV will spend his Christmas Day at the Vatican",
+   "u": "https://religionnews.com/2026/12/24/how-pope-leo-xiv-will-spend-his-christmas-day-at-the-vatican/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "‘3년 만의 성탄 장식’ 이스라엘 ‘성탄의 도시’ 베들레헴의 성탄 전야",
+   "u": "https://www.christiantoday.co.kr/news/379542",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "이스라엘관광부, 50만 셰켈 규모 성탄 관광 캠페인 전개",
+   "u": "https://www.christiandaily.co.kr/news/169768",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "이스라엘, 아랍계 겨냥 폭력 급증…버스·의료계 항의 파업",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467919",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "‘숨 쉬는 것도 감사한’ 가수 윤도현, 성탄 캐럴 찬송 ‘오 베들레헴…’ 녹음 이유",
+   "u": "https://www.christiantoday.co.kr/news/379545",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "From Bethlehem to Egypt: the biblical place names hiding in the British countryside",
+   "u": "https://www.christiantoday.com/news/from-bethlehem-to-egypt-the-biblical-place-names-hiding-in-the-british-countryside",
+   "z": [
+    "HOLY",
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Today",
+   "t": "ECHR rules against Turkey in historic church property case",
+   "u": "https://www.christiantoday.com/news/echr-rules-against-turkey-in-historic-church-property-case",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
    "d": "2026-12-23",
    "k": "OTHER",
    "l": "JA",
@@ -3526,326 +3847,6 @@
    "s": "Christianity Today » Feed",
    "t": "Nativity Exhibit in Bethlehem Draws Thousands, Including Local Muslims",
    "u": "https://www.christianitytoday.com/2026/12/bethlehem-christmas-nativity-encounter-jerusalem/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Israel’s new government approves powerful state inquiry into failures around the Oct. 7 attack",
-   "u": "https://religionnews.com/2026/12/16/israels-new-government-approves-powerful-state-inquiry-into-failures-around-the-oct-7-attack/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "JA",
-   "s": "クリスチャントゥデイ",
-   "t": "ユダヤ人の王？ マタイ福音書２章１〜１２節 藤崎裕之",
-   "u": "https://www.christiantoday.co.jp/articles/36604/20261216/absurd-death-and-unknowable-light-105.htm",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Kallas: Gute Beziehungen sind beiden wichtig",
-   "u": "https://www.israelnetz.com/kallas-gute-beziehungen-sind-beiden-wichtig/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Ägypten soll Polizisten für Gaza ausbilden",
-   "u": "https://www.israelnetz.com/aegypten-soll-polizisten-fuer-gaza-ausbilden/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Solidarity visit to the monastery of Saint Chariton after the vandal attack",
-   "u": "https://cmc-terrasanta.org/en/media/news/42106/solidarity-visit-to-the-monastery-of-saint-chariton-after-the-vandal-attack",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "From the heart of Jerusalem, we light hope!",
-   "u": "https://cmc-terrasanta.org/en/media/christmas/42101/from-the-heart-of-jerusalem,-we-light-hope",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Konya's cuisine draws visitors during Rumi commemorations in Türkiye",
-   "u": "https://www.dailysabah.com/turkiye/konyas-cuisine-draws-visitors-during-rumi-commemorations-in-turkiye/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Rain, wind drive down Istanbul's air pollution by 38%",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/rain-wind-drive-down-istanbuls-air-pollution-by-38",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul proposes doubling cemetery fees in 2027",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/istanbul-proposes-doubling-cemetery-fees-in-2027",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Incoming House members who voted against Jeffries for speaker say they’ll back him, but remain anti-Israel",
-   "u": "https://www.jns.org/news/u-s-news/incoming-house-members-who-voted-against-jeffries-for-speaker-say-theyll-back-him-but-remain-anti-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "A unity government is still possible",
-   "u": "https://www.jns.org/opinion/column/mitchell-bard/a-unity-government-is-still-possible",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Nearly 100 mayors, municipal leaders share challenges, strategies in fight against Jew-hatred",
-   "u": "https://www.jns.org/news/u-s-news/nearly-100-mayors-municipal-leaders-share-challenges-strategies-in-fight-against-jew-hatred",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Economic recovery remains uneven in Israel’s northern border communities",
-   "u": "https://www.jns.org/news/israel-news/economic-recovery-remains-uneven-in-israels-northern-border-communities",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Sale of F-35s to Turkey 'all set to go,' says Trump",
-   "u": "https://www.jns.org/news/world/sale-of-f-35s-to-turkey-all-set-to-go-says-trump",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot denies Gaza police deal as Likud accuses him of surrendering to pressure",
-   "u": "https://www.jns.org/news/israel-news/eisenkot-denies-gaza-police-deal-as-likud-accuses-him-of-surrendering-to-pressure",
-   "z": [
-    "HOLY",
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Complex water system from First Temple period unearthed in Jerusalem",
-   "u": "https://www.jns.org/news/israel-news/complex-water-system-from-first-temple-period-unearthed-in-jerusalem",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Yesha Council head warns new government on building freeze",
-   "u": "https://www.jns.org/news/israel-news/yesha-council-head-warns-new-government-on-building-freeze",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Russian envoy raises property rights, protection of Russian Orthodox in talks with Israel",
-   "u": "https://www.jns.org/news/israel-news/russian-envoy-raises-property-rights-protection-of-russian-orthodox-in-talks-with-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot seeks review of Netanyahu family's security arrangements",
-   "u": "https://www.jns.org/news/israel-news/eisenkot-seeks-review-of-netanyahu-familys-security-arrangements",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "Youth pastor added to US Marshals' 15 Most Wanted list for child sex abuse allegations",
-   "u": "https://www.christianpost.com/news/youth-pastor-added-to-us-marshals-15-most-wanted-list.html",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christianity Today",
-   "t": "Admiring Christ Is Not Following Him",
-   "u": "https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Submerged Bronze Age Harbor Town Mapped",
-   "u": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "당당뉴스 - 전체기사",
-   "t": "베들레헴 마구간을 찾아가는 마음으로… 서울연회, 비전교회에 성탄의 기쁨을 전하다",
-   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54229",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 \"北·이란, 미사일·제재 회피 등 군사 밀착 심화\"",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467581",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Info Chrétienne Flux",
-   "t": "\"Une paix juste\" : le secrétaire d’État du Vatican téléphone au président iranien",
-   "u": "https://www.infochretienne.com/articles/une-paix-juste-le-secretaire-detat-du-vatican-telephone-au-president-iranien/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Evangeliques.info",
-   "t": "Égypte: Saïd Abdelrazek, qui risque la peine capitale, dénonce l’utilisation de fausses preuves",
-   "u": "https://www.evangeliques.info/2026/12/15/proces-said-abdelrazek-verdict-persecution-egypte/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Jerusalem: Präsident Herzog empfängt Delegation libanesischer Christen aus der Diaspora",
-   "u": "https://www.israelnetz.com/jerusalem-praesident-herzog-empfaengt-delegation-libanesischer-christen-aus-der-diaspora/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "ARCH",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Armee: Sanierung des Klosters abgeschlossen",
-   "u": "https://www.israelnetz.com/armee-sanierung-des-klosters-abgeschlossen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-15",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Lapid bei Pressekonferenz mit EU-Außenbeauftragter Kallas in Jerusalem: Israel ist kein Apartheidstaat",
-   "u": "https://www.israelnetz.com/aussenminister-lapid-bei-pressekonferenz-mit-eu-aussenbeauftragter-kallas-in-jerusalem-israel-ist-kein-apartheidstaat/",
    "z": [
     "HOLY"
    ]
