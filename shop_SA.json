@@ -1112,14 +1112,14 @@
    "": [
     72,
     71,
+    70,
+    69,
+    68,
     65,
     66,
+    74,
     67,
     64,
-    74,
-    68,
-    69,
-    70,
     58
    ]
   }
@@ -1993,6 +1993,83 @@
  "menus_of": "*",
  "pnews": [
   {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Former Defense Minister Gallant: Eisenkot government sponsoring Islamic Movement Negev grab",
+   "u": "https://www.jns.org/news/israel-news/former-defense-minister-gallant-eisenkot-government-sponsoring-islamic-movement-negev-grab",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Jakarta says ‘no decision’ to buy Ankara’s S-400 air defense systems",
+   "u": "https://www.jns.org/news/world/jakarta-says-no-decision-to-buy-ankaras-s-400-air-defense-systems",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "IDF intercepts balloons headed for Gaza from Egypt",
+   "u": "https://www.jns.org/news/israel-news/idf-intercepts-balloons-headed-for-gaza-from-egypt",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel sets April 15 date for Hamas disarmament, with IDF prepared to act",
+   "u": "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "IDSF survey: Reservists warn territorial withdrawals could erode trust in government",
+   "u": "https://www.jns.org/news/israel-news/idsf-survey-reservists-warn-territorial-withdrawals-could-erode-trust-in-government",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "IDF, Shin Bet targets senior Hamas terrorist in Gaza",
+   "u": "https://www.jns.org/news/israel-news/idf-shin-bet-targets-senior-hamas-terrorist-in-gaza",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "IDF general says at High Court hearing that he’s ‘ashamed’ of military’s failure to stop violence in Judea and Samaria",
+   "u": "https://www.christianpost.com/news/idf-general-ashamed-of-failure-to-stop-violence-in-west-bank.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
    "d": "2026-12-25",
    "k": "OTHER",
    "l": "EN",
@@ -2166,6 +2243,17 @@
    "u": "https://www.christiantoday.com/news/holy-land-christians-celebrate-christmas-amid-fears-for-their-future",
    "z": [
     "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Evangeliques.info",
+   "t": "Le collectif chrétien Lutte et Contemplation se mobilise contre le RN à Strasbourg",
+   "u": "https://www.evangeliques.info/2026/12/24/chretiens-strasbourg-extreme-droite/",
+   "z": [
+    "REFORM"
    ]
   },
   {
@@ -2468,6 +2556,17 @@
   },
   {
    "d": "2026-12-23",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Fashionable Shoes May Have Contributed to Arthritis in the Netherlands",
+   "u": "https://archaeology.org/news/2026/12/23/fashionable-shoes-may-have-contributed-to-arthritis-in-the-netherlands/",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-23",
    "k": "OTHER",
    "l": "EN",
    "s": "Christian Today",
@@ -2764,6 +2863,17 @@
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=467866",
    "z": [
     "JORDAN"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Réforme",
+   "t": "Strasbourg : l’organiste de Saint-Guillaume réintégré",
+   "u": "https://www.reforme.net/actualites/strasbourg-lorganiste-de-saint-guillaume-reintegre/",
+   "z": [
+    "REFORM"
    ]
   },
   {
@@ -3997,6 +4107,17 @@
   {
    "d": "2026-12-17",
    "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "스위스 청년 7천여 명, 바젤서 찬양·기도 집회 ‘프레이즈캠프’ 참여",
+   "u": "https://www.christiantoday.co.kr/news/379389",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "k": "OTHER",
    "l": "EN",
    "s": "Christian Today",
    "t": "The story of the other Bethlehem",
@@ -4081,128 +4202,6 @@
    "z": [
     "HOLY"
    ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Jerusalem: small lights that meet to overcome the darkness",
-   "u": "https://cmc-terrasanta.org/en/media/christmas/42133/jerusalem:-small-lights-that-meet-to-overcome-the-darkness",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Istanbul workshop seeks better conditions for waste collectors",
-   "u": "https://www.dailysabah.com/turkiye/istanbul-workshop-seeks-better-conditions-for-waste-collectors/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye fines YouTube for shutting down pro-Palestinian channel",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-fines-youtube-for-shutting-down-pro-palestinian-channel/news",
-   "z": [
-    "HOLY",
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye integrates family doctors into home health care system",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-integrates-family-doctors-into-home-health-care-system/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Konya-Istanbul high-speed trains carry nearly 14M in 12 years",
-   "u": "https://www.dailysabah.com/turkiye/konya-istanbul-high-speed-trains-carry-nearly-14m-in-12-years/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Man travels across Türkiye dressed as Sultan Alparslan",
-   "u": "https://www.dailysabah.com/turkiye/man-travels-across-turkiye-dressed-as-sultan-alparslan/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "2 discoveries in Türkiye make Archaeology Magazine’s top 10 list",
-   "u": "https://www.dailysabah.com/life/history/2-discoveries-in-turkiye-make-archaeology-magazines-top-10-list",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Former apartment exec extradited from Israel to US pleads guilty to wire fraud",
-   "u": "https://www.jns.org/news/u-s-news/former-apartment-exec-extradited-from-israel-to-us-pleads-guilty-to-wire-fraud",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Yair Lapid’s immoral clarity",
-   "u": "https://www.jns.org/opinion/column/ruthie-blum/yair-lapids-immoral-clarity",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel busts Hamas network preparing coordinated wave of attacks",
-   "u": "https://www.jns.org/news/israel-news/israel-busts-hamas-network-preparing-coordinated-wave-of-attacks",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Wizz Air flight to Tel Aviv returns to Rome after stray flashlight found in cockpit",
-   "u": "https://www.jns.org/news/israel-news/wizz-air-flight-to-tel-aviv-returns-to-rome-after-stray-flashlight-found-in-cockpit",
-   "z": [
-    "EUROPE"
-   ]
   }
  ],
  "pnews_zones": [
@@ -4246,6 +4245,13 @@
    "names": {
     "EN": "Europe",
     "KO": "유럽"
+   }
+  },
+  {
+   "code": "REFORM",
+   "names": {
+    "EN": "Reformation",
+    "KO": "종교개혁"
    }
   }
  ],
