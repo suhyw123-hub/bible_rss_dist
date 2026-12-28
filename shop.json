@@ -42,7 +42,7 @@
     "u": "https://www.gov.uk/foreign-travel-advice/jordan"
    },
    "LB": {
-    "at": "2026-12-15",
+    "at": "2026-12-27",
     "lv": 3,
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
@@ -31712,6 +31712,171 @@
  ],
  "pnews": [
   {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Samaria: IDF soldiers shoot terrorist who threw firebomb",
+   "u": "https://www.jns.org/news/israel-news/samaria-idf-soldiers-shoot-terrorist-who-threw-firebomb",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The truth about the demonstrations",
+   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/the-truth-about-the-demonstrations",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Eisenkot names Hagari to be Israel's national spokesperson",
+   "u": "https://www.jns.org/news/israel-news/eisenkot-names-hagari-to-be-israels-national-spokesperson",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "IDF to reduce forces in command overseeing Judea and Samaria, military official tells JNS",
+   "u": "https://www.jns.org/news/israel-news/idf-to-reduce-forces-in-command-overseeing-judea-and-samaria-military-official-tells-jns",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Morocco's surgeon general concludes first trip to Israel",
+   "u": "https://www.jns.org/news/israel-news/moroccos-surgeon-general-concludes-first-trip-to-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Diaspora Jews could help revive Israel’s struggling housing market",
+   "u": "https://www.jns.org/feature/diaspora-jews-could-help-revive-israels-struggling-housing-market",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Bank of Israel head Amir Yaron announces intention to step down",
+   "u": "https://www.jns.org/news/israel-news/bank-of-israel-head-amir-yaron-announces-intention-to-step-down",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Jerusalem student suspected of terror activity to remain in administrative detention",
+   "u": "https://www.jns.org/news/israel-news/jerusalem-student-suspected-of-terror-activity-to-remain-in-administrative-detention",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Avigayil and Ariel top Israel’s Jewish baby name rankings in 2026",
+   "u": "https://www.jns.org/news/israel-news/avigayil-and-ariel-top-israels-jewish-baby-name-rankings-in-2026",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lebanon’s Aoun decries Israel’s ‘unacceptable’ strike on Hezbollah commander",
+   "u": "https://www.jns.org/news/world/lebanons-aoun-decries-israels-unacceptable-strike-on-hezbollah-commander",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The politics of ambiguity: What did Israel agree to in Gaza?",
+   "u": "https://www.jns.org/analysis/the-politics-of-ambiguity-what-did-israel-agree-to-in-gaza",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "한인 목사 부부의 통 큰 결단… ‘크로마하프 교본’, 판매대금 전액 선교비로",
+   "u": "https://www.christiandaily.co.kr/news/169929",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Rome, the 'Eternal City,' fell in 410.  What this teaches us about God's Kingdom",
+   "u": "https://www.christianpost.com/voices/rome-the-eternal-city-fell-lessons-on-gods-kingdom.html",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Travel: Christmas in Muslim Turkey, the heartland of ancient Christianity",
+   "u": "https://www.christianpost.com/news/christmas-in-turkey-the-heartland-of-ancient-christianity.html",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "베들레헴의 기도",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54303",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
    "d": "2026-12-26",
    "k": "OTHER",
    "l": "EN",
@@ -33753,171 +33918,6 @@
    "s": "데일리굿뉴스",
    "t": "이스라엘 외무장관, 첫 해외 순방지로 UAE 방문",
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=467678",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Info Chrétienne Flux",
-   "t": "Accord avec le Vatican : grâce présidentielle pour 700 prisonniers cubains",
-   "u": "https://www.infochretienne.com/articles/accord-avec-le-vatican-grace-presidentielle-pour-700-prisonniers-cubains/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "유럽인권재판소 “튀르키예 정부, 기독교 재단 재산권 침해”",
-   "u": "https://www.christiantoday.co.kr/news/379432",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "PILGRIM",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "이스라엘관광부 신임 장관에 메라브 벤 아리 취임",
-   "u": "https://www.christiantoday.co.kr/news/379430",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "레반트 한인 기독 청년들, 국경 넘어 카이로로… 주이집트대사관 응원",
-   "u": "https://www.christiantoday.co.kr/news/379406",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Morocco’s landmark move to name first-ever ambassador to Israel prompts calls for new protests",
-   "u": "https://religionnews.com/2026/12/17/moroccos-landmark-move-to-name-first-ever-ambassador-to-israel-prompts-calls-for-new-protests/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 새 정부, 서안 정착촌 3천 가구 건설 승인…국제사회 우려 고조",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467656",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "스위스 청년 7천여 명, 바젤서 찬양·기도 집회 ‘프레이즈캠프’ 참여",
-   "u": "https://www.christiantoday.co.kr/news/379389",
-   "z": [
-    "REFORM"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "The story of the other Bethlehem",
-   "u": "https://www.christiantoday.com/news/the-story-of-the-other-bethlehem",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "ARCH",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Antiker Wasserkanal in Jerusalem entdeckt",
-   "u": "https://www.israelnetz.com/antiker-wasserkanal-in-jerusalem-entdeckt/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Fehlgeleitetes israelisches Geschoss tötet vier nepalesische Blauhelme",
-   "u": "https://www.israelnetz.com/fehlgeleitetes-israelisches-geschoss-toetet-vier-nepalesische-blauhelme/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Frühere Geisel Braslavski: Ich verlasse Israel endgültig wegen „Bürgerkrieg“ und „sinnlosem Hass“ in der Gesellschaft",
-   "u": "https://www.israelnetz.com/fruehere-geisel-braslavski-ich-verlasse-israel-endgueltig-wegen-buergerkrieg-und-sinnlosem-hass-in-der-gesellschaft/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Israelische Fußballerin erste Teilnehmerin an spanischem Nachwuchsprogramm",
-   "u": "https://www.israelnetz.com/israelische-fussballerin-erste-teilnehmerin-an-spanischem-nachwuchsprogramm/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Pläne für mehr als 3.000 Wohneinheiten erreichen nächste Genehmigungsstufe",
-   "u": "https://www.israelnetz.com/plaene-fuer-mehr-als-3-000-wohneinheiten-erreichen-naechste-genehmigungsstufe/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Angriff auf palästinensisches Haus bei Hebron: Zehn verdächtige Israelis festgenommen",
-   "u": "https://www.israelnetz.com/angriff-auf-palaestinensisches-haus-bei-hebron-zehn-verdaechtige-israelis-festgenommen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Überlebender des 7. Oktobers gewinnt im Lotto",
-   "u": "https://www.israelnetz.com/ueberlebender-des-7-oktobers-gewinnt-im-lotto/",
    "z": [
     "HOLY"
    ]
