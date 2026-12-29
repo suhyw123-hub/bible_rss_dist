@@ -472,37 +472,6 @@
  ],
  "cats": [
   {
-   "code": "GIFT_CARD",
-   "kind": "GIFT",
-   "names": {
-    "AR": "بطاقات الهدايا",
-    "DE": "Geschenkkarten",
-    "EN": "Gift",
-    "ES": "Tarjetas regalo",
-    "FR": "Cartes cadeaux",
-    "JA": "ギフトカード",
-    "KO": "기프트",
-    "PT": "Cartões-presente",
-    "RU": "Подарочные карты",
-    "ZH": "礼品卡",
-    "ZHT": "禮品卡"
-   },
-   "shorts": {
-    "AR": "هدايا",
-    "DE": "Geschenke",
-    "EN": "Gifts",
-    "ES": "Regalos",
-    "FR": "Cadeaux",
-    "JA": "ギフト",
-    "KO": "기프트",
-    "PT": "Presentes",
-    "RU": "Подарки",
-    "ZH": "礼品",
-    "ZHT": "禮品"
-   },
-   "sort": 10
-  },
-  {
    "code": "CHURCH_WORSHIP",
    "kind": "CHURCH",
    "names": {
@@ -1114,7 +1083,6 @@
     174,
     177,
     176,
-    179,
     178,
     59
    ]
@@ -1161,15 +1129,7 @@
     ],
     [
      "수련회",
-     "CHURCH_EVENT"
-    ],
-    [
-     "기프트카드",
-     "GIFT_CARD"
-    ],
-    [
-     "상품권",
-     "GIFT_CARD"
+     "TEST_TRAVEL"
     ],
     [
      "큐티책",
@@ -1209,39 +1169,15 @@
     ],
     [
      "커피",
-     "FOOD"
+     "KITCHEN"
     ],
     [
      "간식",
      "FOOD"
     ],
     [
-     "휴지",
-     "LIVING"
-    ],
-    [
-     "세제",
-     "LIVING"
-    ],
-    [
-     "어린이 성경",
-     "KIDS"
-    ],
-    [
-     "주일학교",
-     "KIDS"
-    ],
-    [
-     "블루투스 스피커",
-     "DIGITAL"
-    ],
-    [
-     "마이크",
-     "DIGITAL"
-    ],
-    [
      "성지순례",
-     "TRAVEL:PILGRIM"
+     "TEST_TRAVEL"
     ],
     [
      "예루살렘",
@@ -1267,7 +1203,7 @@
    "LATIN": [
     [
      "bible",
-     "CHURCH_WORSHIP"
+     "BOOKS:FAITH"
     ],
     [
      "hymnal",
@@ -1310,10 +1246,6 @@
      "KIDS"
     ],
     [
-     "gift card",
-     "GIFT_CARD"
-    ],
-    [
      "holy land tour",
      "TRAVEL:PILGRIM"
     ],
@@ -1327,7 +1259,7 @@
     ]
    ]
   },
-  "Y": {
+  "W": {
    "KO": [
     [
      "성경책",
@@ -1367,15 +1299,7 @@
     ],
     [
      "수련회",
-     "CHURCH_EVENT"
-    ],
-    [
-     "기프트카드",
-     "GIFT_CARD"
-    ],
-    [
-     "상품권",
-     "GIFT_CARD"
+     "TEST_TRAVEL"
     ],
     [
      "큐티책",
@@ -1415,39 +1339,15 @@
     ],
     [
      "커피",
-     "FOOD"
+     "KITCHEN"
     ],
     [
      "간식",
      "FOOD"
     ],
     [
-     "휴지",
-     "LIVING"
-    ],
-    [
-     "세제",
-     "LIVING"
-    ],
-    [
-     "어린이 성경",
-     "KIDS"
-    ],
-    [
-     "주일학교",
-     "KIDS"
-    ],
-    [
-     "블루투스 스피커",
-     "DIGITAL"
-    ],
-    [
-     "마이크",
-     "DIGITAL"
-    ],
-    [
      "성지순례",
-     "TRAVEL:PILGRIM"
+     "TEST_TRAVEL"
     ],
     [
      "예루살렘",
@@ -1473,7 +1373,7 @@
    "LATIN": [
     [
      "bible",
-     "CHURCH_WORSHIP"
+     "BOOKS:FAITH"
     ],
     [
      "hymnal",
@@ -1514,10 +1414,6 @@
     [
      "sunday school",
      "KIDS"
-    ],
-    [
-     "gift card",
-     "GIFT_CARD"
     ],
     [
      "holy land tour",
@@ -1692,31 +1588,6 @@
    },
    "to": "",
    "url": "https://www.otto.de/suche/Bluetooth%20Speaker/"
-  },
-  {
-   "band": "",
-   "cat": "GIFT_CARD",
-   "deliver": "LINK",
-   "descs": {},
-   "from": "",
-   "id": 179,
-   "img": "shopimg_c75b401a7b9d0451.jpg",
-   "mall": "TEST_DE_MARKT",
-   "names": {
-    "DE": "Geschenkgutschein 25 €",
-    "EN": "Gift Voucher €25",
-    "KO": "상품권 25유로"
-   },
-   "price": 25,
-   "rw": 1,
-   "sort": 55,
-   "tg": {
-    "CAT": [
-     "GIFT_CARD"
-    ]
-   },
-   "to": "",
-   "url": "https://www.otto.de/suche/Gift%20Voucher%20%E2%82%AC25/"
   }
  ],
  "malls": [
@@ -1816,7 +1687,7 @@
  ],
  "menu_counts": {
   "books": 1,
-  "goods": 7,
+  "goods": 6,
   "travel": 0
  },
  "menus": [
@@ -1843,6 +1714,105 @@
  ],
  "menus_of": "DE",
  "pnews": [
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel halts $6.75 million Argentine beef shipment after rabbi found dead reportedly with note saying meat unkosher",
+   "u": "https://www.jns.org/news/israel-news/israel-halts-6-75-million-argentine-beef-shipment-after-rabbi-found-dead-reportedly-with-note-saying-meat-unkosher",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli security forces investigate underground excavation beneath home in Samaria village",
+   "u": "https://www.jns.org/news/israel-news/israeli-security-forces-investigate-underground-excavation-beneath-home-in-samaria-village",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Proud of relationships forged with right-wing parties abroad, former Israeli FM Sa'ar says",
+   "u": "https://www.jns.org/news/israel-news/proud-of-relationships-forged-with-right-wing-parties-abroad-former-israeli-fm-saar-says",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel's public broadcaster releases 2027 Eurovision Contest entry guidelines",
+   "u": "https://www.jns.org/news/israel-news/israels-public-broadcaster-releases-2027-eurovision-contest-entry-guidelines",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Six security incidents, terror attacks occur within a few hours in Judea and Samaria",
+   "u": "https://www.jns.org/news/israel-news/six-security-incidents-terror-attacks-occur-within-a-few-hours-in-judea-and-samaria",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "IDF chief Zamir selects first woman to serve as chief artillery officer",
+   "u": "https://www.jns.org/news/israel-news/idf-chief-zamir-selects-first-woman-to-serve-as-chief-artillery-officer",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Wake-up call: PA admits that 70% of Palestinian police are terrorists",
+   "u": "https://www.jns.org/analysis/wake-up-call-pa-admits-that-70-of-palestinian-police-are-terrorists",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Restoration of Jesus’ birthplace grotto in Bethlehem reveals steps older than previously thought",
+   "u": "https://www.christianpost.com/news/bethlehem-grotto-restoration-finds-steps-older-than-thought.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Réforme",
+   "t": "À Strasbourg, l’église protestante Saint-Paul a ouvert son café",
+   "u": "https://www.reforme.net/initiatives-2/a-strasbourg-leglise-protestante-saint-paul-a-ouvert-son-cafe/",
+   "z": [
+    "REFORM"
+   ]
+  },
   {
    "d": "2026-12-27",
    "k": "OTHER",
@@ -3953,106 +3923,6 @@
    "z": [
     "HOLY"
    ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "France's bill on antisemitism mum on Israel",
-   "u": "https://www.jns.org/news/antisemitism/frances-bill-on-antisemitism-mum-on-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "What does Palo Alto know that Wall Street doesn’t?",
-   "u": "https://www.jns.org/opinion/eliezer-avraham/what-does-palo-alto-know-that-wall-street-doesnt",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli forces apprehend 230 Palestinian terrorists in Judea and Samaria",
-   "u": "https://www.jns.org/news/israel-news/israeli-forces-apprehend-230-palestinian-terrorists-in-judea-and-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel’s new leaders face hard choices and the same threats",
-   "u": "https://www.jns.org/wire/the-focus-project/israels-new-leaders-face-hard-choices-and-the-same-threats",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Kushner thanks Egypt on agreement to train Gaza police force",
-   "u": "https://www.jns.org/news/israel-news/kushner-thanks-egypt-on-agreement-to-train-gaza-police-force",
-   "z": [
-    "HOLY",
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "European court criticizes Turkey’s rejection of Greek Orthodox property claims",
-   "u": "https://www.christianpost.com/news/court-criticizes-turkeys-treatment-of-orthodox-property-claims.html",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Info Chrétienne Flux",
-   "t": "Pour Noël, le patriarche latin de Jérusalem est arrivé dans la bande de Gaza",
-   "u": "https://www.infochretienne.com/articles/fze/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "Centuries-old Byzantine icons that never left Greece now on display at Museum of the Bible",
-   "u": "https://www.christianpost.com/news/byzantine-icons-that-never-left-greece-now-on-display-in-dc.html",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "이스라엘 외무장관, 첫 해외 순방지로 UAE 방문",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467678",
-   "z": [
-    "HOLY"
-   ]
   }
  ],
  "pnews_zones": [
@@ -4222,8 +4092,203 @@
    }
   }
  ],
+ "repeat": [
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Vitamin C",
+      "KO": "비타민C"
+     }
+    },
+    {
+     "n": {
+      "EN": "Multivitamin",
+      "KO": "종합비타민"
+     }
+    },
+    {
+     "n": {
+      "EN": "Vitamin D",
+      "KO": "비타민D"
+     }
+    },
+    {
+     "n": {
+      "EN": "Omega-3",
+      "KO": "오메가3"
+     }
+    },
+    {
+     "n": {
+      "EN": "Probiotics",
+      "KO": "유산균"
+     }
+    },
+    {
+     "n": {
+      "EN": "Zinc",
+      "KO": "아연"
+     }
+    },
+    {
+     "n": {
+      "EN": "Magnesium",
+      "KO": "마그네슘"
+     }
+    },
+    {
+     "n": {
+      "EN": "MSM",
+      "KO": "MSM"
+     }
+    }
+   ],
+   "key": "SUPPLEMENT",
+   "names": {
+    "EN": "Supplements",
+    "KO": "영양제"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Kimchi",
+      "KO": "김치"
+     }
+    },
+    {
+     "n": {
+      "EN": "Cheese",
+      "KO": "치즈"
+     }
+    },
+    {
+     "n": {
+      "EN": "Rice",
+      "KO": "쌀"
+     }
+    },
+    {
+     "n": {
+      "EN": "Milk",
+      "KO": "우유"
+     }
+    },
+    {
+     "n": {
+      "EN": "Eggs",
+      "KO": "달걀"
+     }
+    },
+    {
+     "n": {
+      "EN": "Coffee",
+      "KO": "커피"
+     }
+    },
+    {
+     "n": {
+      "EN": "Bottled water",
+      "KO": "생수"
+     }
+    }
+   ],
+   "key": "FOOD",
+   "names": {
+    "EN": "Food",
+    "KO": "식품"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Laundry detergent",
+      "KO": "세탁 세제"
+     }
+    },
+    {
+     "n": {
+      "EN": "Toilet paper",
+      "KO": "휴지"
+     }
+    },
+    {
+     "n": {
+      "EN": "Wet wipes",
+      "KO": "물티슈"
+     }
+    },
+    {
+     "n": {
+      "EN": "Toothpaste",
+      "KO": "치약"
+     }
+    },
+    {
+     "n": {
+      "EN": "Toothbrush",
+      "KO": "칫솔"
+     }
+    },
+    {
+     "n": {
+      "EN": "Shampoo",
+      "KO": "샴푸"
+     }
+    }
+   ],
+   "key": "HOME",
+   "names": {
+    "EN": "Household",
+    "KO": "생활용품"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Diapers",
+      "KO": "기저귀"
+     }
+    },
+    {
+     "n": {
+      "EN": "Baby formula",
+      "KO": "분유"
+     }
+    },
+    {
+     "n": {
+      "EN": "Pet food",
+      "KO": "사료"
+     }
+    },
+    {
+     "n": {
+      "EN": "Cat litter",
+      "KO": "고양이 모래"
+     }
+    }
+   ],
+   "key": "BABYPET",
+   "names": {
+    "EN": "Baby and pets",
+    "KO": "아기 · 반려동물"
+   }
+  }
+ ],
  "seasons": [
   {
+   "at": {
+    "*": {
+     "d": 1,
+     "m": 1,
+     "t": "fixed"
+    }
+   },
    "desc": {
     "EN": "Start the year with Scripture",
     "KO": "새해 말씀 · 묵상을 새로 시작할 때"
@@ -4246,6 +4311,38 @@
    ]
   },
   {
+   "at": {
+    "*": {
+     "off": -46,
+     "t": "easter"
+    }
+   },
+   "desc": {
+    "EN": "Forty days with the cross",
+    "KO": "십자가를 묵상하는 사십 일"
+   },
+   "key": "LENT",
+   "kind": "CHURCH",
+   "months": [
+    2,
+    3
+   ],
+   "names": {
+    "EN": "Lent",
+    "KO": "사순절"
+   },
+   "words": [
+    "묵상집",
+    "기도 노트",
+    "말씀 카드"
+   ]
+  },
+  {
+   "at": {
+    "*": {
+     "t": "easter"
+    }
+   },
    "desc": {
     "EN": "Small Easter gifts",
     "KO": "부활의 기쁨을 나누는 작은 선물"
@@ -4268,6 +4365,17 @@
    ]
   },
   {
+   "at": {
+    "*": {
+     "m": 7,
+     "n": 1,
+     "t": "nth",
+     "wd": 7
+    }
+   },
+   "cc": [
+    "KR"
+   ],
    "desc": {
     "EN": "Give thanks",
     "KO": "감사의 마음을 전할 때"
@@ -4287,6 +4395,26 @@
    ]
   },
   {
+   "at": {
+    "CA": {
+     "m": 10,
+     "n": 2,
+     "t": "nth",
+     "wd": 1
+    },
+    "KR": {
+     "m": 11,
+     "n": 3,
+     "t": "nth",
+     "wd": 7
+    },
+    "US": {
+     "m": 11,
+     "n": 4,
+     "t": "nth",
+     "wd": 4
+    }
+   },
    "desc": {
     "EN": "Share a year of thanks",
     "KO": "한 해의 감사를 나눌 때"
@@ -4307,6 +4435,39 @@
    ]
   },
   {
+   "at": {
+    "*": {
+     "t": "advent"
+    }
+   },
+   "desc": {
+    "EN": "Four weeks before Christmas",
+    "KO": "성탄을 기다리는 네 주"
+   },
+   "key": "ADVENT",
+   "kind": "CHURCH",
+   "months": [
+    11,
+    12
+   ],
+   "names": {
+    "EN": "Advent",
+    "KO": "대림절"
+   },
+   "words": [
+    "대림절 달력",
+    "묵상집",
+    "캔들"
+   ]
+  },
+  {
+   "at": {
+    "*": {
+     "d": 25,
+     "m": 12,
+     "t": "fixed"
+    }
+   },
    "desc": {
     "EN": "Cards and gifts",
     "KO": "성탄 카드 · 선물 · 가족과 함께"
@@ -4329,6 +4490,22 @@
    ]
   },
   {
+   "at": {
+    "*": {
+     "d": 1,
+     "m": 1,
+     "t": "lunar"
+    }
+   },
+   "cc": [
+    "KR",
+    "CN",
+    "TW",
+    "HK",
+    "SG",
+    "MY",
+    "VN"
+   ],
    "desc": {
     "EN": "Holiday gifts",
     "KO": "가족 · 어른께 드리는 명절 선물"
@@ -4350,6 +4527,10 @@
    ]
   },
   {
+   "cc": [
+    "KR",
+    "JP"
+   ],
    "desc": {
     "EN": "Cheer a new start",
     "KO": "새 출발을 응원할 때"
@@ -4372,6 +4553,50 @@
    ]
   },
   {
+   "at": {
+    "*": {
+     "d": 5,
+     "m": 5,
+     "t": "fixed"
+    }
+   },
+   "cc": [
+    "KR",
+    "JP"
+   ],
+   "desc": {
+    "EN": "Gifts for children",
+    "KO": "아이에게 주는 선물"
+   },
+   "key": "CHILDREN",
+   "kind": "LIFE",
+   "months": [
+    5
+   ],
+   "names": {
+    "EN": "Children's day",
+    "KO": "어린이날"
+   },
+   "words": [
+    "어린이 성경",
+    "동화책",
+    "장난감"
+   ]
+  },
+  {
+   "at": {
+    "*": {
+     "m": 5,
+     "n": 2,
+     "t": "nth",
+     "wd": 7
+    },
+    "KR": {
+     "d": 8,
+     "m": 5,
+     "t": "fixed"
+    }
+   },
    "desc": {
     "EN": "Thank your parents",
     "KO": "부모님께 감사를 전할 때"
@@ -4392,6 +4617,16 @@
    ]
   },
   {
+   "at": {
+    "*": {
+     "d": 15,
+     "m": 5,
+     "t": "fixed"
+    }
+   },
+   "cc": [
+    "KR"
+   ],
    "desc": {
     "EN": "A small thanks",
     "KO": "선생님 · 교사께 작은 감사"
@@ -4407,10 +4642,14 @@
    },
    "words": [
     "감사 카드",
-    "커피 기프티콘"
+    "커피"
    ]
   },
   {
+   "cc": [
+    "KR",
+    "JP"
+   ],
    "desc": {
     "EN": "Stay dry",
     "KO": "눅눅함 · 비 대비"
@@ -4454,6 +4693,37 @@
   },
   {
    "desc": {
+    "EN": "Ready for a new term",
+    "KO": "새 학기 준비물"
+   },
+   "key": "NEWTERM",
+   "kind": "LIFE",
+   "months": [
+    8,
+    9
+   ],
+   "names": {
+    "EN": "New term",
+    "KO": "새 학기"
+   },
+   "words": [
+    "노트",
+    "필통",
+    "책가방"
+   ]
+  },
+  {
+   "at": {
+    "*": {
+     "d": 15,
+     "m": 8,
+     "t": "lunar"
+    }
+   },
+   "cc": [
+    "KR"
+   ],
+   "desc": {
     "EN": "Holiday gifts",
     "KO": "가족 · 이웃과 나누는 명절 선물"
    },
@@ -4474,6 +4744,9 @@
    ]
   },
   {
+   "cc": [
+    "KR"
+   ],
    "desc": {
     "EN": "Cheer a student",
     "KO": "수험생을 응원할 때"
@@ -4494,6 +4767,9 @@
    ]
   },
   {
+   "cc": [
+    "KR"
+   ],
    "desc": {
     "EN": "Kimchi making",
     "KO": "김장 준비"
@@ -4511,6 +4787,29 @@
     "김장 매트",
     "고무장갑",
     "김치통"
+   ]
+  },
+  {
+   "desc": {
+    "EN": "Cool mornings and dry air",
+    "KO": "일교차 · 건조함 대비"
+   },
+   "key": "CHANGE",
+   "kind": "LIFE",
+   "months": [
+    3,
+    4,
+    9,
+    10
+   ],
+   "names": {
+    "EN": "Changing seasons",
+    "KO": "환절기"
+   },
+   "words": [
+    "가습기",
+    "보습 크림",
+    "목도리"
    ]
   },
   {
@@ -5470,56 +5769,6 @@
    "verse": "레 19:32"
   },
   {
-   "gift": {
-    "when": [
-     "THANKS"
-    ],
-    "who": [
-     "TEACHER",
-     "PASTOR"
-    ]
-   },
-   "id": 15,
-   "kw": {
-    "KO": [
-     "기프티콘",
-     "모바일 금액권"
-    ]
-   },
-   "pick": [
-    {
-     "i": 75
-    },
-    {
-     "i": 76
-    },
-    {
-     "i": 77
-    },
-    {
-     "i": 78
-    },
-    {
-     "i": 79
-    }
-   ],
-   "points": {
-    "KO": [
-     "커피 한 잔 기프티콘처럼 부담 없는 금액이 받는 분도 편합니다.",
-     "선물만 보내기보다 왜 고마운지 한 줄을 꼭 함께 적습니다.",
-     "모바일 금액권은 쓰는 곳이 넓어 받는 분이 필요한 것을 고를 수 있습니다."
-    ]
-   },
-   "problem": {
-    "KO": "멀리 있는 분께 감사를 전하고 싶은데 직접 찾아가기 어렵습니다."
-   },
-   "title": {
-    "KO": "감사 인사를 모바일 선물로 전할 때"
-   },
-   "topic": "GIFT",
-   "verse": "살전 5:18"
-  },
-  {
    "aliases": {
     "KO": [
      "졸업 선물",
@@ -5631,9 +5880,6 @@
     },
     {
      "i": 108
-    },
-    {
-     "i": 75
     }
    ],
    "points": {
@@ -5674,8 +5920,7 @@
    "id": 43,
    "kw": {
     "KO": [
-     "차",
-     "카드"
+     "차"
     ]
    },
    "limits": {
