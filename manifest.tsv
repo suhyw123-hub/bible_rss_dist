@@ -1,6 +1,6 @@
 file	published_at	row_count	content_sha1	format_version	path	sig
 announcements.json	2026-11-16 20:53:49	28	c3a0c6510ff82975386e9d3a8fb3ec8565916480	1	announcements.c3a0c651.json	
-app_info.json	2026-12-28 00:00:08	11	ea3b88bda1397285619c9460f2feee552176a3dc	1	app_info.ea3b88bd.json	
+app_info.json	2026-12-30 00:00:29	11	d4d6d1c91e5fdf624a906dbd844959358f7d9b41	1	app_info.d4d6d1c9.json	
 items_KO.tsv	2026-12-30 00:00:29	1059	a6baafe8d35d581aac2fd01df70bee9d35f5ceb6	1	items_KO.a6baafe8.tsv	
 items_EN.tsv	2026-12-30 00:00:29	1059	f16d3f228be05ea924f0880a1b50c8fc56c92564	1	items_EN.f16d3f22.tsv	
 items_ZH.tsv	2026-12-30 00:00:29	1059	a3b6ccda2b70e2d82848962a62dd60662991d610	1	items_ZH.a3b6ccda.tsv	
