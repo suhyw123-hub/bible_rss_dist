@@ -247,6 +247,775 @@
    }
   }
  },
+ "alarm_map": {
+  "DE": {
+   "EG": {
+    "at": "2026-11-09",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "IN": {
+    "at": "2026-10-14",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "JP": {
+    "at": "2026-07-07",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "LB": {
+    "at": "2026-12-09",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "MM": {
+    "at": "2026-08-26",
+    "lv": 4,
+    "nm": "Reisewarnung"
+   },
+   "PH": {
+    "at": "2026-09-28",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "PS": {
+    "at": "2026-12-15",
+    "lv": 4,
+    "nm": "Reisewarnung"
+   },
+   "SY": {
+    "at": "2026-10-29",
+    "lv": 4,
+    "nm": "Reisewarnung"
+   },
+   "TH": {
+    "at": "2026-10-26",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   }
+  },
+  "GB": {
+   "EG": {
+    "at": "2026-12-04",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/egypt"
+   },
+   "IL": {
+    "at": "2026-12-01",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/israel"
+   },
+   "IN": {
+    "at": "2026-10-07",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/india"
+   },
+   "JO": {
+    "at": "2026-11-18",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/jordan"
+   },
+   "LB": {
+    "at": "2026-12-27",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
+   },
+   "MM": {
+    "at": "2026-08-04",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/myanmar"
+   },
+   "MY": {
+    "at": "2026-11-18",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/malaysia"
+   },
+   "PH": {
+    "at": "2026-12-21",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/philippines"
+   },
+   "SY": {
+    "at": "2026-11-18",
+    "lv": 4,
+    "nm": "FCDO advises against all travel",
+    "u": "https://www.gov.uk/foreign-travel-advice/syria"
+   },
+   "TH": {
+    "at": "2026-12-22",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/thailand"
+   },
+   "TR": {
+    "at": "2026-11-18",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/turkey"
+   }
+  },
+  "JP": {
+   "CN": {
+    "at": "2024-09-25",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T086_1_Detail.html"
+   },
+   "EG": {
+    "at": "2026-09-11",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T082_1_Detail.html"
+   },
+   "HK": {
+    "at": "2021-08-27",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2021T079_1_Detail.html"
+   },
+   "ID": {
+    "at": "2025-03-24",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T028_1_Detail.html"
+   },
+   "IL": {
+    "at": "2026-09-10",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T085_1_Detail.html"
+   },
+   "IN": {
+    "at": "2026-11-16",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T099_1_Detail.html"
+   },
+   "JO": {
+    "at": "2026-06-25",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T073_1_Detail.html"
+   },
+   "LB": {
+    "at": "2026-09-10",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T086_1_Detail.html"
+   },
+   "MM": {
+    "at": "2026-12-24",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T105_1_Detail.html"
+   },
+   "MY": {
+    "at": "2026-06-15",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T065_1_Detail.html"
+   },
+   "PH": {
+    "at": "2024-12-19",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T098_1_Detail.html"
+   },
+   "PS": {
+    "at": "2026-09-10",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T085_1_Detail.html"
+   },
+   "SY": {
+    "at": "2025-04-11",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T035_1_Detail.html"
+   },
+   "TH": {
+    "at": "2026-07-02",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T076_1_Detail.html"
+   },
+   "TR": {
+    "at": "2026-12-17",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T102_1_Detail.html"
+   }
+  },
+  "KR": {
+   "AT": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "CH": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "CN": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "일부",
+    "rm": "특별여행주의보 지정 지역을 제외한 지역"
+   },
+   "CY": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "파마구스타 내 바로샤 지역"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "1, 3단계 지정 지역을 제외한 지역"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "남부 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "파마구스타 내 바로샤 지역"
+   },
+   "DK": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "EG": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "중•북부 시나이 반도(1,2단계 지역 제외), 리비아 국경으로부터 30km까지"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "서부사막, 시나이반도 남부 일부지역(성캐더린•타바)"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "다합•샴엘셰이크지역, 카이로 등 나일강 유역 도시지역, 마르트루~지중해 유역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "중•북부 시나이 반도(1,2단계 지역 제외), 리비아 국경으로부터 30km까지"
+   },
+   "ES": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "FR": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "GB": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "GR": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "HK": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "ID": {
+    "lv": 2,
+    "nm": "여행자제",
+    "pt": [
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "서파푸아, 파푸아, 말루쿠, 아체"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "2단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "서파푸아, 파푸아, 말루쿠, 아체"
+   },
+   "IL": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "4단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
+   },
+   "IN": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "카슈미르, 카르길 시"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "카슈미르, 카르길 시"
+   },
+   "IT": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "JO": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "일부",
+    "rm": "자르카 시 동편 경계선의 동부 지역"
+   },
+   "JP": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "일부",
+    "rm": "후쿠시마 원전 반경 30km 이내 및 일본 정부 지정 피난지시구역"
+   },
+   "LB": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "남부 이스라엘 접경 지역(블루라인으로부터 5km 포함), 남부주, 나바티예주, 다히예의 일부 지역(베이루트 공항 및 M51 도로 제외),바알벡헤르멜주,베카주(서베카구,라샤야구)"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "4단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "남부 이스라엘 접경 지역(블루라인으로부터 5km 포함), 남부주, 나바티예주, 다히예의 일부 지역(베이루트 공항 및 M51 도로 제외),바알벡헤르멜주,베카주(서베카구,라샤야구)"
+   },
+   "MM": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "샨주 북부 및 동부, 까야주, 라카인주, 미야와디 지역"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "4단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "샨주 북부 및 동부, 까야주, 라카인주, 미야와디 지역"
+   },
+   "MT": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "MY": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "사바주 동부도서 지역 및 동부해안"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "사바주 동부 해안"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "사바주 동부도서 지역 및 동부해안"
+   },
+   "PH": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "민다나오의 잠보앙가, 술루‧바실란 타위타위 군도"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "팔라완섬 2단계 지역(아볼란, 나라, 케손) 이남, 민다나오섬 일부(2단계 및 4단계 지역 제외)"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "1, 3, 4단계 지역을 제외한 지역 , 시아르가오주 및 다바오 카가얀데오로시, 라귄딩안 공항 및 N9 도로 일부"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "수빅시, 보라카이섬, 보홀섬, 세부막탄섬(라푸라푸시)"
+     }
+    ],
+    "rg": "일부",
+    "rm": "민다나오의 잠보앙가, 술루‧바실란 타위타위 군도"
+   },
+   "PL": {
+    "lv": 2,
+    "nm": "여행자제",
+    "pt": [
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "우크라이나 접경 30KM지역"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "2단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "우크라이나 접경 30KM지역"
+   },
+   "PS": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "4단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
+   },
+   "PT": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "SY": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "3단계를 제외한 전 지역"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "골란고원 일부(레바논 접경 및 UNDOF 분리선 4km 이내 지역 제외)"
+     }
+    ],
+    "rg": "일부",
+    "rm": "3단계를 제외한 전 지역"
+   },
+   "TH": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "송클라 주 남부 말레이시아 접경지역, 파타니 주, 나라티왓 주, 얄라 주, 태국-캄보디아 국경 50km 이내"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "딱 주"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "2.3단계 및 특별여행주의보 발령 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "송클라 주 남부 말레이시아 접경지역, 파타니 주, 나라티왓 주, 얄라 주, 태국-캄보디아 국경 50km 이내"
+   },
+   "TR": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "빙괼, 바트만, 시이르트, 시르나크, 하카리, 시리아의 국경 10km 이내 지역"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "가지안테프,샨르우르파,툰젤리,엘라지즈,디야르바키르,마르딘,반,비틀리스"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "2,3단계 및 특별여행주의보 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "빙괼, 바트만, 시이르트, 시르나크, 하카리, 시리아의 국경 10km 이내 지역"
+   },
+   "VN": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   }
+  },
+  "US": {
+   "CN": {
+    "at": "2026-10-18",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html"
+   },
+   "DE": {
+    "at": "2025-05-12",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.deu.html"
+   },
+   "DK": {
+    "at": "2026-11-22",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dnk.html"
+   },
+   "EG": {
+    "at": "2026-11-23",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html"
+   },
+   "ES": {
+    "at": "2026-07-31",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.esp.html"
+   },
+   "FR": {
+    "at": "2026-10-20",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html"
+   },
+   "GB": {
+    "at": "2026-09-08",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html"
+   },
+   "HK": {
+    "at": "2026-09-03",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hkg.html"
+   },
+   "ID": {
+    "at": "2026-07-06",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.idn.html"
+   },
+   "IL": {
+    "at": "2026-10-22",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isr.html"
+   },
+   "IN": {
+    "at": "2025-06-15",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ind.html"
+   },
+   "IT": {
+    "at": "2026-09-09",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ita.html"
+   },
+   "JO": {
+    "at": "2026-10-22",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
+   },
+   "LB": {
+    "at": "2026-10-22",
+    "lv": 4,
+    "nm": "Level 4: Do Not Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html"
+   },
+   "MM": {
+    "at": "2026-05-07",
+    "lv": 4,
+    "nm": "Level 4: Do Not Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mmr.html"
+   },
+   "MO": {
+    "at": "2026-09-03",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mac.html"
+   },
+   "NL": {
+    "at": "2026-08-17",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nld.html"
+   },
+   "PH": {
+    "at": "2026-08-31",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.phl.html"
+   },
+   "PS": {
+    "at": "2026-08-25",
+    "lv": 4,
+    "nm": "Level 4: Do Not Travel",
+    "rg": "Gaza",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.xgz.html"
+   },
+   "SE": {
+    "at": "2026-05-17",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html"
+   },
+   "SY": {
+    "at": "2026-10-22",
+    "lv": 4,
+    "nm": "Level 4: Do Not Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syr.html"
+   },
+   "TR": {
+    "at": "2026-06-08",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tur.html"
+   }
+  }
+ },
  "alarm_src": {
   "DE": {
    "names": {
@@ -29208,6 +29977,589 @@
  ],
  "pnews": [
   {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "도너패밀리 30명, 서울대공원서 산림치유 및 장기기증 홍보캠페인",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=465470",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "태풍 '참피' 북상에 제주 비상…최대 150㎜ 폭우 예보",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=465467",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "인천 효성중앙교회, 홍수 피해 입은 네팔에 구호 기금 1000만 원 지원",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60638",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "재경 목포중·고 동문회, 음악·인문학의 특별한 '선교 소풍'",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=465471",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "DE",
+   "s": "pro Medienmagazin",
+   "t": "Stoppt den Wahnsinn in Berlin",
+   "u": "https://www.pro-medienmagazin.de/stoppt-den-wahnsinn-in-berlin/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "주간기독신문 - 전체기사",
+   "t": "광주교단협 복음화대성회 개최",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509120",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "주간기독신문 - 전체기사",
+   "t": "광주 수완동명교회 이단상담소 개소",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509206",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "용인 송전교회 ‘해피브릿지 736’ 다음세대 꿈축제… 어린이·청소년 웃음꽃 ‘활짝’",
+   "u": "https://www.christiandaily.co.kr/news/165961",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Evangeliques.info",
+   "t": "Au lendemain du concert de Korn, Brian Welch en dédicace à Paris",
+   "u": "https://www.evangeliques.info/2026/10/22/brian-welch-korn-dedicace-paris/",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "To come, to return, to walk as a family: the Holy Land that creates bonds",
+   "u": "https://cmc-terrasanta.org/en/media/news/42243/to-come,-to-return,-to-walk-as-a-family:-the-holy-land-that-creates-bonds",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Jerusalem police meet Christian leaders, pledge to safeguard freedom of worship",
+   "u": "https://www.jns.org/news/israel-news/jerusalem-police-meet-christian-leaders-pledge-to-safeguard-freedom-of-worship",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Time to brush up on Israel's Declaration of Independence",
+   "u": "https://www.jns.org/opinion/column/ruthie-blum/time-to-brush-up-on-israels-declaration-of-independence",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Martin Frost, former Texas congressman, ‘unqualified supporter of strong US-Israel relationship,’ 84",
+   "u": "https://www.jns.org/news/u-s-news/martin-frost-former-texas-congressman-unqualified-supporter-of-strong-us-israel-relationship-84",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli forces detain five in operation targeting Samaria outpost",
+   "u": "https://www.jns.org/news/israel-news/israeli-forces-detain-five-in-operation-targeting-samaria-outpost",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Negev man arrested for alleged threats against Knesset member",
+   "u": "https://www.jns.org/news/israel-news/negev-man-arrested-for-alleged-threats-against-knesset-member",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The PA’s false claim of a million years of Palestinian history",
+   "u": "https://www.jns.org/jns-tv/judeacation/the-pas-false-claim-of-a-million-years-of-palestinian-history",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Center for IDF wounded to open in Samaria's Binyamin region",
+   "u": "https://www.jns.org/news/israel-news/center-for-idf-wounded-to-open-in-samarias-binyamin-region",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "More than 300 sheep stolen from Israeli farms in Judea and Samaria within 24 hours",
+   "u": "https://www.jns.org/news/israel-news/more-than-300-sheep-stolen-from-israeli-farms-in-judea-and-samaria-within-24-hours",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel records 21,127 new immigrants in 2026, down 5%",
+   "u": "https://www.jns.org/news/israel-news/israel-records-21-127-new-immigrants-in-2026-down-5",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel Police probing 'all lines of inquiry' in Bnei Brak stabbing",
+   "u": "https://www.jns.org/news/israel-news/israel-police-probing-all-lines-of-inquiry-in-bnei-brak-stabbing",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "‘Not afraid of our differences,’ Jewish and Catholic US federal judges say on Israel trip with law students",
+   "u": "https://www.jns.org/news/u-s-news/not-afraid-of-our-differences-jewish-and-catholic-us-federal-judges-say-on-israel-trip-with-law-students",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel to rejoin UNICEF executive board in 2027",
+   "u": "https://www.jns.org/news/israel-news/israel-to-rejoin-unicef-executive-board-in-2027",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "How a family tragedy led a Jerusalem Christian to rethink Israel",
+   "u": "https://www.christianpost.com/news/how-a-family-tragedy-led-a-jerusalem-christian-to-rethink-israel.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Buildings Reflect Early Christian Life in Dendera",
+   "u": "https://archaeology.org/news/2026/12/29/buildings-reflect-early-christian-life-in-dendera/",
+   "z": [
+    "EGYPT"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Rare Votive Stele Depicting Mesopotamian Moon God Identified in Turkey",
+   "u": "https://archaeology.org/news/2026/12/29/rare-votive-stele-depicting-mesopotamian-moon-god-identified-in-turkey/",
+   "z": [
+    "ASIA_MINOR"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "Unusual Double-Doored Temple Unearthed in Greece",
+   "u": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
+   "z": [
+    "GREECE"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "이스라엘서 아랍계 정당 지지 정부에 반발 확산",
+   "u": "https://www.christiantoday.co.kr/news/379634",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "[SNS오늘] 부산 명물 '안녕하삼 아저씨'…15년째 춤추는 이유",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468090",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "진도 유출 기름, 나흘 만에 제주 해안까지…오염 확산",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468091",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Mere Orthodoxy | Faith, Formation, Church, and Culture",
+   "t": "The Heidelberg Catechism's Lesson for Foster Parents",
+   "u": "https://mereorthodoxy.com/the-heidelberg-catechisms-lesson-for-foster-parents/",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+   "u": "https://religionnews.com/2026/12/29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
+   "u": "https://religionnews.com/2026/12/29/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "‘구금’ 中 베이징 가전교회 최헌봉 목사 위한 12월 다섯째 주 중보기도",
+   "u": "https://www.christiantoday.co.kr/news/379625",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "예장 합동 동서울노회, 오정현 목사 원로 추대 가결",
+   "u": "https://www.christiandaily.co.kr/news/170059",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "“전남광주, ‘여성가족재단’ → ‘성평등가족재단’ 변경 안 돼”",
+   "u": "https://www.christiandaily.co.kr/news/170052",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "사마리아 여인부터 막달라 마리아까지… 예수님이 보여주신 제자도",
+   "u": "https://www.christiandaily.co.kr/news/170034",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "美 인디애나웨슬리언대, NAIA 미식축구 첫 우승 “하나님께 영광 돌리는 것이 목적”",
+   "u": "https://www.christiandaily.co.kr/news/170019",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "서울연회 최우성 감독, 육군 제15보병사단 신병교육대 대 방문",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54332",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "존 웨슬리와 옥스퍼드 메소디스트들의 공통 실천 강목",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54328",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "제주항공 참사 2주기…기장 \"진실과 책임으로 답해야\"",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468067",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "제주항공 참사 2주기…유가족 \"진상규명·책임자 처벌 촉구\"",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468062",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "라이트하우스 서울숲, 성탄절 '원데이 아웃리치'",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468057",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Au Vatican, le pape Léon XIV bouscule la tradition en adoptant un chien",
+   "u": "https://www.infochretienne.com/articles/au-vatican-le-pape-leon-xiv-bouscule-la-tradition-en-adoptant-un-chien/",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "뉴스앤조이",
+   "t": "기장 \"제주항공 참사 2주기, 진실과 책임으로 답하라\"",
+   "u": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401025",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독신문",
+   "t": "동서울노회, 오정현 목사 사랑의교회 원로 추대 허락",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509980",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독신문",
+   "t": "서울연탄은행 ‘2026 성탄데이’ 연탄 나눔 펼쳐",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509946",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "주간기독신문 - 전체기사",
+   "t": "부산노회 임시노회서 ‘부전교회 가입’ 허락",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509977",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Thousands gather for Christmas in Bethlehem with cautious hope",
+   "u": "https://religionnews.com/2026/12/28/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "성탄의 땅 이스라엘, 순례객 14만 명 맞아 전역서 크리스마스 축제 한창",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54323",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "PILGRIM",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "갈릴리 성지 접근성 개선 등 15개 관광지 개발 추진",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54322",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "[사설] 서울시교육청 ‘가이드북’, 사실상 ‘차금법’",
+   "u": "https://www.christiandaily.co.kr/news/169937",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "당정 \"청년 일자리 확대 총력\"…취업 전 과정 지원 강화",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468009",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-28",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "예수병원 간호사회, 성탄절 맞아 전주 다운지역아동센터에 사랑 나눔",
+   "u": "https://www.christiandaily.co.kr/news/170003",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
    "d": "2026-12-28",
    "k": "OTHER",
    "l": "EN",
@@ -29304,6 +30656,61 @@
    "u": "https://www.reforme.net/initiatives-2/a-strasbourg-leglise-protestante-saint-paul-a-ouvert-son-cafe/",
    "z": [
     "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "굿피플, 구세군과 서울 돈의동·남대문 쪽방촌에 사랑의 희망박스 전달",
+   "u": "https://www.christiantoday.co.kr/news/379596",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "예수병원 간호사회(신우회), 전주 다운지역아동센터에 나눔 실천",
+   "u": "https://www.christiantoday.co.kr/news/379594",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "서울∼홍성 철도 41분 시대 열린다…2035년 서해선·경부선 연결",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468004",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "서울 전역에 올겨울 첫 대설주의보…출근길 각별한 주의 필요",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468001",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "인천성시화운동본부, 대표회장에 윤보환 감독 추대",
+   "u": "https://www.christiantoday.co.kr/news/379585",
+   "z": [
+    "ASIA"
    ]
   },
   {
@@ -29464,6 +30871,50 @@
    "d": "2026-12-26",
    "k": "OTHER",
    "l": "KO",
+   "s": "국민일보 TV",
+   "t": "시민이 직접 감시한 서울시의회 첫 행감…정치공방 줄고 정책검증 늘었다",
+   "u": "https://kukmin.tv/2026/12/26/citizens-monitor-seoul-council-audit/",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "국민일보 TV",
+   "t": "서울은 더 높이 쌓고, 지방은 더 깊이 무너진다",
+   "u": "https://kukmin.tv/2026/12/26/seoul-rises-provinces-collapse/",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "국민일보 TV",
+   "t": "반세기 침묵 끝에 받은 평화상…민청학련동지회, 상금 1천만원 국가폭력 치유에 헌납",
+   "u": "https://kukmin.tv/2026/12/26/mincheonghakryeon-donates-peace-prize-money/",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "서울남부교도소 수용자들과 함께한 성탄절 예배",
+   "u": "https://www.christiandaily.co.kr/news/169861",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-26",
+   "k": "OTHER",
+   "l": "KO",
    "s": "당당뉴스 - 전체기사",
    "t": "베들레헴의 기도",
    "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54303",
@@ -29546,6 +30997,28 @@
    "u": "https://www.christianpost.com/news/idf-general-ashamed-of-failure-to-stop-violence-in-west-bank.html",
    "z": [
     "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-25",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "성탄 전날, 서울 강남역에 울려 퍼진 ‘생명의 캐럴’",
+   "u": "https://www.christiantoday.co.kr/news/379566",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-25",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "“한국교회, 지역사회 돌봄과 공교회성 강화해야”",
+   "u": "https://www.christiandaily.co.kr/news/169846",
+   "z": [
+    "ASIA"
    ]
   },
   {
@@ -29722,6 +31195,83 @@
    "u": "https://www.christiantoday.com/news/holy-land-christians-celebrate-christmas-amid-fears-for-their-future",
    "z": [
     "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독신문",
+   "t": "한교총 ‘대구·경북 기독교 문화자원’ 조사 완료",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509945",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독신문",
+   "t": "부산신학교 제18대 학장 이준우 목사 취임",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509944",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "나이지리아 군 당국, 성탄절 앞두고 기독교 공동체 경비 강화",
+   "u": "https://www.christiantoday.co.kr/news/379554",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "서울 아파트 주간 매매가격 0.11%↓…3년8개월만에 최대폭",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467940",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "아이자야씩스티원, 2027년 1월 ‘오직 하나님께 영광’ 컨퍼런스",
+   "u": "https://www.christiantoday.co.kr/news/379546",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "광주 ㄱ중학교 학부모들 “도덕 수업 중 동성애 교육, 사과·재발 방지 촉구”",
+   "u": "https://www.christiandaily.co.kr/news/169810",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-24",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "서울시교육청에 ‘혐오·차별 예방 가이드북’ 제작·중단 요청",
+   "u": "https://www.christiandaily.co.kr/news/169764",
+   "z": [
+    "ASIA"
    ]
   },
   {
@@ -30031,6 +31581,116 @@
    "u": "https://www.christiantoday.co.kr/news/379545",
    "z": [
     "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Réforme",
+   "t": "L’archevêque de Paris rattrapé par l’affaire Delfosse",
+   "u": "https://www.reforme.net/actualites/larcheveque-de-paris-rattrape-par-laffaire-delfosse/",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "'징역 20년' 홍콩 반중 언론인 지미 라이 병원 이송…美·英 석방 촉구",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467899",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "예수 / 영광 십자가",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54280",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "“목회자의 겨울을 함께 나겠습니다”… 서울연회, 여성교역자들에게 따뜻한 사랑의 다리를 놓다",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54279",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "한은 세종·농협 전북·코트라 부산으로…174개 기관 지방 이전",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467878",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "서울연회 “목회자의 겨울을 함께 나겠습니다”",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60932",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독신문",
+   "t": "78주년 광주동명교회, 오라토리오 〈천지창조〉 성황리 개최",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509906",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "‘리부트 복음 목회’ 내걸고 내년 2월 강릉서 열려",
+   "u": "https://www.christiandaily.co.kr/news/169752",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "한전MCS 서울지사, 구세군에 자선냄비 성금 157만 원 기탁",
+   "u": "https://www.christiandaily.co.kr/news/169742",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-23",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "내년 전국 집값 0.6% 하락…서울은 0.5% 상승",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467885",
+   "z": [
+    "ASIA"
    ]
   },
   {
@@ -30346,6 +32006,127 @@
   },
   {
    "d": "2026-12-22",
+   "k": "PILGRIM",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Franciscans in the Holy Land: the liturgy at the heart of their presence",
+   "u": "https://cmc-terrasanta.org/en/media/news/42241/franciscans-in-the-holy-land:-the-liturgy-at-the-heart-of-their-presence",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
+   "u": "https://www.infochretienne.com/articles/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-larcheveque-de-paris/",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "뉴스앤조이",
+   "t": "동서울노회, 12월 29일 임시노회서 오정현 목사 원로 추대 안건 다룬다",
+   "u": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401011",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "알턴 경, 홍콩 민주화 인사 지미 라이·조슈아 웡 석방 위해 지속적인 노력 약속",
+   "u": "https://www.christiandaily.co.kr/news/169682",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "대구 독거노인·노숙인 대상 ‘사랑 나눔 송년음악회’ 29일 개최",
+   "u": "https://www.christiandaily.co.kr/news/169680",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독교타임즈",
+   "t": "협성대·화성시연구원, 107만 화성의 미래 설계 위해 협력",
+   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60930",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "파리는 언제나 축제",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54267",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "무단 공사 목포 근대 상가주택, 국가유산 지위 박탈",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467824",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "‘구금’ 中 베이징 가전교회 최헌봉 목사 위한 12월 넷째 주 중보기도",
+   "u": "https://www.christiantoday.co.kr/news/379504",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "코스닥 '승강제' 세부안 내년 상반기 마련",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467851",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "서울 종로구, 경복궁 주변 '은하수 트리벨트' 점등",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467849",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-22",
    "k": "OTHER",
    "l": "FR",
    "s": "Réforme",
@@ -30398,1024 +32179,6 @@
    "z": [
     "HOLY"
    ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Mehr als 100.000 anerkannte Terror-Opfer leben in Israel",
-   "u": "https://www.israelnetz.com/mehr-als-100-000-anerkannte-terror-opfer-leben-in-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Brandbombe bei Protesten gegen Regierung: Vier Demonstranten in Jerusalem festgenommen",
-   "u": "https://www.israelnetz.com/brandbombe-bei-protesten-gegen-regierung-vier-demonstranten-in-jerusalem-festgenommen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Nach Einbruch in Elbit-Standort in Großbritannien 2024: USA verbieten vier „Palestine Action“-Mitgliedern die Einreise",
-   "u": "https://www.israelnetz.com/nach-einbruch-in-elbit-standort-in-grossbritannien-2024-usa-verhaengen-einreiseverbot-gegen-vier-palestine-action-mitglieder/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Christians of the Holy Land: joyful witnesses to the meaning of Christmas!",
-   "u": "https://cmc-terrasanta.org/en/media/christmas/42169/christians-of-the-holy-land:-joyful-witnesses-to-the-meaning-of-christmas",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Santa Claus arrives in Jerusalem, in the old city, on a camel",
-   "u": "https://cmc-terrasanta.org/en/media/christmas/42171/santa-claus-arrives-in-jerusalem,-in-the-old-city,-on-a-camel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Bibi benched",
-   "u": "https://www.jns.org/opinion/thane-rosenbaum/bibi-benched",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "America can lead from behind in the Middle East",
-   "u": "https://www.jns.org/opinion/or-horvitz/america-can-lead-from-behind-in-the-middle-east",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Lapid speaks with Belgian FM who called for sanctions against Israel",
-   "u": "https://www.jns.org/news/israel-news/lapid-speaks-with-belgian-fm-who-called-for-sanctions-against-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Netanyahu aide to JNS: Ex-PM conditioned Gaza police on Hamas disarming",
-   "u": "https://www.jns.org/news/israel-news/netanyahu-aide-to-jns-ex-pm-conditioned-gaza-police-on-hamas-disarming",
-   "z": [
-    "HOLY",
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel eases Jerusalem access for Palestinian Christians ahead of Christmas",
-   "u": "https://www.jns.org/news/israel-news/israel-eases-jerusalem-access-for-palestinian-christians-ahead-of-christmas",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel no longer ‘state of the Jews,’ says Palestinian National Council member",
-   "u": "https://www.jns.org/news/israel-news/israel-no-longer-state-of-the-jews-says-palestinian-national-council-member",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The contradictory policies of Eisenkot and Lapid can’t reinvent diplomacy",
-   "u": "https://www.jns.org/opinion/column/jonathan-s-tobin/the-contradictory-policies-of-eisenkot-and-lapid-cant-reinvent-diplomacy",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Christmas expected to see 140,000 Christian tourists in the Holy Land",
-   "u": "https://www.jns.org/news/israel-news/christmas-expected-to-see-140-000-christian-tourists-in-the-holy-land",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Ra’am MK seeks to repeal restrictions on teachers with Palestinian Authority degrees",
-   "u": "https://www.jns.org/news/israel-news/raam-mk-seeks-to-repeal-restrictions-on-teachers-with-palestinian-authority-degrees",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The battle over the United Nations leadership and Israel",
-   "u": "https://www.jns.org/opinion/brian-mcdonald/the-battle-over-the-united-nations-leadership-and-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "El-Sayed says it honors Holocaust victims to accuse Israel of ‘genocide’",
-   "u": "https://www.jns.org/news/u-s-news/el-sayed-says-it-honors-holocaust-victims-to-accuse-israel-of-genocide",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Netanyahu accuses Eisenkot of Gaza concessions, reiterates 'red lines'",
-   "u": "https://www.jns.org/news/israel-news/netanyahu-accuses-eisenkot-of-gaza-concessions-reiterates-red-lines",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Welcome to Israel in the Newspeak era",
-   "u": "https://www.jns.org/opinion/column/yisrael-medad/welcome-to-israel-in-the-newspeak-era",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "US embassies warn Americans in Mideast of Iran, Houthi threats",
-   "u": "https://www.jns.org/news/u-s-news/us-embassies-warn-americans-in-mideast-of-iran-houthi-threats",
-   "z": [
-    "HOLY",
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christianity Daily",
-   "t": "Jordan Executes 3 Men for Deadliest Attack on Christian Community in Decades",
-   "u": "https://www.christianitydaily.com/news/jordan-executes-3-men-for-deadliest-attack-on-christian-community.html",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
-   "u": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "Pebble Mosaic Floor Unearthed in Northern Greece",
-   "u": "https://archaeology.org/news/2026/12/22/pebble-mosaic-floor-unearthed-in-northern-greece/",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Ligonier Ministries",
-   "t": "Who Was Joseph of Nazareth?",
-   "u": "https://feeds.ligonier.org/~/977402678/0/ligonierministriesblog",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "JA",
-   "s": "クリスチャントゥデイ",
-   "t": "１０人死亡のヨルダン教会銃撃事件、実行犯３人の死刑執行　過激思想を信奉か",
-   "u": "https://www.christiantoday.co.jp/articles/36624/20261222/jordan-executes-three-men-over-orthodox-church-shooting.htm",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독일보 : Top News",
-   "t": "그리스도의 땅에서 희망을 찾는 팔레스타인 기독교인들",
-   "u": "https://www.christiandaily.co.kr/news/169650",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "Jordan executes three over Greek Orthodox Church attack",
-   "u": "https://www.christiantoday.com/news/jordan-executes-three-over-greek-orthodox-church-attack",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-   "u": "https://religionnews.com/2026/12/21/talarico-meets-with-pope-leo-at-the-vatican-and-praises-his-leadership-on-migrants/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Holy Land’s top Catholic leader visits flooded camp in Gaza",
-   "u": "https://religionnews.com/2026/12/21/holy-lands-top-catholic-leader-visits-flooded-camp-in-gaza/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "‘Never Vance’ chants and a rift over Israel: Four takeaways from AmFest 2026",
-   "u": "https://religionnews.com/2026/12/21/four-takeaways-from-amfest-2026/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Extremistische Siedler randalieren in palästinensischer Ortschaft",
-   "u": "https://www.israelnetz.com/extremistische-siedler-randalieren-in-palaestinensischer-ortschaft/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Jordanien: Hinrichtungen nach Angriff auf christlichen Trauerzug",
-   "u": "https://www.israelnetz.com/jordanien-hinrichtungen-nach-angriff-auf-christlichen-trauerzug/",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Außenminister Barrot bei Treffen mit Lapid in Jerusalem: Frankreich will bessere Beziehungen zu Israel",
-   "u": "https://www.israelnetz.com/aussenminister-barrot-bei-treffen-mit-lapid-in-jerusalem-frankreich-will-bessere-beziehungen-zu-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Lieberman: Wenn Hamas in drei Monaten nicht entwaffnet ist, übernimmt Israel das",
-   "u": "https://www.israelnetz.com/lieberman-wenn-hamas-in-drei-monaten-nicht-entwaffnet-ist-uebernimmt-israel-das/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Ein sprachlich brillantes Buch, das gefährlich ist",
-   "u": "https://www.israelnetz.com/ein-sprachlich-brillantes-buch-das-gefaehrlich-ist/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Rom Braslavski in Berlin: „Gott gab mir Kraft“",
-   "u": "https://www.israelnetz.com/rom-braslavski-in-berlin-gott-gab-mir-kraft/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Christmas 2026 – Do not be afraid of the Child of Bethlehem",
-   "u": "https://cmc-terrasanta.org/en/media/custodia/42157/christmas-2026-–-do-not-be-afraid-of-the-child-of-bethlehem",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "‘Letting Tucker Carlsons of world drive narrative is a problem,’ Huckabee Sanders says",
-   "u": "https://www.jns.org/news/u-s-news/letting-tucker-carlsons-of-world-drive-narrative-is-a-problem-huckabee-sanders-says",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "King of Morocco sends personal message to Eisenkot",
-   "u": "https://www.jns.org/news/israel-news/king-of-morocco-sends-personal-message-to-eisenkot",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel will act to ensure Hamas disarmament if it does not lay down arms, Eisenkot tells Board of Peace",
-   "u": "https://www.jns.org/news/israel-news/israel-will-act-to-ensure-hamas-disarmament-if-it-does-not-lay-down-arms-eisenkot-tells-board-of-peace",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Board of Peace's Mladenov meets with FM Lapid",
-   "u": "https://www.jns.org/news/israel-news/board-of-peaces-mladenov-meets-with-fm-lapid",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Herzog meets with Nepal’s FM, expresses ‘deep regret’ over Syria strike",
-   "u": "https://www.jns.org/news/israel-news/herzog-meets-with-nepals-fm-expresses-deep-regret-over-syria-strike",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel breaks ground on court complex for Oct. 7 massacre trials",
-   "u": "https://www.jns.org/news/israel-news/israel-breaks-ground-on-court-complex-for-oct-7-massacre-trials",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The undefined solution",
-   "u": "https://www.jns.org/opinion/josh-katzen/the-unknown-solution",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Palestinian Authority should have been brought down 'long ago,' Smotrich tells JNS",
-   "u": "https://www.jns.org/news/israel-news/palestinian-authority-should-have-been-brought-down-long-ago-smotrich-tells-jns",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Why the Iranian regime still stands",
-   "u": "https://www.jns.org/opinion/raviv-laor/why-the-iranian-regime-still-stands",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot’s toughest trip",
-   "u": "https://www.jns.org/opinion/column/fiamma-nirenstein/eisenkots-toughest-trip",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Hochul endorses Ocasio-Cortez for Senate",
-   "u": "https://www.jns.org/news/u-s-news/hochul-endorses-ocasio-cortez-for-senate",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "The 'other' Bethlehem: Why people travel to a tiny Welsh village to mail their Christmas cards",
-   "u": "https://www.christianpost.com/news/the-story-of-the-other-bethlehem-in-a-tiny-welsh-village.html",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "요르단, 그리스정교회 테러범 3명 사형 집행",
-   "u": "https://www.christiantoday.co.kr/news/379485",
-   "z": [
-    "JORDAN",
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "pro Medienmagazin",
-   "t": "Jordanien: Drei Männer nach Anschlag auf Kirche hingerichtet",
-   "u": "https://www.pro-medienmagazin.de/jordanien-drei-maenner-nach-anschlag-auf-kirche-hingerichtet/",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack, deadliest in decades",
-   "u": "https://www.christianpost.com/news/jordan-hangs-3-men-who-killed-10-in-greek-orthodox-church-attack.html",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "요르단, 정교회 성당 테러범 등 9명 사형 집행",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467745",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독교타임즈",
-   "t": "갈릴리 가나 등 대대적 정비 나선다",
-   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60919",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-21",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Info Chrétienne Flux",
-   "t": "Jordanie : neuf personnes exécutées dont les auteurs de l'attaque d'une église",
-   "u": "https://www.infochretienne.com/articles/jordanie-neuf-personnes-executees-dont-les-auteurs-de-lattaque-dune-eglise/",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "248 aftershocks follow 5.7 magnitude earthquake in eastern Türkiye",
-   "u": "https://www.dailysabah.com/turkiye/248-aftershocks-follow-57-magnitude-earthquake-in-eastern-turkiye/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "5.7 magnitude earthquake hits eastern Türkiye, injuring 5 people",
-   "u": "https://www.dailysabah.com/turkiye/57-magnitude-earthquake-hits-eastern-turkiye-injuring-5-people/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Subzero temperatures hit 64 provinces across Türkiye overnight",
-   "u": "https://www.dailysabah.com/turkiye/subzero-temperatures-hit-64-provinces-across-turkiye-overnight/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Türkiye treats Gaza infant suffering from fluid buildup in skull",
-   "u": "https://www.dailysabah.com/turkiye/turkiye-treats-gaza-infant-suffering-from-fluid-buildup-in-skull/news",
-   "z": [
-    "HOLY",
-    "JORDAN",
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Lapid tells French FM Israel working to boost Gaza aid, but it must reach 'children, not Hamas'",
-   "u": "https://www.jns.org/news/israel-news/lapid-tells-french-fm-israel-working-to-boost-gaza-aid-but-it-must-reach-children-not-hamas",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Who controls Israel’s maritime lifeline?",
-   "u": "https://www.jns.org/opinion/joseph-milstein/who-controls-israels-maritime-lifeline",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "The Mar-a-Lago meeting: Agenda, priorities and timing",
-   "u": "https://www.jns.org/analysis/the-mar-a-lago-meeting-agenda-priorities-and-timing",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "EU denounces Jordan's execution of nine convicted terrorists",
-   "u": "https://www.jns.org/news/world/eu-denounces-jordans-execution-of-nine-convicted-terrorists",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 2",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-2-325/",
-   "z": [
-    "EGYPT"
-   ]
-  },
-  {
-   "d": "2026-12-20",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "전주안디옥교회, 9년째 성탄 사랑 나누는 \"별따라 가는 길\"",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467728",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "IDF raises alert level, boosts deployment in Judea and Samaria",
-   "u": "https://www.jns.org/news/israel-news/idf-raises-alert-level-boosts-deployment-in-judea-and-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Undercover police arrest 12 wanted Palestinians in Samaria",
-   "u": "https://www.jns.org/news/israel-news/undercover-police-arrest-12-wanted-palestinians-in-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Security minister pledges to protect right to protest, but says won’t allow ‘terror’ on Israel’s streets",
-   "u": "https://www.jns.org/news/israel-news/security-minister-pledges-to-protect-right-to-protest-but-says-wont-allow-terror-on-israels-streets",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli forces strike Palestinian suspects in northern Gaza",
-   "u": "https://www.jns.org/news/israel-news/israeli-forces-strike-palestinian-suspects-in-northern-gaza",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "UN votes in favor of phased withdrawal of UNIFIL from Lebanon",
-   "u": "https://www.jns.org/news/world/un-votes-in-favor-of-phased-withdrawal-of-unifil-from-lebanon",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Washington pushes forward $7 billion arms sales to Israel before Eisenkot visit",
-   "u": "https://www.jns.org/news/u-s-news/washington-pushes-forward-7-billion-arms-sales-to-israel-before-eisenkot-visit",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "BiblePlaces Blog",
-   "t": "Weekend Roundup, Part 1",
-   "u": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-1-320/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "교회와신앙",
-   "t": "정명석 측, “무고 혐의로는 300만원 배상하란 판례 있다” 주장",
-   "u": "https://www.amennews.com/news/articleView.html?idxno=32996",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Daily International",
-   "t": "Catholic school in West Bank to appeal in case of Muslim girls wearing hijabs",
-   "u": "https://www.christiandaily.com/news/catholic-school-in-west-bank-to-appeal-in-case-of-muslim-girls-wearing-hijabs",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "French Citizen Repatriates Family Antiquities Collection to Greece",
-   "u": "https://archaeology.org/news/2026/12/18/french-citizen-repatriates-family-antiquities-collection-to-greece/",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Pope in call with Israel president raises humanitarian crisis in Gaza, settler violence in West Bank",
-   "u": "https://religionnews.com/2026/12/18/pope-in-call-with-israel-president-raises-humanitarian-crisis-in-gaza-settler-violence-in-west-bank/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "세계성시화운동본부, 카르니 싸기 주한 이스라엘 대사 면담",
-   "u": "https://www.christiantoday.co.kr/news/379436",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Protest gegen Regierung: Straßen blockiert, Journalisten angegriffen",
-   "u": "https://www.israelnetz.com/protest-gegen-regierung-strassen-blockiert-journalisten-angegriffen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Deutschland und Israel vereinbaren Raketen-Abkommen",
-   "u": "https://www.israelnetz.com/deutschland-und-israel-vereinbaren-raketen-abkommen/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Echte Mutmacher für Israel",
-   "u": "https://www.israelnetz.com/echte-mutmacher-fuer-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Jerusalem: Israelischer Premier Eisenkot empfängt CENTCOM-Kommandeur Cooper",
-   "u": "https://www.israelnetz.com/jerusalem-israelischer-premier-eisenkot-empfaengt-centcom-kommandeur-cooper/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Resolution: EU-Parlament bekundet Solidarität mit Christen im Westjordanland und fordert Boykott von Siedlungsprodukten",
-   "u": "https://www.israelnetz.com/resolution-eu-parlament-bekundet-solidaritaet-mit-christen-im-westjordanland-und-fordert-boykott-von-siedlungsprodukten/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "„‚Nie wieder‘ liegt auf der Intensivstation“",
-   "u": "https://www.israelnetz.com/nie-wieder-liegt-auf-der-intensivstation/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Erste Auslandsreise: Außenminister Lapid in den Emiraten",
-   "u": "https://www.israelnetz.com/erste-auslandsreise-aussenminister-lapid-in-den-emiraten/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Terra Santa News 18/12/2026",
-   "u": "https://cmc-terrasanta.org/en/media/terra-santa-news/42147/terra-santa-news-18-12-2026",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Siblings end 25-year separation with emotional reunion in Istanbul",
-   "u": "https://www.dailysabah.com/turkiye/istanbul/siblings-end-25-year-separation-with-emotional-reunion-in-istanbul",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Single people lead Türkiye’s regular sports participation rates",
-   "u": "https://www.dailysabah.com/turkiye/single-people-lead-turkiyes-regular-sports-participation-rates/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Daily Sabah — Türkiye",
-   "t": "Women play active role in guiding aircraft at Istanbul Airport",
-   "u": "https://www.dailysabah.com/turkiye/women-play-active-role-in-guiding-aircraft-at-istanbul-airport/news",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel to enhance measures against ‘extremists’ in Judea and Samaria",
-   "u": "https://www.jns.org/news/israel-news/israel-to-enhance-measures-against-extremists-in-judea-and-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel launches test of rocket propulsion system",
-   "u": "https://www.jns.org/news/israel-news/israel-launches-test-of-rocket-propulsion-system",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Protests against Eisenkot government continue across Israel",
-   "u": "https://www.jns.org/news/israel-news/protests-against-eisenkot-government-continue-across-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot holds talks with leaders of Italy, Ukraine, Greece, Cyprus",
-   "u": "https://www.jns.org/news/israel-news/eisenkot-holds-talks-with-leaders-of-italy-ukraine-greece-cyprus",
-   "z": [
-    "GREECE",
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Congressional Progressive Caucus says it will push series of anti-Israel measures in new Congress",
-   "u": "https://www.jns.org/news/u-s-news/congressional-progressive-caucus-says-it-will-push-series-of-anti-israel-measures-in-new-congress",
-   "z": [
-    "HOLY"
-   ]
   }
  ],
  "pnews_zones": [
@@ -31459,6 +32222,13 @@
    "names": {
     "EN": "Europe",
     "KO": "유럽"
+   }
+  },
+  {
+   "code": "ASIA",
+   "names": {
+    "EN": "Asia",
+    "KO": "아시아"
    }
   },
   {
@@ -31585,6 +32355,281 @@
    }
   }
  ],
+ "prep_names": {
+  "LED 전구": {
+   "EN": "LED lights"
+  },
+  "eSIM": {
+   "EN": "eSIM"
+  },
+  "가격표": {
+   "EN": "Price tags"
+  },
+  "가방 · 정리": {
+   "EN": "Bags and packing"
+  },
+  "가벼운 패딩": {
+   "EN": "Light padded jacket"
+  },
+  "간식": {
+   "EN": "Snacks"
+  },
+  "고무장갑": {
+   "EN": "Rubber gloves"
+  },
+  "구급상자": {
+   "EN": "First aid kit"
+  },
+  "귀마개": {
+   "EN": "Earplugs"
+  },
+  "기내 · 편의": {
+   "EN": "On the plane"
+  },
+  "기내용 슬리퍼": {
+   "EN": "In-flight slippers"
+  },
+  "긴 바지": {
+   "EN": "Long trousers"
+  },
+  "다과": {
+   "EN": "Refreshments"
+  },
+  "단체 티셔츠": {
+   "EN": "Group T-shirts"
+  },
+  "더운 나라": {
+   "EN": "Hot countries"
+  },
+  "도시 걷기": {
+   "EN": "City walking"
+  },
+  "들통": {
+   "EN": "Stockpot"
+  },
+  "등산 스틱": {
+   "EN": "Trekking poles"
+  },
+  "떡 답례": {
+   "EN": "Thank-you treats"
+  },
+  "래시가드": {
+   "EN": "Rash guard"
+  },
+  "만들기 세트": {
+   "EN": "Craft kits"
+  },
+  "멀미약": {
+   "EN": "Motion sickness pills"
+  },
+  "멀티 어댑터": {
+   "EN": "Travel adapter"
+  },
+  "모기 기피제": {
+   "EN": "Mosquito repellent"
+  },
+  "목베개": {
+   "EN": "Neck pillow"
+  },
+  "묵상 노트": {
+   "EN": "Devotional notebook"
+  },
+  "물티슈": {
+   "EN": "Wet wipes"
+  },
+  "밥솥": {
+   "EN": "Rice cooker"
+  },
+  "방수팩": {
+   "EN": "Waterproof pouch"
+  },
+  "밴드": {
+   "EN": "Adhesive bandages"
+  },
+  "벽 장식": {
+   "EN": "Wall decorations"
+  },
+  "보온 물통": {
+   "EN": "Insulated jug"
+  },
+  "보조 가방": {
+   "EN": "Day bag"
+  },
+  "보조배터리": {
+   "EN": "Power bank"
+  },
+  "부활절 달걀 포장 상자": {
+   "EN": "Easter egg boxes"
+  },
+  "블루투스 스피커": {
+   "EN": "Bluetooth speaker"
+  },
+  "상비약 · 건강": {
+   "EN": "Medicine and health"
+  },
+  "상비약 키트": {
+   "EN": "Medicine kit"
+  },
+  "색칠 놀이": {
+   "EN": "Coloring book"
+  },
+  "샌들": {
+   "EN": "Sandals"
+  },
+  "생수": {
+   "EN": "Bottled water"
+  },
+  "서류 · 돈": {
+   "EN": "Documents and money"
+  },
+  "선물 포장": {
+   "EN": "Gift wrap"
+  },
+  "선크림": {
+   "EN": "Sunscreen"
+  },
+  "성경": {
+   "EN": "Bible"
+  },
+  "성찬 컵": {
+   "EN": "Communion cups"
+  },
+  "성찬기": {
+   "EN": "Communion set"
+  },
+  "성탄 장식": {
+   "EN": "Christmas decorations"
+  },
+  "세면 · 위생": {
+   "EN": "Toiletries"
+  },
+  "손소독제": {
+   "EN": "Hand sanitizer"
+  },
+  "쇼핑백": {
+   "EN": "Shopping bags"
+  },
+  "수면 양말": {
+   "EN": "Sleep socks"
+  },
+  "순례": {
+   "EN": "Pilgrimage"
+  },
+  "스카프": {
+   "EN": "Scarf"
+  },
+  "스티커": {
+   "EN": "Stickers"
+  },
+  "아이": {
+   "EN": "Children"
+  },
+  "아이 간식": {
+   "EN": "Kids’ snacks"
+  },
+  "아이 상비약": {
+   "EN": "Children’s medicine"
+  },
+  "안대": {
+   "EN": "Eye mask"
+  },
+  "압축 파우치": {
+   "EN": "Compression pouches"
+  },
+  "얇은 겉옷": {
+   "EN": "Light jacket"
+  },
+  "여권": {
+   "EN": "Passport"
+  },
+  "여권 지갑": {
+   "EN": "Passport holder"
+  },
+  "여행용 세면도구": {
+   "EN": "Travel toiletries"
+  },
+  "여행용 파우치": {
+   "EN": "Travel pouches"
+  },
+  "여행자 보험 확인서": {
+   "EN": "Travel insurance papers"
+  },
+  "유아용 물티슈": {
+   "EN": "Baby wipes"
+  },
+  "이름표": {
+   "EN": "Name tags"
+  },
+  "일회용 수저": {
+   "EN": "Disposable cutlery"
+  },
+  "자물쇠": {
+   "EN": "Luggage lock"
+  },
+  "작은 크로스백": {
+   "EN": "Small crossbody bag"
+  },
+  "장거리": {
+   "EN": "Long flights"
+  },
+  "전기 주전자": {
+   "EN": "Electric kettle"
+  },
+  "전자 · 통신": {
+   "EN": "Electronics"
+  },
+  "접이식 우산": {
+   "EN": "Folding umbrella"
+  },
+  "접이식 의자": {
+   "EN": "Folding chairs"
+  },
+  "제단 초": {
+   "EN": "Altar candles"
+  },
+  "챙 넓은 모자": {
+   "EN": "Wide-brimmed hat"
+  },
+  "초": {
+   "EN": "Candles"
+  },
+  "충전 케이블": {
+   "EN": "Charging cable"
+  },
+  "캐리어": {
+   "EN": "Suitcase"
+  },
+  "캐리어 벨트": {
+   "EN": "Luggage strap"
+  },
+  "커피믹스": {
+   "EN": "Instant coffee"
+  },
+  "테이블보": {
+   "EN": "Tablecloths"
+  },
+  "편한 운동화": {
+   "EN": "Comfortable shoes"
+  },
+  "포도 주스": {
+   "EN": "Grape juice"
+  },
+  "포장 리본": {
+   "EN": "Gift ribbon"
+  },
+  "해외 결제 카드": {
+   "EN": "Card for use abroad"
+  },
+  "행주": {
+   "EN": "Dishcloths"
+  },
+  "휴대용 유모차": {
+   "EN": "Travel stroller"
+  },
+  "휴대용 칫솔": {
+   "EN": "Travel toothbrush"
+  }
+ },
  "repeat": [
   {
    "items": [
@@ -34274,6 +35319,911 @@
       "v": "식기세척기를 쓰더라도 '비자극성 세제(non-irritant detergent)'를 사용해야 하며, 광택 유지를 위해 손세척이 안전하다."
      }
     ]
+   }
+  }
+ ],
+ "trip_kit": [
+  {
+   "items": [
+    {
+     "ab": 1,
+     "h": {
+      "EN": "Check the expiry date",
+      "KO": "남은 유효기간 확인"
+     },
+     "n": {
+      "EN": "Passport",
+      "KO": "여권"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Flight and hotel confirmations",
+      "KO": "항공권과 숙소 예약 확인서"
+     },
+     "t": "BOOK"
+    },
+    {
+     "ab": 1,
+     "h": {
+      "EN": "In case it is lost",
+      "KO": "잃어버렸을 때"
+     },
+     "n": {
+      "EN": "Passport copy and photos",
+      "KO": "여권 사본과 사진"
+     },
+     "t": "DOC"
+    },
+    {
+     "ab": 1,
+     "n": {
+      "EN": "Card for use abroad and cash",
+      "KO": "해외 결제 카드와 현금"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Travel insurance",
+      "KO": "여행자 보험 가입"
+     },
+     "t": "BOOK"
+    },
+    {
+     "ab": 1,
+     "n": {
+      "EN": "Roaming or eSIM",
+      "KO": "로밍이나 eSIM 신청"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "In your carry-on",
+      "KO": "기내 가방에"
+     },
+     "n": {
+      "EN": "Regular medicine and prescriptions",
+      "KO": "평소 먹는 약과 처방전"
+     },
+     "t": "HOME"
+    },
+    {
+     "h": {
+      "EN": "Enough for each day",
+      "KO": "날수만큼"
+     },
+     "n": {
+      "EN": "Clothes and underwear",
+      "KO": "입던 옷과 속옷"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Suitcase",
+      "KO": "캐리어"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Not allowed in checked bags",
+      "KO": "부치는 짐에 넣을 수 없음"
+     },
+     "n": {
+      "EN": "Power bank",
+      "KO": "보조배터리"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Charging cable",
+      "KO": "충전 케이블"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Travel pouches",
+      "KO": "여행용 파우치"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Travel toiletries",
+      "KO": "여행용 세면도구"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Fever, stomach and diarrhea medicine, bandages",
+      "KO": "해열제, 소화제, 지사제, 밴드"
+     },
+     "n": {
+      "EN": "Medicine kit",
+      "KO": "상비약 키트"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Wet wipes",
+      "KO": "물티슈"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Hand sanitizer",
+      "KO": "손소독제"
+     },
+     "t": "BUY"
+    },
+    {
+     "ab": 1,
+     "n": {
+      "EN": "Neck pillow",
+      "KO": "목베개"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Heavy to carry",
+      "KO": "무거움"
+     },
+     "n": {
+      "EN": "Bottled water",
+      "KO": "생수"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "BASE",
+   "kind": "BASE",
+   "names": {
+    "EN": "Always",
+    "KO": "공통"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "Varies by country; check the official site",
+      "KO": "나라마다 다름, 공식 안내에서 확인"
+     },
+     "n": {
+      "EN": "Arrival card",
+      "KO": "입국 신고서 작성"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "Mosquito repellent",
+      "KO": "모기 기피제"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Sunscreen",
+      "KO": "선크림"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Waterproof pouch",
+      "KO": "방수팩"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Rash guard and swimwear",
+      "KO": "래시가드와 수영복"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Sandals",
+      "KO": "샌들"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "For strong air conditioning",
+      "KO": "냉방이 센 실내"
+     },
+     "n": {
+      "EN": "Light jacket",
+      "KO": "얇은 겉옷"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Sudden rain",
+      "KO": "갑작스러운 비"
+     },
+     "n": {
+      "EN": "Folding umbrella",
+      "KO": "접이식 우산"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Outlets vary by country",
+      "KO": "콘센트가 나라마다 다름"
+     },
+     "n": {
+      "EN": "Travel adapter",
+      "KO": "멀티 어댑터"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "SEA",
+   "kind": "PLACE",
+   "names": {
+    "EN": "Southeast Asia",
+    "KO": "동남아"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Transit card",
+      "KO": "교통카드 준비"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "100V outlets",
+      "KO": "100V 콘센트"
+     },
+     "n": {
+      "EN": "Travel adapter",
+      "KO": "멀티 어댑터"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Comfortable shoes",
+      "KO": "편한 운동화"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Folding umbrella",
+      "KO": "접이식 우산"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "JPN",
+   "kind": "PLACE",
+   "names": {
+    "EN": "Japan",
+    "KO": "일본"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "Check the UK separately",
+      "KO": "영국은 따로 확인"
+     },
+     "n": {
+      "EN": "Entry permit check",
+      "KO": "입국 허가 확인"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "Museum and church bookings",
+      "KO": "박물관과 성당 예약"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "Against pickpockets",
+      "KO": "소매치기 대비"
+     },
+     "n": {
+      "EN": "Money belt",
+      "KO": "몸에 붙이는 지갑"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Cobbled streets",
+      "KO": "돌길"
+     },
+     "n": {
+      "EN": "Comfortable shoes",
+      "KO": "편한 운동화"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Depending on the season",
+      "KO": "계절에 따라"
+     },
+     "n": {
+      "EN": "Light padded jacket",
+      "KO": "가벼운 패딩"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "For visiting churches",
+      "KO": "성당 방문"
+     },
+     "n": {
+      "EN": "Scarf",
+      "KO": "스카프"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Folding umbrella",
+      "KO": "접이식 우산"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Long flight",
+      "KO": "긴 비행"
+     },
+     "n": {
+      "EN": "In-flight slippers",
+      "KO": "기내용 슬리퍼"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "For the UK or Switzerland",
+      "KO": "영국, 스위스에 갈 때"
+     },
+     "n": {
+      "EN": "Travel adapter",
+      "KO": "멀티 어댑터"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "EUR",
+   "kind": "PLACE",
+   "names": {
+    "EN": "Europe",
+    "KO": "유럽"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "Check the official site before you leave",
+      "KO": "출발 전에 공식 안내에서 확인"
+     },
+     "n": {
+      "EN": "Entry permit application",
+      "KO": "입국 허가 신청"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "120V outlets",
+      "KO": "120V 콘센트"
+     },
+     "n": {
+      "EN": "Travel adapter",
+      "KO": "멀티 어댑터"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Long flight",
+      "KO": "긴 비행"
+     },
+     "n": {
+      "EN": "In-flight slippers",
+      "KO": "기내용 슬리퍼"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "AME",
+   "kind": "PLACE",
+   "names": {
+    "EN": "USA and Canada",
+    "KO": "미국 · 캐나다"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "From your foreign ministry",
+      "KO": "외교부 안내"
+     },
+     "n": {
+      "EN": "Travel advisory check",
+      "KO": "여행경보 확인"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "Check the official site",
+      "KO": "공식 안내에서 확인"
+     },
+     "n": {
+      "EN": "Entry permit check",
+      "KO": "입국 허가 확인"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "Wide-brimmed hat",
+      "KO": "챙 넓은 모자"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Sunscreen",
+      "KO": "선크림"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "For religious sites",
+      "KO": "종교 시설"
+     },
+     "n": {
+      "EN": "Scarf",
+      "KO": "스카프"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "For religious sites",
+      "KO": "종교 시설"
+     },
+     "n": {
+      "EN": "Long trousers",
+      "KO": "긴 바지"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Water bottle",
+      "KO": "물병"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Travel adapter",
+      "KO": "멀티 어댑터"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "MID",
+   "kind": "PLACE",
+   "names": {
+    "EN": "Israel and Jordan",
+    "KO": "이스라엘 · 요르단"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "ID card",
+      "KO": "신분증"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Folding umbrella",
+      "KO": "접이식 우산"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "HOME",
+   "kind": "PLACE",
+   "names": {
+    "EN": "Domestic",
+    "KO": "국내"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Note of hotel address and emergency contacts",
+      "KO": "숙소 주소와 비상 연락처 적어 두기"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Luggage lock",
+      "KO": "자물쇠"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "SOLO",
+   "kind": "WHO",
+   "names": {
+    "EN": "Solo",
+    "KO": "혼자"
+   }
+  },
+  {
+   "items": [],
+   "key": "PAIR",
+   "kind": "WHO",
+   "names": {
+    "EN": "Couple",
+    "KO": "부부"
+   }
+  },
+  {
+   "items": [
+    {
+     "ab": 1,
+     "n": {
+      "EN": "Child’s passport",
+      "KO": "아이 여권"
+     },
+     "t": "DOC"
+    },
+    {
+     "ab": 1,
+     "h": {
+      "EN": "When only one parent travels",
+      "KO": "부모 한 명만 갈 때"
+     },
+     "n": {
+      "EN": "Family relationship papers",
+      "KO": "가족관계 서류"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Favorite soft toy",
+      "KO": "애착 인형"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Children’s medicine",
+      "KO": "아이 상비약"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Kids’ snacks",
+      "KO": "아이 간식"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Coloring book",
+      "KO": "색칠 놀이"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Travel stroller",
+      "KO": "휴대용 유모차"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Bulky; bring only enough for the first day",
+      "KO": "부피가 큼, 첫날 쓸 것만 가져가기"
+     },
+     "n": {
+      "EN": "Diapers",
+      "KO": "기저귀"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "KID",
+   "kind": "WHO",
+   "names": {
+    "EN": "Children",
+    "KO": "아이"
+   }
+  },
+  {
+   "items": [
+    {
+     "ab": 1,
+     "n": {
+      "EN": "Prescription copy in English",
+      "KO": "처방전 영문 사본"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Reading glasses and spare glasses",
+      "KO": "돋보기와 여분 안경"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Knee support",
+      "KO": "무릎 보호대"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Weekly pill box",
+      "KO": "요일 약통"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Folding cane",
+      "KO": "접이식 지팡이"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "OLD",
+   "kind": "WHO",
+   "names": {
+    "EN": "Parents",
+    "KO": "부모님"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Participant list and emergency contacts",
+      "KO": "참가자 명단과 비상 연락망"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Name tags",
+      "KO": "이름표"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "GRP",
+   "kind": "WHO",
+   "names": {
+    "EN": "Group",
+    "KO": "단체"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Books to read",
+      "KO": "읽을 책"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Beach towel",
+      "KO": "비치 타월"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Bulky",
+      "KO": "부피가 큼"
+     },
+     "n": {
+      "EN": "Swim ring",
+      "KO": "물놀이 튜브"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "REST",
+   "kind": "AIM",
+   "names": {
+    "EN": "Relaxing",
+    "KO": "휴양"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Small crossbody bag",
+      "KO": "작은 크로스백"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "TOUR",
+   "kind": "AIM",
+   "names": {
+    "EN": "Sightseeing",
+    "KO": "관광"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "The one you own",
+      "KO": "가지고 있는 것"
+     },
+     "n": {
+      "EN": "Bible",
+      "KO": "성경"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Devotional notebook",
+      "KO": "묵상 노트"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Trekking poles",
+      "KO": "등산 스틱"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Wide-brimmed hat",
+      "KO": "챙 넓은 모자"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "PIL",
+   "kind": "AIM",
+   "names": {
+    "EN": "Pilgrimage",
+    "KO": "성지순례"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Sending papers and invitation letter",
+      "KO": "파송 서류와 초청장"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Songs and greetings in the local language",
+      "KO": "현지어 찬양과 인사말"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Outreach materials",
+      "KO": "전도용품"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Gifts to share",
+      "KO": "나눔 선물"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Heavy; buy there",
+      "KO": "무거움, 현지에서 구매"
+     },
+     "n": {
+      "EN": "Snacks to share",
+      "KO": "함께 나눌 간식"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "MIS",
+   "kind": "AIM",
+   "names": {
+    "EN": "Mission trip",
+    "KO": "선교 · 비전트립"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Business cards",
+      "KO": "명함"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Laptop and charger",
+      "KO": "노트북과 충전기"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Wrinkle-free shirt",
+      "KO": "구김 없는 셔츠"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "BIZ",
+   "kind": "AIM",
+   "names": {
+    "EN": "Business",
+    "KO": "출장"
    }
   }
  ],
