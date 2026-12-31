@@ -2,12 +2,12 @@
  "alarm": {
   "DE": {
    "EG": {
-    "at": "2026-11-09",
+    "at": "2026-12-30",
     "lv": 3,
     "nm": "Teilreisewarnung"
    },
    "LB": {
-    "at": "2026-12-09",
+    "at": "2026-12-30",
     "lv": 3,
     "nm": "Teilreisewarnung"
    },
@@ -249,8 +249,13 @@
  },
  "alarm_map": {
   "DE": {
+   "AM": {
+    "at": "2026-06-12",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
    "EG": {
-    "at": "2026-11-09",
+    "at": "2026-12-30",
     "lv": 3,
     "nm": "Teilreisewarnung"
    },
@@ -265,7 +270,7 @@
     "nm": "Teilreisewarnung"
    },
    "LB": {
-    "at": "2026-12-09",
+    "at": "2026-12-30",
     "lv": 3,
     "nm": "Teilreisewarnung"
    },
@@ -296,11 +301,23 @@
    }
   },
   "GB": {
+   "AM": {
+    "at": "2026-03-01",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/armenia"
+   },
    "EG": {
     "at": "2026-12-04",
     "lv": 3,
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/egypt"
+   },
+   "GE": {
+    "at": "2026-12-21",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/georgia"
    },
    "IL": {
     "at": "2026-12-01",
@@ -356,6 +373,12 @@
     "nm": "FCDO advises against all but essential travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/thailand"
    },
+   "TN": {
+    "at": "2026-07-24",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/tunisia"
+   },
    "TR": {
     "at": "2026-11-18",
     "lv": 3,
@@ -364,6 +387,13 @@
    }
   },
   "JP": {
+   "AM": {
+    "at": "2025-07-04",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T061_1_Detail.html"
+   },
    "CN": {
     "at": "2024-09-25",
     "lv": 1,
@@ -376,6 +406,13 @@
     "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T082_1_Detail.html"
+   },
+   "GE": {
+    "at": "2025-02-10",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T009_1_Detail.html"
    },
    "HK": {
     "at": "2021-08-27",
@@ -458,6 +495,13 @@
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T076_1_Detail.html"
    },
+   "TN": {
+    "at": "2024-07-23",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T063_1_Detail.html"
+   },
    "TR": {
     "at": "2026-12-17",
     "lv": 4,
@@ -467,6 +511,32 @@
    }
   },
   "KR": {
+   "AM": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "아제르바이잔 접경 5km 구간"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "아라라트주, 게가쿠니크주, 바요츠조르주, 슈니크주, 타부시주"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "2, 4단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "아제르바이잔 접경 5km 구간"
+   },
    "AT": {
     "lv": 1,
     "nm": "여행유의",
@@ -560,6 +630,26 @@
     "nm": "여행유의",
     "rg": "전체",
     "rm": "전 지역"
+   },
+   "GE": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "남 오세티아, 압하지아"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "남 오세티아, 압하지아"
    },
    "GR": {
     "lv": 1,
@@ -847,6 +937,32 @@
     "rg": "일부",
     "rm": "송클라 주 남부 말레이시아 접경지역, 파타니 주, 나라티왓 주, 얄라 주, 태국-캄보디아 국경 50km 이내"
    },
+   "TN": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "알제리 접경지역(까세린주 샴비산 일대 포함), 리비아 접경지역 및 크사르 길랜 이남 사막지역 전역"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "1, 3단계 지정 지역을 제외한 지역"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "튀니스와 수도권 지역/비제르트 주/나불 주/수스 주/모나스티르 주 마흐디아 주/스팍스 주/제르바 주"
+     }
+    ],
+    "rg": "일부",
+    "rm": "알제리 접경지역(까세린주 샴비산 일대 포함), 리비아 접경지역 및 크사르 길랜 이남 사막지역 전역"
+   },
    "TR": {
     "lv": 3,
     "nm": "출국권고",
@@ -881,6 +997,12 @@
    }
   },
   "US": {
+   "AM": {
+    "at": "2025-09-04",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.arm.html"
+   },
    "CN": {
     "at": "2026-10-18",
     "lv": 2,
@@ -1007,6 +1129,12 @@
     "lv": 4,
     "nm": "Level 4: Do Not Travel",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syr.html"
+   },
+   "TN": {
+    "at": "2026-05-20",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tun.html"
    },
    "TR": {
     "at": "2026-06-08",
@@ -1842,23 +1970,10 @@
  },
  "home": {
   "BOOK": {
-   "": [
-    73
-   ]
+   "": []
   },
   "REC": {
-   "": [
-    72,
-    71,
-    70,
-    69,
-    68,
-    65,
-    66,
-    74,
-    67,
-    58
-   ]
+   "": []
   }
  },
  "hot": {
@@ -2628,6 +2743,348 @@
    "d": "2026-12-30",
    "k": "OTHER",
    "l": "KO",
+   "s": "국민일보 TV",
+   "t": "20년 일해도 기본급 216만원…철도 자회사 통합 뒤에도 노동자 차별은 그대로",
+   "u": "https://kukmin.tv/2026/12/30/railway-subsidiary-workers-face-discrimination/",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "국민일보 TV",
+   "t": "한국 영화·드라마 42편 중 기후위기 말한 작품 단 1편…스크린, ‘현실 폭염’ 철저히 외면",
+   "u": "https://kukmin.tv/2026/12/30/korean-movies-ignore-climate-crisis/",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "국민일보 TV",
+   "t": "FC서울 주장 김진수, 1억1천만 원 나눔으로 재난 피해 이웃 돕는다",
+   "u": "https://kukmin.tv/2026/12/30/fc-seoul-captain-donates-disaster-relief/",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "국민일보 TV",
+   "t": "방송이 만든 신뢰가 전세사기 악몽으로…대구 120여 가구, 52억 원 보증금 피해",
+   "u": "https://kukmin.tv/2026/12/30/daegu-rental-fraud-scam-victims/",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Jerusalem: Christmas greetings among the Churches, unity in diversity",
+   "u": "https://cmc-terrasanta.org/en/media/christmas/42276/jerusalem:-christmas-greetings-among-the-churches,-unity-in-diversity",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christian Media Center (Holy Land)",
+   "t": "Nazareth celebrates the Holy Family, a sign of hope for the world",
+   "u": "https://cmc-terrasanta.org/en/media/news/42265/nazareth-celebrates-the-holy-family,-a-sign-of-hope-for-the-world",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Chicago mayor 'using Israel, Jews as a punching bag,' City Council's lone Jew says",
+   "u": "https://www.jns.org/news/u-s-news/chicago-mayor-using-israel-jews-as-a-punching-bag-city-councils-lone-jew-says",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Iranian military chief: Revenge for Khamenei's killing is 'certain'",
+   "u": "https://www.jns.org/news/world/iranian-military-chief-revenge-for-khameneis-killing-is-certain",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "German, Austrian, Indian foreign ministers to visit Israel",
+   "u": "https://www.jns.org/news/israel-news/german-austrian-indian-foreign-ministers-to-visit-israel",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel welcomes UAE decision to put flydubai co-pilot on trial",
+   "u": "https://www.jns.org/news/israel-news/israel-welcomes-uae-decision-to-put-flydubai-co-pilot-on-trial",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "‘Totally bizarre’ for Texas comptroller to demand Israel Bonds refund, expert says",
+   "u": "https://www.jns.org/news/u-s-news/totally-bizarre-for-texas-comptroller-to-demand-israel-bonds-refund-expert-says",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Opportunities, challenges for Israel with new-look UN Security Council",
+   "u": "https://www.jns.org/news/world/opportunities-challenges-for-israel-with-new-look-un-security-council",
+   "z": [
+    "HOLY",
+    "GREECE"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "The European Union’s campaign against Jewish life in Judea and Samaria",
+   "u": "https://www.jns.org/opinion/paushali-lass/the-european-unions-campaign-against-jewish-life-in-judea-and-samaria",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Lapid recalls Israel's UAE envoy, weighs his future in post",
+   "u": "https://www.jns.org/news/israel-news/lapid-recalls-israels-uae-envoy-weighs-his-future-in-post",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Iran blames Israel for killing scientist near Tehran",
+   "u": "https://www.jns.org/news/world/iran-blames-israel-for-killing-scientist-near-tehran",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "An Iranian Christian’s journey from prison to a mission supporting Israel",
+   "u": "https://www.christianpost.com/news/an-iranians-journey-from-prison-to-a-mission-supporting-israel.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Vatican confirms dog is living at the papal residence",
+   "u": "https://www.christianpost.com/news/vatican-confirms-dog-is-living-at-the-papal-residence.html",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christianity Today",
+   "t": "The Glory of God and the Good of Reputation",
+   "u": "https://www.christianitytoday.com/2026/12/glory-of-god-good-of-reputation-honor-theology/",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "부르키나파소 복음주의 교계, 새 연합기구 출범… 교회 자율규제 강화",
+   "u": "https://www.christiantoday.co.kr/news/379665",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "필한선협, 마닐라서 성탄·송년 행사… 선교사와 가족 300여 명 참석",
+   "u": "https://www.christiandaily.co.kr/news/170162",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "서울연회를 넘어 한국 감리교회 전체로… 사순절 기도운동 다시 시작",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54340",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "전주새중앙교회 성탄축하예배 \"가장 낮은 곳 오신 예수\"",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468125",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "데일리굿뉴스",
+   "t": "\"영광서 열린 외국인 노동자 위안 행사\" 오병이어 사랑의 잔치 열려",
+   "u": "https://www.goodnews1.com/news/articleView.html?idxno=468124",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "하이델베르크 요리문답 역시 칼빈을 충실하게 계승",
+   "u": "https://www.christiantoday.co.kr/news/379646",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "평안교회 임직예배 “세상 영광 내려놓고 예수 그리스도 닮아가야”",
+   "u": "https://www.christiandaily.co.kr/news/170096",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "트럼프 쿠바 공습, 정권 교체 압박 강화하나… 쿠바, 미국과 외교 관계 단절 선언",
+   "u": "https://www.christiandaily.co.kr/news/170083",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "뉴스앤조이",
+   "t": "\"동서울노회, 대법 확정판결 짓밟아\"…오정현 목사 원로 추대 규탄",
+   "u": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401027",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "뉴스앤조이",
+   "t": "예장합동 동서울노회, 오정현 목사 원로 추대",
+   "u": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401026",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "베이징 가전교회 최헌봉 목사, 中 감옥서 ‘17주 구금’",
+   "u": "https://www.christiandaily.co.kr/news/170158",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "기장 “무안공항 제주항공 참사 2주기… 진실 규명 촉구”",
+   "u": "https://www.christiandaily.co.kr/news/170156",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독일보 : Top News",
+   "t": "파르란도오케스트라, 대구서 독거노인·노숙인 위한 송년음악회 개최",
+   "u": "https://www.christiandaily.co.kr/news/170142",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "OTHER",
+   "l": "KO",
    "s": "데일리굿뉴스",
    "t": "도너패밀리 30명, 서울대공원서 산림치유 및 장기기증 홍보캠페인",
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=465470",
@@ -2721,6 +3178,28 @@
    "u": "https://www.evangeliques.info/2026/10/22/brian-welch-korn-dedicace-paris/",
    "z": [
     "REFORM"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christianity Daily",
+   "t": "Bethlehem’s Nativity Grotto Reveals Older Origins During First Restoration in 600 Years",
+   "u": "https://www.christianitydaily.com/news/bethlehems-nativity-grotto-reveals-older-origins-during-first-re.html",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2026-12-29",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "RNS » Feed",
+   "t": "Strikes on Cuba highlight challenges of Vatican diplomacy in the Trump era",
+   "u": "https://religionnews.com/2026/12/29/cuba-strikes-highlight-challenges-of-vatican-diplomacy-in-the-trump-era/",
+   "z": [
+    "EUROPE"
    ]
   },
   {
@@ -4463,370 +4942,6 @@
    "z": [
     "HOLY"
    ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot’s disastrous committee appointments",
-   "u": "https://www.jns.org/opinion/morton-a-klein/eisenkots-disastrous-committee-appointments",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Trump downplays Turkish threat to Israel with Erdoğan assurances, expert says",
-   "u": "https://www.jns.org/news/u-s-news/trump-downplays-turkish-threat-to-israel-with-erdogan-assurances-expert-says",
-   "z": [
-    "HOLY",
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Lapid, sports minister discuss return of international competitions to Israel",
-   "u": "https://www.jns.org/news/israel-news/lapid-sports-minister-discuss-return-of-international-competitions-to-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot touches down in Israel after Trump meeting",
-   "u": "https://www.jns.org/news/israel-news/eisenkot-touches-down-in-israel-after-trump-meeting",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Distance doesn't grant Israel's enemies 'immunity,' Liberman tells IAF grads",
-   "u": "https://www.jns.org/news/israel-news/distance-doesnt-grant-israels-enemies-immunity-liberman-tells-iaf-grads",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Eisenkot is the new kid on the block—but he comes prepared",
-   "u": "https://www.jns.org/analysis/eisenkot-is-the-new-kid-on-the-block-but-he-comes-prepared",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Undercover Israeli forces arrest five terror suspects in Samaria",
-   "u": "https://www.jns.org/news/israel-news/undercover-israeli-forces-arrest-five-terror-suspects-in-samaria",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Former DM Katz: 'Ground will shake' if Israel pulls out of Syria security zone",
-   "u": "https://www.jns.org/news/israel-news/former-dm-katz-ground-will-shake-if-israel-pulls-out-of-syria-security-zone",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Archaeology Magazine",
-   "t": "750-Year-Old Persian Lime Identified in Israel",
-   "u": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "트럼프, 이스라엘 새 총리와 첫 회담… 이란 대응·가자 평화안 등 논의",
-   "u": "https://www.christiantoday.co.kr/news/379531",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "PILGRIM",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "'성탄의 땅' 이스라엘…12월 순례객 14만 명 방문 전망",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467891",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "트럼프, 이스라엘 새 총리와 첫 회담…\"이란 공격 당장 계획 없어\"",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467883",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "pro Medienmagazin",
-   "t": "Lateinischer Patriarch von Jerusalem besucht Gaza",
-   "u": "https://www.pro-medienmagazin.de/lateinischer-patriarch-von-jerusalem-besucht-gaza/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독교타임즈",
-   "t": "성지 예루살렘, 나사렛, 베들레헴 등지 크리스마스 축제 펼친다",
-   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60936",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Evangeliques.info",
-   "t": "Les Églises évangéliques d’Israël fêtent les 20 ans de leur Convention, et espèrent toujours être reconnues par l’État",
-   "u": "https://www.evangeliques.info/2026/12/23/eglises-evangeliques-israel-20-ans/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Is Israel experiencing its own Jan. 6? How religion is shaping Netanyahu’s protest movement.",
-   "u": "https://religionnews.com/2026/12/23/is-israel-experiencing-its-own-jan-6-how-religion-is-shaping-netanyahus-protest-movement/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-23",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "요르단, 기독교인 10명 숨진 교회 총격 사건 범인 3명 사형",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467866",
-   "z": [
-    "JORDAN"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Franciscans in the Holy Land: the liturgy at the heart of their presence",
-   "u": "https://cmc-terrasanta.org/en/media/news/42241/franciscans-in-the-holy-land:-the-liturgy-at-the-heart-of-their-presence",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Info Chrétienne Flux",
-   "t": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
-   "u": "https://www.infochretienne.com/articles/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-larcheveque-de-paris/",
-   "z": [
-    "REFORM"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "뉴스앤조이",
-   "t": "동서울노회, 12월 29일 임시노회서 오정현 목사 원로 추대 안건 다룬다",
-   "u": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401011",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독일보 : Top News",
-   "t": "알턴 경, 홍콩 민주화 인사 지미 라이·조슈아 웡 석방 위해 지속적인 노력 약속",
-   "u": "https://www.christiandaily.co.kr/news/169682",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독일보 : Top News",
-   "t": "대구 독거노인·노숙인 대상 ‘사랑 나눔 송년음악회’ 29일 개최",
-   "u": "https://www.christiandaily.co.kr/news/169680",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독교타임즈",
-   "t": "협성대·화성시연구원, 107만 화성의 미래 설계 위해 협력",
-   "u": "https://www.kmctimes.com/news/articleView.html?idxno=60930",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "당당뉴스 - 전체기사",
-   "t": "파리는 언제나 축제",
-   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54267",
-   "z": [
-    "REFORM"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "무단 공사 목포 근대 상가주택, 국가유산 지위 박탈",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467824",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "‘구금’ 中 베이징 가전교회 최헌봉 목사 위한 12월 넷째 주 중보기도",
-   "u": "https://www.christiantoday.co.kr/news/379504",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "코스닥 '승강제' 세부안 내년 상반기 마련",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467851",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "서울 종로구, 경복궁 주변 '은하수 트리벨트' 점등",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467849",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "FR",
-   "s": "Réforme",
-   "t": "Strasbourg : l’organiste de Saint-Guillaume réintégré",
-   "u": "https://www.reforme.net/actualites/strasbourg-lorganiste-de-saint-guillaume-reintegre/",
-   "z": [
-    "REFORM"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "Israel’s prime minister condemns anti-government protest that turned violent",
-   "u": "https://religionnews.com/2026/12/22/israels-prime-minister-condemns-anti-government-protest-that-turned-violent/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "RNS » Feed",
-   "t": "A Vatican Nativity inspired by Hindu art seen by some as blasphemous",
-   "u": "https://religionnews.com/2026/12/22/a-vatican-nativity-inspired-by-hindu-art-seen-by-some-as-blasphemous/",
-   "z": [
-    "EUROPE"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Deutscher Botschafter feiert 50 Jahre militärisches Verbindungsbüro",
-   "u": "https://www.israelnetz.com/deutscher-botschafter-feiert-50-jahre-militaerisches-verbindungsbuero/",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-22",
-   "k": "OTHER",
-   "l": "DE",
-   "s": "Israelnetz",
-   "t": "Großbritannien: Verhaftungen wegen Terror sechsmal höher als in der EU",
-   "u": "https://www.israelnetz.com/grossbritannien-verhaftungen-wegen-terror-sechsmal-hoeher-als-in-der-eu/",
-   "z": [
-    "HOLY"
-   ]
   }
  ],
  "pnews_zones": [
@@ -4835,13 +4950,6 @@
    "names": {
     "EN": "Around Jerusalem",
     "KO": "예루살렘 주변"
-   }
-  },
-  {
-   "code": "JORDAN",
-   "names": {
-    "EN": "Jordan",
-    "KO": "요르단"
    }
   },
   {
@@ -4861,8 +4969,8 @@
   {
    "code": "GREECE",
    "names": {
-    "EN": "Greece",
-    "KO": "그리스"
+    "EN": "Greece · Cyprus",
+    "KO": "그리스 · 키프로스"
    }
   },
   {
@@ -7970,6 +8078,8265 @@
    }
   }
  ],
+ "trip_base": {
+  "cur": {
+   "AED": {
+    "EN": "UAE dirhams",
+    "KO": "아랍에미리트 디르함"
+   },
+   "AFN": {
+    "EN": "Afghan Afghanis",
+    "KO": "아프가니스탄 아프가니"
+   },
+   "ALL": {
+    "EN": "Albanian lekë",
+    "KO": "알바니아 레크"
+   },
+   "AMD": {
+    "EN": "Armenian drams",
+    "KO": "아르메니아 드람"
+   },
+   "AOA": {
+    "EN": "Angolan kwanzas",
+    "KO": "앙골라 콴자"
+   },
+   "ARS": {
+    "EN": "Argentine pesos",
+    "KO": "아르헨티나 페소"
+   },
+   "AUD": {
+    "EN": "Australian dollars",
+    "KO": "호주 달러"
+   },
+   "AWG": {
+    "EN": "Aruban florin",
+    "KO": "아루바 플로린"
+   },
+   "AZN": {
+    "EN": "Azerbaijani manats",
+    "KO": "아제르바이잔 마나트"
+   },
+   "BAM": {
+    "EN": "Bosnia-Herzegovina convertible marks",
+    "KO": "보스니아-헤르체고비나 태환 마르크"
+   },
+   "BBD": {
+    "EN": "Barbadian dollars",
+    "KO": "바베이도스 달러"
+   },
+   "BDT": {
+    "EN": "Bangladeshi takas",
+    "KO": "방글라데시 타카"
+   },
+   "BHD": {
+    "EN": "Bahraini dinars",
+    "KO": "바레인 디나르"
+   },
+   "BIF": {
+    "EN": "Burundian francs",
+    "KO": "부룬디 프랑"
+   },
+   "BMD": {
+    "EN": "Bermudan dollars",
+    "KO": "버뮤다 달러"
+   },
+   "BND": {
+    "EN": "Brunei dollars",
+    "KO": "부루나이 달러"
+   },
+   "BOB": {
+    "EN": "Bolivian bolivianos",
+    "KO": "볼리비아 볼리비아노"
+   },
+   "BRL": {
+    "EN": "Brazilian reals",
+    "KO": "브라질 레알"
+   },
+   "BSD": {
+    "EN": "Bahamian dollars",
+    "KO": "바하마 달러"
+   },
+   "BTN": {
+    "EN": "Bhutanese ngultrums",
+    "KO": "부탄 눌투눔"
+   },
+   "BWP": {
+    "EN": "Botswanan pulas",
+    "KO": "보츠와나 풀라"
+   },
+   "BYN": {
+    "EN": "Belarusian rubles",
+    "KO": "벨라루스 루블"
+   },
+   "BZD": {
+    "EN": "Belize dollars",
+    "KO": "벨리즈 달러"
+   },
+   "CAD": {
+    "EN": "Canadian dollars",
+    "KO": "캐나다 달러"
+   },
+   "CDF": {
+    "EN": "Congolese francs",
+    "KO": "콩고 프랑"
+   },
+   "CHF": {
+    "EN": "Swiss francs",
+    "KO": "스위스 프랑"
+   },
+   "CLP": {
+    "EN": "Chilean pesos",
+    "KO": "칠레 페소"
+   },
+   "CNY": {
+    "EN": "Chinese yuan",
+    "KO": "중국 위안화"
+   },
+   "COP": {
+    "EN": "Colombian pesos",
+    "KO": "콜롬비아 페소"
+   },
+   "CRC": {
+    "EN": "Costa Rican colóns",
+    "KO": "코스타리카 콜론"
+   },
+   "CUP": {
+    "EN": "Cuban pesos",
+    "KO": "쿠바 페소"
+   },
+   "CVE": {
+    "EN": "Cape Verdean escudos",
+    "KO": "카보베르데 에스쿠도"
+   },
+   "CZK": {
+    "EN": "Czech korunas",
+    "KO": "체코 코루나"
+   },
+   "DJF": {
+    "EN": "Djiboutian francs",
+    "KO": "지부티 프랑"
+   },
+   "DKK": {
+    "EN": "Danish kroner",
+    "KO": "덴마크 크로네"
+   },
+   "DOP": {
+    "EN": "Dominican pesos",
+    "KO": "도미니카 페소"
+   },
+   "DZD": {
+    "EN": "Algerian dinars",
+    "KO": "알제리 디나르"
+   },
+   "EGP": {
+    "EN": "Egyptian pounds",
+    "KO": "이집트 파운드"
+   },
+   "ERN": {
+    "EN": "Eritrean nakfas",
+    "KO": "에리트레아 낙파"
+   },
+   "ETB": {
+    "EN": "Ethiopian birrs",
+    "KO": "에티오피아 비르"
+   },
+   "EUR": {
+    "EN": "euros",
+    "KO": "유로"
+   },
+   "FJD": {
+    "EN": "Fijian dollars",
+    "KO": "피지 달러"
+   },
+   "FKP": {
+    "EN": "Falkland Islands pounds",
+    "KO": "포클랜드제도 파운드"
+   },
+   "GBP": {
+    "EN": "British pounds",
+    "KO": "영국 파운드"
+   },
+   "GEL": {
+    "EN": "Georgian laris",
+    "KO": "조지아 라리"
+   },
+   "GHS": {
+    "EN": "Ghanaian cedis",
+    "KO": "가나 세디"
+   },
+   "GMD": {
+    "EN": "Gambian dalasis",
+    "KO": "감비아 달라시"
+   },
+   "GNF": {
+    "EN": "Guinean francs",
+    "KO": "기니 프랑"
+   },
+   "GTQ": {
+    "EN": "Guatemalan quetzals",
+    "KO": "과테말라 케트살"
+   },
+   "GYD": {
+    "EN": "Guyanaese dollars",
+    "KO": "가이아나 달러"
+   },
+   "HKD": {
+    "EN": "Hong Kong dollars",
+    "KO": "홍콩 달러"
+   },
+   "HNL": {
+    "EN": "Honduran lempiras",
+    "KO": "온두라스 렘피라"
+   },
+   "HTG": {
+    "EN": "Haitian gourdes",
+    "KO": "아이티 구르드"
+   },
+   "HUF": {
+    "EN": "Hungarian forints",
+    "KO": "헝가리 포린트"
+   },
+   "IDR": {
+    "EN": "Indonesian rupiahs",
+    "KO": "인도네시아 루피아"
+   },
+   "ILS": {
+    "EN": "Israeli new shekels",
+    "KO": "이스라엘 신권 세켈"
+   },
+   "INR": {
+    "EN": "Indian rupees",
+    "KO": "인도 루피"
+   },
+   "IQD": {
+    "EN": "Iraqi dinars",
+    "KO": "이라크 디나르"
+   },
+   "IRR": {
+    "EN": "Iranian rials",
+    "KO": "이란 리얄"
+   },
+   "ISK": {
+    "EN": "Icelandic krónur",
+    "KO": "아이슬란드 크로나"
+   },
+   "JMD": {
+    "EN": "Jamaican dollars",
+    "KO": "자메이카 달러"
+   },
+   "JOD": {
+    "EN": "Jordanian dinars",
+    "KO": "요르단 디나르"
+   },
+   "JPY": {
+    "EN": "Japanese yen",
+    "KO": "일본 엔화"
+   },
+   "KES": {
+    "EN": "Kenyan shillings",
+    "KO": "케냐 실링"
+   },
+   "KGS": {
+    "EN": "Kyrgyz soms",
+    "KO": "키르기스스탄 솜"
+   },
+   "KHR": {
+    "EN": "Cambodian riels",
+    "KO": "캄보디아 리엘"
+   },
+   "KMF": {
+    "EN": "Comorian francs",
+    "KO": "코모르 프랑"
+   },
+   "KPW": {
+    "EN": "North Korean won",
+    "KO": "조선 민주주의 인민 공화국 원"
+   },
+   "KRW": {
+    "EN": "South Korean won",
+    "KO": "대한민국 원"
+   },
+   "KWD": {
+    "EN": "Kuwaiti dinars",
+    "KO": "쿠웨이트 디나르"
+   },
+   "KYD": {
+    "EN": "Cayman Islands dollars",
+    "KO": "케이맨 제도 달러"
+   },
+   "KZT": {
+    "EN": "Kazakhstani tenges",
+    "KO": "카자흐스탄 텡게"
+   },
+   "LAK": {
+    "EN": "Laotian kips",
+    "KO": "라오스 키프"
+   },
+   "LBP": {
+    "EN": "Lebanese pounds",
+    "KO": "레바논 파운드"
+   },
+   "LKR": {
+    "EN": "Sri Lankan rupees",
+    "KO": "스리랑카 루피"
+   },
+   "LRD": {
+    "EN": "Liberian dollars",
+    "KO": "라이베리아 달러"
+   },
+   "LYD": {
+    "EN": "Libyan dinars",
+    "KO": "리비아 디나르"
+   },
+   "MAD": {
+    "EN": "Moroccan dirhams",
+    "KO": "모로코 디르함"
+   },
+   "MDL": {
+    "EN": "Moldovan lei",
+    "KO": "몰도바 레이"
+   },
+   "MGA": {
+    "EN": "Malagasy ariaries",
+    "KO": "마다가스카르 아리아리"
+   },
+   "MKD": {
+    "EN": "Macedonian denari",
+    "KO": "마케도니아 디나르"
+   },
+   "MMK": {
+    "EN": "Myanmar kyats",
+    "KO": "미얀마 키얏"
+   },
+   "MNT": {
+    "EN": "Mongolian tugriks",
+    "KO": "몽골 투그릭"
+   },
+   "MOP": {
+    "EN": "Macanese patacas",
+    "KO": "마카오 파타카"
+   },
+   "MRU": {
+    "EN": "Mauritanian ouguiyas",
+    "KO": "모리타니 우기야"
+   },
+   "MUR": {
+    "EN": "Mauritian rupees",
+    "KO": "모리셔스 루피"
+   },
+   "MVR": {
+    "EN": "Maldivian rufiyaas",
+    "KO": "몰디브 제도 루피아"
+   },
+   "MWK": {
+    "EN": "Malawian kwachas",
+    "KO": "말라위 콰차"
+   },
+   "MXN": {
+    "EN": "Mexican pesos",
+    "KO": "멕시코 페소"
+   },
+   "MYR": {
+    "EN": "Malaysian ringgits",
+    "KO": "말레이시아 링깃"
+   },
+   "MZN": {
+    "EN": "Mozambican meticals",
+    "KO": "모잠비크 메티칼"
+   },
+   "NAD": {
+    "EN": "Namibian dollars",
+    "KO": "나미비아 달러"
+   },
+   "NGN": {
+    "EN": "Nigerian nairas",
+    "KO": "나이지리아 나이라"
+   },
+   "NIO": {
+    "EN": "Nicaraguan córdobas",
+    "KO": "니카라과 코르도바"
+   },
+   "NOK": {
+    "EN": "Norwegian kroner",
+    "KO": "노르웨이 크로네"
+   },
+   "NPR": {
+    "EN": "Nepalese rupees",
+    "KO": "네팔 루피"
+   },
+   "NZD": {
+    "EN": "New Zealand dollars",
+    "KO": "뉴질랜드 달러"
+   },
+   "OMR": {
+    "EN": "Omani rials",
+    "KO": "오만 리알"
+   },
+   "PAB": {
+    "EN": "Panamanian balboas",
+    "KO": "파나마 발보아"
+   },
+   "PEN": {
+    "EN": "Peruvian soles",
+    "KO": "페루 솔"
+   },
+   "PGK": {
+    "EN": "Papua New Guinean kina",
+    "KO": "파푸아뉴기니 키나"
+   },
+   "PHP": {
+    "EN": "Philippine pesos",
+    "KO": "필리핀 페소"
+   },
+   "PKR": {
+    "EN": "Pakistani rupees",
+    "KO": "파키스탄 루피"
+   },
+   "PLN": {
+    "EN": "Polish zlotys",
+    "KO": "폴란드 즈워티"
+   },
+   "PYG": {
+    "EN": "Paraguayan guaranis",
+    "KO": "파라과이 과라니"
+   },
+   "QAR": {
+    "EN": "Qatari riyals",
+    "KO": "카타르 리얄"
+   },
+   "RON": {
+    "EN": "Romanian lei",
+    "KO": "루마니아 레우"
+   },
+   "RSD": {
+    "EN": "Serbian dinars",
+    "KO": "세르비아 디나르"
+   },
+   "RUB": {
+    "EN": "Russian rubles",
+    "KO": "러시아 루블"
+   },
+   "RWF": {
+    "EN": "Rwandan francs",
+    "KO": "르완다 프랑"
+   },
+   "SAR": {
+    "EN": "Saudi riyals",
+    "KO": "사우디아라비아 리얄"
+   },
+   "SBD": {
+    "EN": "Solomon Islands dollars",
+    "KO": "솔로몬 제도 달러"
+   },
+   "SCR": {
+    "EN": "Seychellois rupees",
+    "KO": "세이셸 루피"
+   },
+   "SDG": {
+    "EN": "Sudanese pounds",
+    "KO": "수단 파운드"
+   },
+   "SEK": {
+    "EN": "Swedish kronor",
+    "KO": "스웨덴 크로나"
+   },
+   "SGD": {
+    "EN": "Singapore dollars",
+    "KO": "싱가포르 달러"
+   },
+   "SHP": {
+    "EN": "St. Helena pounds",
+    "KO": "세인트헬레나 파운드"
+   },
+   "SLE": {
+    "EN": "Sierra Leonean leones",
+    "KO": "시에라리온 리온"
+   },
+   "SOS": {
+    "EN": "Somali shillings",
+    "KO": "소말리아 실링"
+   },
+   "SRD": {
+    "EN": "Surinamese dollars",
+    "KO": "수리남 달러"
+   },
+   "SSP": {
+    "EN": "South Sudanese pounds",
+    "KO": "남수단 파운드"
+   },
+   "STN": {
+    "EN": "São Tomé & Príncipe dobras",
+    "KO": "상투메 프린시페 도브라"
+   },
+   "SYP": {
+    "EN": "Syrian pounds",
+    "KO": "시리아 파운드"
+   },
+   "SZL": {
+    "EN": "Swazi emalangeni",
+    "KO": "스와질란드 릴랑게니"
+   },
+   "THB": {
+    "EN": "Thai baht",
+    "KO": "태국 바트"
+   },
+   "TJS": {
+    "EN": "Tajikistani somonis",
+    "KO": "타지키스탄 소모니"
+   },
+   "TMT": {
+    "EN": "Turkmenistani manat",
+    "KO": "투르크메니스탄 마나트"
+   },
+   "TND": {
+    "EN": "Tunisian dinars",
+    "KO": "튀니지 디나르"
+   },
+   "TOP": {
+    "EN": "Tongan paʻanga",
+    "KO": "통가 파앙가"
+   },
+   "TRY": {
+    "EN": "Turkish Lira",
+    "KO": "튀르키예 리라"
+   },
+   "TTD": {
+    "EN": "Trinidad & Tobago dollars",
+    "KO": "트리니다드 토바고 달러"
+   },
+   "TWD": {
+    "EN": "New Taiwan dollars",
+    "KO": "신 타이완 달러"
+   },
+   "TZS": {
+    "EN": "Tanzanian shillings",
+    "KO": "탄자니아 실링"
+   },
+   "UAH": {
+    "EN": "Ukrainian hryvnias",
+    "KO": "우크라이나 그리브나"
+   },
+   "UGX": {
+    "EN": "Ugandan shillings",
+    "KO": "우간다 실링"
+   },
+   "USD": {
+    "EN": "US dollars",
+    "KO": "미국 달러"
+   },
+   "UYU": {
+    "EN": "Uruguayan pesos",
+    "KO": "우루과이 페소"
+   },
+   "UZS": {
+    "EN": "Uzbekistani som",
+    "KO": "우즈베키스탄 숨"
+   },
+   "VES": {
+    "EN": "Venezuelan bolívars",
+    "KO": "베네수엘라 볼리바르"
+   },
+   "VND": {
+    "EN": "Vietnamese dong",
+    "KO": "베트남 동"
+   },
+   "VUV": {
+    "EN": "Vanuatu vatus",
+    "KO": "바누아투 바투"
+   },
+   "WST": {
+    "EN": "Samoan tala",
+    "KO": "서 사모아 탈라"
+   },
+   "XAF": {
+    "EN": "Central African CFA francs",
+    "KO": "중앙아프리카 CFA 프랑"
+   },
+   "XCD": {
+    "EN": "East Caribbean dollars",
+    "KO": "동카리브 달러"
+   },
+   "XCG": {
+    "EN": "Caribbean guilders",
+    "KO": "카리브 길더"
+   },
+   "XOF": {
+    "EN": "West African CFA francs",
+    "KO": "서아프리카 CFA 프랑"
+   },
+   "XPF": {
+    "EN": "CFP francs",
+    "KO": "CFP 프랑"
+   },
+   "YER": {
+    "EN": "Yemeni rials",
+    "KO": "예멘 리알"
+   },
+   "ZAR": {
+    "EN": "South African rand",
+    "KO": "남아프리카 랜드"
+   },
+   "ZMW": {
+    "EN": "Zambian kwachas",
+    "KO": "잠비아 콰차"
+   },
+   "ZWG": {
+    "EN": "Zimbabwean gold",
+    "KO": "짐바브웨 골드"
+   }
+  },
+  "free": [
+   "AT",
+   "BE",
+   "BG",
+   "CH",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "IT",
+   "LI",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
+  "gov": {
+   "AE": "https://u.ae/en/information-and-services/visa-and-emirates-id",
+   "AT": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "AU": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
+   "BE": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "BG": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "CA": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html",
+   "CH": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "CN": "https://en.nia.gov.cn/",
+   "CZ": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "DE": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "DK": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "EE": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "EG": "https://visa2egypt.gov.eg/",
+   "ES": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "FI": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "FR": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "GB": "https://www.gov.uk/check-uk-visa",
+   "GR": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "GU": "https://travel.state.gov/content/travel/en/us-visas.html",
+   "HK": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "HR": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "HU": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "ID": "https://evisa.imigrasi.go.id/",
+   "IL": "https://israel-entry.piba.gov.il/",
+   "IS": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "IT": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "JP": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+   "KH": "https://www.evisa.gov.kh/",
+   "KR": "https://www.k-eta.go.kr/",
+   "LA": "https://laoevisa.gov.la/",
+   "LI": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "LT": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "LU": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "LV": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "MN": "https://evisa.mn/en",
+   "MO": "https://www.fsm.gov.mo/psp/eng/main.html",
+   "MT": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "MY": "https://www.imi.gov.my/",
+   "NL": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "NO": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "NZ": "https://www.immigration.govt.nz/",
+   "PH": "https://immigration.gov.ph/",
+   "PL": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "PT": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "RO": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "SE": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "SG": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements",
+   "SI": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "SK": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/eu-visa-policy_en",
+   "TH": "https://www.thaievisa.go.th/",
+   "TR": "https://www.evisa.gov.tr/en/",
+   "TW": "https://www.boca.gov.tw/mp-2.html",
+   "US": "https://travel.state.gov/content/travel/en/us-visas.html",
+   "VN": "https://evisa.gov.vn/"
+  },
+  "land": {
+   "AD": {
+    "c": "EUR",
+    "n": {
+     "EN": "Andorra",
+     "KO": "안도라"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 1.5,
+    "y": 42.5
+   },
+   "AE": {
+    "c": "AED",
+    "n": {
+     "EN": "United Arab Emirates",
+     "KO": "아랍에미리트"
+    },
+    "s": "G",
+    "v": 230,
+    "x": 54.5,
+    "y": 23.5
+   },
+   "AF": {
+    "c": "AFN",
+    "n": {
+     "EN": "Afghanistan",
+     "KO": "아프가니스탄"
+    },
+    "s": "CF",
+    "v": 220,
+    "w": 1,
+    "x": 66.5,
+    "y": 34.2
+   },
+   "AG": {
+    "c": "XCD",
+    "n": {
+     "EN": "Antigua & Barbuda",
+     "KO": "앤티가 바부다"
+    },
+    "s": "AB",
+    "v": 230,
+    "x": -61.8,
+    "y": 17.4
+   },
+   "AI": {
+    "c": "XCD",
+    "n": {
+     "EN": "Anguilla",
+     "KO": "앵귈라"
+    },
+    "s": "A",
+    "v": 120,
+    "x": -63.0,
+    "y": 18.2
+   },
+   "AL": {
+    "c": "ALL",
+    "n": {
+     "EN": "Albania",
+     "KO": "알바니아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 20.1,
+    "y": 40.7
+   },
+   "AM": {
+    "c": "AMD",
+    "n": {
+     "EN": "Armenia",
+     "KO": "아르메니아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 44.8,
+    "y": 40.5
+   },
+   "AO": {
+    "c": "AOA",
+    "n": {
+     "EN": "Angola",
+     "KO": "앙골라"
+    },
+    "s": "C",
+    "v": 220,
+    "x": 18.0,
+    "y": -12.2
+   },
+   "AR": {
+    "c": "ARS",
+    "n": {
+     "EN": "Argentina",
+     "KO": "아르헨티나"
+    },
+    "s": "I",
+    "v": 220,
+    "w": 1,
+    "x": -64.2,
+    "y": -33.5
+   },
+   "AS": {
+    "c": "USD",
+    "n": {
+     "EN": "American Samoa",
+     "KO": "아메리칸 사모아"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -170.7,
+    "y": -14.3
+   },
+   "AT": {
+    "c": "EUR",
+    "n": {
+     "EN": "Austria",
+     "KO": "오스트리아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 14.1,
+    "y": 47.5
+   },
+   "AU": {
+    "c": "AUD",
+    "n": {
+     "EN": "Australia",
+     "KO": "오스트레일리아"
+    },
+    "s": "I",
+    "v": 230,
+    "w": 1,
+    "x": 134.0,
+    "y": -24.1
+   },
+   "AW": {
+    "c": "AWG",
+    "n": {
+     "EN": "Aruba",
+     "KO": "아루바"
+    },
+    "s": "ABF",
+    "v": 127,
+    "x": -70.0,
+    "y": 12.5
+   },
+   "AX": {
+    "c": "EUR",
+    "n": {
+     "EN": "Åland Islands",
+     "KO": "올란드 제도"
+    },
+    "w": 1,
+    "x": 19.9,
+    "y": 60.2
+   },
+   "AZ": {
+    "c": "AZN",
+    "n": {
+     "EN": "Azerbaijan",
+     "KO": "아제르바이잔"
+    },
+    "s": "CF",
+    "v": 220,
+    "w": 1,
+    "x": 47.2,
+    "y": 40.4
+   },
+   "BA": {
+    "c": "BAM",
+    "n": {
+     "EN": "Bosnia & Herzegovina",
+     "KO": "보스니아 헤르체고비나"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 18.1,
+    "y": 44.1
+   },
+   "BB": {
+    "c": "BBD",
+    "n": {
+     "EN": "Barbados",
+     "KO": "바베이도스"
+    },
+    "s": "AB",
+    "v": 115,
+    "x": -59.6,
+    "y": 13.2
+   },
+   "BD": {
+    "c": "BDT",
+    "n": {
+     "EN": "Bangladesh",
+     "KO": "방글라데시"
+    },
+    "s": "CDG",
+    "v": 220,
+    "x": 89.7,
+    "y": 24.2
+   },
+   "BE": {
+    "c": "EUR",
+    "n": {
+     "EN": "Belgium",
+     "KO": "벨기에"
+    },
+    "s": "CE",
+    "v": 230,
+    "w": 1,
+    "x": 4.8,
+    "y": 50.8
+   },
+   "BF": {
+    "c": "XOF",
+    "n": {
+     "EN": "Burkina Faso",
+     "KO": "부르키나파소"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": -1.4,
+    "y": 12.7
+   },
+   "BG": {
+    "c": "EUR",
+    "n": {
+     "EN": "Bulgaria",
+     "KO": "불가리아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 25.2,
+    "y": 42.5
+   },
+   "BH": {
+    "c": "BHD",
+    "n": {
+     "EN": "Bahrain",
+     "KO": "바레인"
+    },
+    "s": "G",
+    "v": 230,
+    "x": 50.6,
+    "y": 26.1
+   },
+   "BI": {
+    "c": "BIF",
+    "n": {
+     "EN": "Burundi",
+     "KO": "부룬디"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 29.9,
+    "y": -3.3
+   },
+   "BJ": {
+    "c": "XOF",
+    "n": {
+     "EN": "Benin",
+     "KO": "베냉"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 2.4,
+    "y": 10.3
+   },
+   "BL": {
+    "c": "EUR",
+    "n": {
+     "EN": "St. Barthélemy",
+     "KO": "생바르텔레미"
+    },
+    "x": -62.8,
+    "y": 17.9
+   },
+   "BM": {
+    "c": "BMD",
+    "n": {
+     "EN": "Bermuda",
+     "KO": "버뮤다"
+    },
+    "s": "AB",
+    "v": 120,
+    "w": 1,
+    "x": -64.8,
+    "y": 32.3
+   },
+   "BN": {
+    "c": "BND",
+    "n": {
+     "EN": "Brunei",
+     "KO": "브루나이"
+    },
+    "s": "G",
+    "v": 240,
+    "x": 114.6,
+    "y": 4.4
+   },
+   "BO": {
+    "c": "BOB",
+    "n": {
+     "EN": "Bolivia",
+     "KO": "볼리비아"
+    },
+    "s": "AC",
+    "v": 230,
+    "x": -64.6,
+    "y": -16.7
+   },
+   "BR": {
+    "c": "BRL",
+    "n": {
+     "EN": "Brazil",
+     "KO": "브라질"
+    },
+    "s": "CN",
+    "v": 220,
+    "x": -49.6,
+    "y": -12.1
+   },
+   "BS": {
+    "c": "BSD",
+    "n": {
+     "EN": "Bahamas",
+     "KO": "바하마"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -77.1,
+    "y": 26.4
+   },
+   "BT": {
+    "c": "BTN",
+    "n": {
+     "EN": "Bhutan",
+     "KO": "부탄"
+    },
+    "s": "CDFGM",
+    "v": 230,
+    "w": 1,
+    "x": 90.0,
+    "y": 27.5
+   },
+   "BW": {
+    "c": "BWP",
+    "n": {
+     "EN": "Botswana",
+     "KO": "보츠와나"
+    },
+    "s": "DGM",
+    "v": 230,
+    "x": 24.2,
+    "y": -22.1
+   },
+   "BY": {
+    "c": "BYN",
+    "n": {
+     "EN": "Belarus",
+     "KO": "벨라루스"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 28.4,
+    "y": 53.8
+   },
+   "BZ": {
+    "c": "BZD",
+    "n": {
+     "EN": "Belize",
+     "KO": "벨리즈"
+    },
+    "s": "ABG",
+    "v": 220,
+    "x": -88.7,
+    "y": 17.2
+   },
+   "CA": {
+    "c": "CAD",
+    "n": {
+     "EN": "Canada",
+     "KO": "캐나다"
+    },
+    "s": "AB",
+    "v": 120,
+    "w": 1,
+    "x": -101.9,
+    "y": 60.3
+   },
+   "CD": {
+    "c": "CDF",
+    "n": {
+     "EN": "Congo - Kinshasa",
+     "KO": "콩고-킨샤사"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 23.5,
+    "y": -1.9
+   },
+   "CF": {
+    "c": "XAF",
+    "n": {
+     "EN": "Central African Republic",
+     "KO": "중앙 아프리카 공화국"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 20.9,
+    "y": 7.0
+   },
+   "CG": {
+    "c": "XAF",
+    "n": {
+     "EN": "Congo - Brazzaville",
+     "KO": "콩고-브라자빌"
+    },
+    "x": 15.9,
+    "y": 0.1
+   },
+   "CH": {
+    "c": "CHF",
+    "n": {
+     "EN": "Switzerland",
+     "KO": "스위스"
+    },
+    "s": "CJ",
+    "v": 230,
+    "w": 1,
+    "x": 7.5,
+    "y": 46.7
+   },
+   "CI": {
+    "c": "XOF",
+    "n": {
+     "EN": "Côte d’Ivoire",
+     "KO": "코트디부아르"
+    },
+    "s": "CE",
+    "v": 230,
+    "x": -5.6,
+    "y": 7.5
+   },
+   "CK": {
+    "c": "NZD",
+    "n": {
+     "EN": "Cook Islands",
+     "KO": "쿡 제도"
+    },
+    "s": "I",
+    "v": 240,
+    "x": -159.8,
+    "y": -21.2
+   },
+   "CL": {
+    "c": "CLP",
+    "n": {
+     "EN": "Chile",
+     "KO": "칠레"
+    },
+    "s": "CL",
+    "v": 220,
+    "w": 1,
+    "x": -72.3,
+    "y": -38.2
+   },
+   "CM": {
+    "c": "XAF",
+    "n": {
+     "EN": "Cameroon",
+     "KO": "카메룬"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 12.5,
+    "y": 4.6
+   },
+   "CN": {
+    "c": "CNY",
+    "n": {
+     "EN": "China",
+     "KO": "중국"
+    },
+    "s": "AI",
+    "v": 220,
+    "w": 1,
+    "x": 106.3,
+    "y": 32.5
+   },
+   "CO": {
+    "c": "COP",
+    "n": {
+     "EN": "Colombia",
+     "KO": "콜롬비아"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -73.2,
+    "y": 3.4
+   },
+   "CR": {
+    "c": "CRC",
+    "n": {
+     "EN": "Costa Rica",
+     "KO": "코스타리카"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -84.1,
+    "y": 10.1
+   },
+   "CU": {
+    "c": "CUP",
+    "n": {
+     "EN": "Cuba",
+     "KO": "쿠바"
+    },
+    "s": "AB",
+    "v": 110,
+    "x": -78.0,
+    "y": 21.3
+   },
+   "CV": {
+    "c": "CVE",
+    "n": {
+     "EN": "Cape Verde",
+     "KO": "카보베르데"
+    },
+    "s": "CF",
+    "v": 220,
+    "x": -23.6,
+    "y": 15.1
+   },
+   "CW": {
+    "c": "XCG",
+    "n": {
+     "EN": "Curaçao",
+     "KO": "퀴라소"
+    },
+    "s": "AB",
+    "v": 127,
+    "x": -68.9,
+    "y": 12.1
+   },
+   "CY": {
+    "c": "EUR",
+    "n": {
+     "EN": "Cyprus",
+     "KO": "키프로스"
+    },
+    "s": "G",
+    "v": 230,
+    "w": 1,
+    "x": 33.1,
+    "y": 34.9
+   },
+   "CZ": {
+    "c": "CZK",
+    "n": {
+     "EN": "Czechia",
+     "KO": "체코"
+    },
+    "s": "CE",
+    "v": 230,
+    "w": 1,
+    "x": 15.4,
+    "y": 49.9
+   },
+   "DE": {
+    "c": "EUR",
+    "n": {
+     "EN": "Germany",
+     "KO": "독일"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 9.7,
+    "y": 51.0
+   },
+   "DJ": {
+    "c": "DJF",
+    "n": {
+     "EN": "Djibouti",
+     "KO": "지부티"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 42.5,
+    "y": 12.0
+   },
+   "DK": {
+    "c": "DKK",
+    "n": {
+     "EN": "Denmark",
+     "KO": "덴마크"
+    },
+    "s": "CEFK",
+    "v": 230,
+    "w": 1,
+    "x": 9.0,
+    "y": 56.0
+   },
+   "DM": {
+    "c": "XCD",
+    "n": {
+     "EN": "Dominica",
+     "KO": "도미니카"
+    },
+    "s": "DG",
+    "v": 230,
+    "x": -61.3,
+    "y": 15.5
+   },
+   "DO": {
+    "c": "DOP",
+    "n": {
+     "EN": "Dominican Republic",
+     "KO": "도미니카 공화국"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -70.7,
+    "y": 19.1
+   },
+   "DZ": {
+    "c": "DZD",
+    "n": {
+     "EN": "Algeria",
+     "KO": "알제리"
+    },
+    "s": "CF",
+    "v": 230,
+    "x": 2.8,
+    "y": 27.4
+   },
+   "EC": {
+    "c": "USD",
+    "n": {
+     "EN": "Ecuador",
+     "KO": "에콰도르"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -78.2,
+    "y": -1.3
+   },
+   "EE": {
+    "c": "EUR",
+    "n": {
+     "EN": "Estonia",
+     "KO": "에스토니아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 25.9,
+    "y": 58.7
+   },
+   "EG": {
+    "c": "EGP",
+    "n": {
+     "EN": "Egypt",
+     "KO": "이집트"
+    },
+    "s": "CF",
+    "v": 220,
+    "x": 29.4,
+    "y": 26.2
+   },
+   "EH": {
+    "c": "MAD",
+    "n": {
+     "EN": "Western Sahara",
+     "KO": "서사하라"
+    },
+    "x": -12.6,
+    "y": 24.0
+   },
+   "ER": {
+    "c": "ERN",
+    "n": {
+     "EN": "Eritrea",
+     "KO": "에리트리아"
+    },
+    "s": "CL",
+    "v": 230,
+    "x": 38.3,
+    "y": 15.8
+   },
+   "ES": {
+    "c": "EUR",
+    "n": {
+     "EN": "Spain",
+     "KO": "스페인"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": -3.5,
+    "y": 40.1
+   },
+   "ET": {
+    "c": "ETB",
+    "n": {
+     "EN": "Ethiopia",
+     "KO": "에티오피아"
+    },
+    "s": "CFL",
+    "v": 220,
+    "x": 39.1,
+    "y": 8.0
+   },
+   "FI": {
+    "c": "EUR",
+    "n": {
+     "EN": "Finland",
+     "KO": "핀란드"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 27.3,
+    "y": 63.3
+   },
+   "FJ": {
+    "c": "FJD",
+    "n": {
+     "EN": "Fiji",
+     "KO": "피지"
+    },
+    "s": "I",
+    "v": 240,
+    "x": 178.0,
+    "y": -17.8
+   },
+   "FK": {
+    "c": "FKP",
+    "n": {
+     "EN": "Falkland Islands",
+     "KO": "포클랜드 제도"
+    },
+    "s": "G",
+    "v": 240,
+    "w": 1,
+    "x": -58.7,
+    "y": -51.6
+   },
+   "FM": {
+    "c": "USD",
+    "n": {
+     "EN": "Micronesia",
+     "KO": "미크로네시아"
+    },
+    "x": 158.2,
+    "y": 6.9
+   },
+   "FO": {
+    "c": "DKK",
+    "n": {
+     "EN": "Faroe Islands",
+     "KO": "페로 제도"
+    },
+    "s": "CEFK",
+    "v": 230,
+    "w": 1,
+    "x": -7.1,
+    "y": 62.2
+   },
+   "FR": {
+    "c": "EUR",
+    "n": {
+     "EN": "France",
+     "KO": "프랑스"
+    },
+    "s": "CE",
+    "v": 230,
+    "w": 1,
+    "x": 2.4,
+    "y": 46.6
+   },
+   "GA": {
+    "c": "XAF",
+    "n": {
+     "EN": "Gabon",
+     "KO": "가봉"
+    },
+    "s": "C",
+    "v": 220,
+    "x": 11.8,
+    "y": -0.4
+   },
+   "GB": {
+    "c": "GBP",
+    "n": {
+     "EN": "United Kingdom",
+     "KO": "영국"
+    },
+    "s": "G",
+    "v": 230,
+    "w": 1,
+    "x": -2.1,
+    "y": 54.4
+   },
+   "GD": {
+    "c": "XCD",
+    "n": {
+     "EN": "Grenada",
+     "KO": "그레나다"
+    },
+    "s": "G",
+    "v": 230,
+    "x": -61.7,
+    "y": 12.1
+   },
+   "GE": {
+    "c": "GEL",
+    "n": {
+     "EN": "Georgia",
+     "KO": "조지아"
+    },
+    "s": "CF",
+    "v": 220,
+    "w": 1,
+    "x": 43.7,
+    "y": 41.9
+   },
+   "GG": {
+    "c": "GBP",
+    "n": {
+     "EN": "Guernsey",
+     "KO": "건지"
+    },
+    "s": "G",
+    "v": 230,
+    "w": 1,
+    "x": -2.6,
+    "y": 49.5
+   },
+   "GH": {
+    "c": "GHS",
+    "n": {
+     "EN": "Ghana",
+     "KO": "가나"
+    },
+    "s": "DG",
+    "v": 230,
+    "x": -1.0,
+    "y": 7.7
+   },
+   "GL": {
+    "c": "DKK",
+    "n": {
+     "EN": "Greenland",
+     "KO": "그린란드"
+    },
+    "s": "CEFK",
+    "v": 230,
+    "w": 1,
+    "x": -39.3,
+    "y": 74.3
+   },
+   "GM": {
+    "c": "GMD",
+    "n": {
+     "EN": "Gambia",
+     "KO": "감비아"
+    },
+    "s": "G",
+    "v": 230,
+    "x": -15.0,
+    "y": 13.6
+   },
+   "GN": {
+    "c": "GNF",
+    "n": {
+     "EN": "Guinea",
+     "KO": "기니"
+    },
+    "s": "CFK",
+    "v": 220,
+    "x": -10.0,
+    "y": 10.6
+   },
+   "GQ": {
+    "c": "XAF",
+    "n": {
+     "EN": "Equatorial Guinea",
+     "KO": "적도 기니"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 9.0,
+    "y": 2.3
+   },
+   "GR": {
+    "c": "EUR",
+    "n": {
+     "EN": "Greece",
+     "KO": "그리스"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 21.7,
+    "y": 39.5
+   },
+   "GT": {
+    "c": "GTQ",
+    "n": {
+     "EN": "Guatemala",
+     "KO": "과테말라"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -90.5,
+    "y": 15.0
+   },
+   "GU": {
+    "c": "USD",
+    "n": {
+     "EN": "Guam",
+     "KO": "괌"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": 144.8,
+    "y": 13.4
+   },
+   "GW": {
+    "c": "XOF",
+    "n": {
+     "EN": "Guinea-Bissau",
+     "KO": "기니비사우"
+    },
+    "s": "C",
+    "v": 220,
+    "x": -14.5,
+    "y": 12.2
+   },
+   "GY": {
+    "c": "GYD",
+    "n": {
+     "EN": "Guyana",
+     "KO": "가이아나"
+    },
+    "s": "ABDG",
+    "v": 240,
+    "x": -58.9,
+    "y": 5.1
+   },
+   "HK": {
+    "c": "HKD",
+    "n": {
+     "EN": "Hong Kong",
+     "KO": "홍콩"
+    },
+    "s": "DG",
+    "v": 220,
+    "x": 114.2,
+    "y": 22.3
+   },
+   "HN": {
+    "c": "HNL",
+    "n": {
+     "EN": "Honduras",
+     "KO": "온두라스"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -86.9,
+    "y": 14.8
+   },
+   "HR": {
+    "c": "EUR",
+    "n": {
+     "EN": "Croatia",
+     "KO": "크로아티아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 16.4,
+    "y": 45.8
+   },
+   "HT": {
+    "c": "HTG",
+    "n": {
+     "EN": "Haiti",
+     "KO": "아이티"
+    },
+    "s": "AB",
+    "v": 110,
+    "x": -72.2,
+    "y": 19.3
+   },
+   "HU": {
+    "c": "HUF",
+    "n": {
+     "EN": "Hungary",
+     "KO": "헝가리"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 19.4,
+    "y": 47.1
+   },
+   "ID": {
+    "c": "IDR",
+    "n": {
+     "EN": "Indonesia",
+     "KO": "인도네시아"
+    },
+    "s": "CF",
+    "v": 230,
+    "x": 101.9,
+    "y": -1.0
+   },
+   "IE": {
+    "c": "EUR",
+    "n": {
+     "EN": "Ireland",
+     "KO": "아일랜드"
+    },
+    "s": "G",
+    "v": 230,
+    "w": 1,
+    "x": -7.8,
+    "y": 53.1
+   },
+   "IL": {
+    "c": "ILS",
+    "n": {
+     "EN": "Israel",
+     "KO": "이스라엘"
+    },
+    "s": "H",
+    "v": 230,
+    "x": 34.8,
+    "y": 30.9
+   },
+   "IM": {
+    "c": "GBP",
+    "n": {
+     "EN": "Isle of Man",
+     "KO": "맨섬"
+    },
+    "s": "G",
+    "v": 230,
+    "w": 1,
+    "x": -4.5,
+    "y": 54.2
+   },
+   "IN": {
+    "c": "INR",
+    "n": {
+     "EN": "India",
+     "KO": "인도"
+    },
+    "s": "CDM",
+    "v": 230,
+    "x": 79.4,
+    "y": 22.7
+   },
+   "IQ": {
+    "c": "IQD",
+    "n": {
+     "EN": "Iraq",
+     "KO": "이라크"
+    },
+    "s": "CDG",
+    "v": 230,
+    "w": 1,
+    "x": 43.3,
+    "y": 33.1
+   },
+   "IR": {
+    "c": "IRR",
+    "n": {
+     "EN": "Iran",
+     "KO": "이란"
+    },
+    "s": "CF",
+    "v": 220,
+    "w": 1,
+    "x": 54.9,
+    "y": 32.2
+   },
+   "IS": {
+    "c": "ISK",
+    "n": {
+     "EN": "Iceland",
+     "KO": "아이슬란드"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": -18.7,
+    "y": 64.8
+   },
+   "IT": {
+    "c": "EUR",
+    "n": {
+     "EN": "Italy",
+     "KO": "이탈리아"
+    },
+    "s": "CFL",
+    "v": 230,
+    "w": 1,
+    "x": 11.1,
+    "y": 44.7
+   },
+   "JE": {
+    "c": "GBP",
+    "n": {
+     "EN": "Jersey",
+     "KO": "저지"
+    },
+    "s": "G",
+    "v": 230,
+    "w": 1,
+    "x": -2.1,
+    "y": 49.2
+   },
+   "JM": {
+    "c": "JMD",
+    "n": {
+     "EN": "Jamaica",
+     "KO": "자메이카"
+    },
+    "s": "AB",
+    "v": 110,
+    "x": -77.3,
+    "y": 18.1
+   },
+   "JO": {
+    "c": "JOD",
+    "n": {
+     "EN": "Jordan",
+     "KO": "요르단"
+    },
+    "s": "BCDFGJ",
+    "v": 230,
+    "x": 36.4,
+    "y": 30.8
+   },
+   "JP": {
+    "c": "JPY",
+    "n": {
+     "EN": "Japan",
+     "KO": "일본"
+    },
+    "s": "AB",
+    "v": 100,
+    "w": 1,
+    "x": 138.4,
+    "y": 36.1
+   },
+   "KE": {
+    "c": "KES",
+    "n": {
+     "EN": "Kenya",
+     "KO": "케냐"
+    },
+    "s": "G",
+    "v": 240,
+    "x": 37.9,
+    "y": 0.5
+   },
+   "KG": {
+    "c": "KGS",
+    "n": {
+     "EN": "Kyrgyzstan",
+     "KO": "키르기스스탄"
+    },
+    "s": "CF",
+    "v": 220,
+    "w": 1,
+    "x": 74.5,
+    "y": 41.7
+   },
+   "KH": {
+    "c": "KHR",
+    "n": {
+     "EN": "Cambodia",
+     "KO": "캄보디아"
+    },
+    "s": "ACG",
+    "v": 230,
+    "x": 104.5,
+    "y": 12.6
+   },
+   "KI": {
+    "c": "AUD",
+    "n": {
+     "EN": "Kiribati",
+     "KO": "키리바시"
+    },
+    "s": "I",
+    "v": 240,
+    "x": -157.4,
+    "y": 1.8
+   },
+   "KM": {
+    "c": "KMF",
+    "n": {
+     "EN": "Comoros",
+     "KO": "코모로"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 43.3,
+    "y": -11.7
+   },
+   "KN": {
+    "c": "XCD",
+    "n": {
+     "EN": "St. Kitts & Nevis",
+     "KO": "세인트키츠 네비스"
+    },
+    "s": "ABDG",
+    "v": 230,
+    "x": -62.8,
+    "y": 17.3
+   },
+   "KP": {
+    "c": "KPW",
+    "n": {
+     "EN": "North Korea",
+     "KO": "북한"
+    },
+    "s": "CF",
+    "v": 220,
+    "w": 1,
+    "x": 126.4,
+    "y": 39.9
+   },
+   "KR": {
+    "c": "KRW",
+    "n": {
+     "EN": "South Korea",
+     "KO": "한국"
+    },
+    "s": "CF",
+    "v": 220,
+    "w": 1,
+    "x": 128.1,
+    "y": 36.4
+   },
+   "KW": {
+    "c": "KWD",
+    "n": {
+     "EN": "Kuwait",
+     "KO": "쿠웨이트"
+    },
+    "s": "CG",
+    "v": 240,
+    "x": 47.3,
+    "y": 29.4
+   },
+   "KY": {
+    "c": "KYD",
+    "n": {
+     "EN": "Cayman Islands",
+     "KO": "케이맨 제도"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -81.2,
+    "y": 19.3
+   },
+   "KZ": {
+    "c": "KZT",
+    "n": {
+     "EN": "Kazakhstan",
+     "KO": "카자흐스탄"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 68.7,
+    "y": 49.1
+   },
+   "LA": {
+    "c": "LAK",
+    "n": {
+     "EN": "Laos",
+     "KO": "라오스"
+    },
+    "s": "ABCEF",
+    "v": 230,
+    "x": 102.5,
+    "y": 19.4
+   },
+   "LB": {
+    "c": "LBP",
+    "n": {
+     "EN": "Lebanon",
+     "KO": "레바논"
+    },
+    "s": "ABCDG",
+    "v": 220,
+    "w": 1,
+    "x": 36.0,
+    "y": 34.1
+   },
+   "LC": {
+    "c": "XCD",
+    "n": {
+     "EN": "St. Lucia",
+     "KO": "세인트루시아"
+    },
+    "s": "G",
+    "v": 240,
+    "x": -61.0,
+    "y": 13.9
+   },
+   "LI": {
+    "c": "CHF",
+    "n": {
+     "EN": "Liechtenstein",
+     "KO": "리히텐슈타인"
+    },
+    "s": "CJ",
+    "v": 230,
+    "w": 1,
+    "x": 9.6,
+    "y": 47.1
+   },
+   "LK": {
+    "c": "LKR",
+    "n": {
+     "EN": "Sri Lanka",
+     "KO": "스리랑카"
+    },
+    "s": "DGM",
+    "v": 230,
+    "x": 80.7,
+    "y": 7.6
+   },
+   "LR": {
+    "c": "LRD",
+    "n": {
+     "EN": "Liberia",
+     "KO": "라이베리아"
+    },
+    "s": "AB",
+    "v": 230,
+    "x": -9.5,
+    "y": 6.4
+   },
+   "LS": {
+    "c": "ZAR",
+    "n": {
+     "EN": "Lesotho",
+     "KO": "레소토"
+    },
+    "s": "M",
+    "v": 220,
+    "w": 1,
+    "x": 28.2,
+    "y": -29.5
+   },
+   "LT": {
+    "c": "EUR",
+    "n": {
+     "EN": "Lithuania",
+     "KO": "리투아니아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 24.1,
+    "y": 55.1
+   },
+   "LU": {
+    "c": "EUR",
+    "n": {
+     "EN": "Luxembourg",
+     "KO": "룩셈부르크"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 6.1,
+    "y": 49.7
+   },
+   "LV": {
+    "c": "EUR",
+    "n": {
+     "EN": "Latvia",
+     "KO": "라트비아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 25.5,
+    "y": 57.1
+   },
+   "LY": {
+    "c": "LYD",
+    "n": {
+     "EN": "Libya",
+     "KO": "리비아"
+    },
+    "s": "CFL",
+    "v": 230,
+    "x": 18.0,
+    "y": 26.6
+   },
+   "MA": {
+    "c": "MAD",
+    "n": {
+     "EN": "Morocco",
+     "KO": "모로코"
+    },
+    "s": "CE",
+    "v": 220,
+    "w": 1,
+    "x": -7.2,
+    "y": 31.7
+   },
+   "MC": {
+    "c": "EUR",
+    "n": {
+     "EN": "Monaco",
+     "KO": "모나코"
+    },
+    "s": "CE",
+    "v": 230,
+    "w": 1,
+    "x": 7.4,
+    "y": 43.7
+   },
+   "MD": {
+    "c": "MDL",
+    "n": {
+     "EN": "Moldova",
+     "KO": "몰도바"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 28.5,
+    "y": 47.4
+   },
+   "ME": {
+    "c": "EUR",
+    "n": {
+     "EN": "Montenegro",
+     "KO": "몬테네그로"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 19.1,
+    "y": 42.8
+   },
+   "MF": {
+    "c": "EUR",
+    "n": {
+     "EN": "St. Martin",
+     "KO": "생마르탱"
+    },
+    "x": -63.0,
+    "y": 18.1
+   },
+   "MG": {
+    "c": "MGA",
+    "n": {
+     "EN": "Madagascar",
+     "KO": "마다가스카르"
+    },
+    "s": "CE",
+    "v": 220,
+    "x": 46.7,
+    "y": -18.6
+   },
+   "MH": {
+    "c": "USD",
+    "n": {
+     "EN": "Marshall Islands",
+     "KO": "마셜 제도"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": 171.2,
+    "y": 7.1
+   },
+   "MK": {
+    "c": "MKD",
+    "n": {
+     "EN": "North Macedonia",
+     "KO": "북마케도니아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 21.6,
+    "y": 41.6
+   },
+   "ML": {
+    "c": "XOF",
+    "n": {
+     "EN": "Mali",
+     "KO": "말리"
+    },
+    "s": "CE",
+    "v": 230,
+    "x": -2.0,
+    "y": 18.7
+   },
+   "MM": {
+    "c": "MMK",
+    "n": {
+     "EN": "Myanmar (Burma)",
+     "KO": "미얀마"
+    },
+    "s": "CDFG",
+    "v": 230,
+    "x": 95.8,
+    "y": 21.6
+   },
+   "MN": {
+    "c": "MNT",
+    "n": {
+     "EN": "Mongolia",
+     "KO": "몽골"
+    },
+    "s": "CE",
+    "v": 220,
+    "w": 1,
+    "x": 104.2,
+    "y": 46.0
+   },
+   "MO": {
+    "c": "MOP",
+    "n": {
+     "EN": "Macao",
+     "KO": "마카오"
+    },
+    "s": "DGM",
+    "v": 230,
+    "x": 113.5,
+    "y": 22.2
+   },
+   "MP": {
+    "c": "USD",
+    "n": {
+     "EN": "Northern Mariana Islands",
+     "KO": "북마리아나제도"
+    },
+    "x": 145.7,
+    "y": 15.2
+   },
+   "MR": {
+    "c": "MRU",
+    "n": {
+     "EN": "Mauritania",
+     "KO": "모리타니"
+    },
+    "s": "C",
+    "v": 220,
+    "x": -9.7,
+    "y": 19.6
+   },
+   "MS": {
+    "c": "XCD",
+    "n": {
+     "EN": "Montserrat",
+     "KO": "몬트세라트"
+    },
+    "s": "AB",
+    "v": 230,
+    "x": -62.2,
+    "y": 16.7
+   },
+   "MT": {
+    "c": "EUR",
+    "n": {
+     "EN": "Malta",
+     "KO": "몰타"
+    },
+    "s": "G",
+    "v": 230,
+    "w": 1,
+    "x": 14.4,
+    "y": 35.9
+   },
+   "MU": {
+    "c": "MUR",
+    "n": {
+     "EN": "Mauritius",
+     "KO": "모리셔스"
+    },
+    "s": "CG",
+    "v": 230,
+    "x": 57.6,
+    "y": -20.3
+   },
+   "MV": {
+    "c": "MVR",
+    "n": {
+     "EN": "Maldives",
+     "KO": "몰디브"
+    },
+    "s": "DG",
+    "v": 230,
+    "x": 73.5,
+    "y": 4.2
+   },
+   "MW": {
+    "c": "MWK",
+    "n": {
+     "EN": "Malawi",
+     "KO": "말라위"
+    },
+    "s": "G",
+    "v": 230,
+    "x": 33.6,
+    "y": -13.4
+   },
+   "MX": {
+    "c": "MXN",
+    "n": {
+     "EN": "Mexico",
+     "KO": "멕시코"
+    },
+    "s": "AB",
+    "v": 127,
+    "x": -102.3,
+    "y": 23.9
+   },
+   "MY": {
+    "c": "MYR",
+    "n": {
+     "EN": "Malaysia",
+     "KO": "말레이시아"
+    },
+    "s": "CGM",
+    "v": 230,
+    "x": 113.8,
+    "y": 2.5
+   },
+   "MZ": {
+    "c": "MZN",
+    "n": {
+     "EN": "Mozambique",
+     "KO": "모잠비크"
+    },
+    "s": "CFM",
+    "v": 220,
+    "x": 37.8,
+    "y": -13.9
+   },
+   "NA": {
+    "c": "NAD",
+    "n": {
+     "EN": "Namibia",
+     "KO": "나미비아"
+    },
+    "s": "DM",
+    "v": 220,
+    "x": 17.1,
+    "y": -20.6
+   },
+   "NC": {
+    "c": "XPF",
+    "n": {
+     "EN": "New Caledonia",
+     "KO": "뉴칼레도니아"
+    },
+    "s": "CF",
+    "v": 220,
+    "x": 165.1,
+    "y": -21.1
+   },
+   "NE": {
+    "c": "XOF",
+    "n": {
+     "EN": "Niger",
+     "KO": "니제르"
+    },
+    "s": "ABCDEF",
+    "v": 220,
+    "x": 9.5,
+    "y": 17.4
+   },
+   "NF": {
+    "c": "AUD",
+    "n": {
+     "EN": "Norfolk Island",
+     "KO": "노퍽섬"
+    },
+    "x": 168.0,
+    "y": -29.0
+   },
+   "NG": {
+    "c": "NGN",
+    "n": {
+     "EN": "Nigeria",
+     "KO": "나이지리아"
+    },
+    "s": "DG",
+    "v": 230,
+    "x": 7.5,
+    "y": 9.4
+   },
+   "NI": {
+    "c": "NIO",
+    "n": {
+     "EN": "Nicaragua",
+     "KO": "니카라과"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -85.1,
+    "y": 12.7
+   },
+   "NL": {
+    "c": "EUR",
+    "n": {
+     "EN": "Netherlands",
+     "KO": "네덜란드"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 5.6,
+    "y": 52.4
+   },
+   "NO": {
+    "c": "NOK",
+    "n": {
+     "EN": "Norway",
+     "KO": "노르웨이"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 9,
+    "y": 61
+   },
+   "NP": {
+    "c": "NPR",
+    "n": {
+     "EN": "Nepal",
+     "KO": "네팔"
+    },
+    "s": "CDM",
+    "v": 230,
+    "w": 1,
+    "x": 83.6,
+    "y": 28.3
+   },
+   "NR": {
+    "c": "AUD",
+    "n": {
+     "EN": "Nauru",
+     "KO": "나우루"
+    },
+    "s": "I",
+    "v": 240,
+    "x": 166.9,
+    "y": -0.5
+   },
+   "NU": {
+    "c": "NZD",
+    "n": {
+     "EN": "Niue",
+     "KO": "니우에"
+    },
+    "s": "I",
+    "v": 230,
+    "x": -169.9,
+    "y": -19.0
+   },
+   "NZ": {
+    "c": "NZD",
+    "n": {
+     "EN": "New Zealand",
+     "KO": "뉴질랜드"
+    },
+    "s": "I",
+    "v": 230,
+    "w": 1,
+    "x": 172.8,
+    "y": -39.8
+   },
+   "OM": {
+    "c": "OMR",
+    "n": {
+     "EN": "Oman",
+     "KO": "오만"
+    },
+    "s": "G",
+    "v": 240,
+    "x": 57.3,
+    "y": 22.1
+   },
+   "PA": {
+    "c": "PAB",
+    "n": {
+     "EN": "Panama",
+     "KO": "파나마"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -80.4,
+    "y": 8.7
+   },
+   "PE": {
+    "c": "PEN",
+    "n": {
+     "EN": "Peru",
+     "KO": "페루"
+    },
+    "s": "ABC",
+    "v": 220,
+    "x": -72.9,
+    "y": -13.0
+   },
+   "PF": {
+    "c": "XPF",
+    "n": {
+     "EN": "French Polynesia",
+     "KO": "프랑스령 폴리네시아"
+    },
+    "s": "CE",
+    "v": 110,
+    "x": -149.5,
+    "y": -17.6
+   },
+   "PG": {
+    "c": "PGK",
+    "n": {
+     "EN": "Papua New Guinea",
+     "KO": "파푸아뉴기니"
+    },
+    "s": "I",
+    "v": 240,
+    "x": 143.9,
+    "y": -5.7
+   },
+   "PH": {
+    "c": "PHP",
+    "n": {
+     "EN": "Philippines",
+     "KO": "필리핀"
+    },
+    "s": "ABC",
+    "v": 230,
+    "x": 122.5,
+    "y": 11.2
+   },
+   "PK": {
+    "c": "PKR",
+    "n": {
+     "EN": "Pakistan",
+     "KO": "파키스탄"
+    },
+    "s": "CDGM",
+    "v": 230,
+    "x": 68.5,
+    "y": 29.3
+   },
+   "PL": {
+    "c": "PLN",
+    "n": {
+     "EN": "Poland",
+     "KO": "폴란드"
+    },
+    "s": "CE",
+    "v": 230,
+    "w": 1,
+    "x": 19.5,
+    "y": 52.0
+   },
+   "PM": {
+    "c": "EUR",
+    "n": {
+     "EN": "St. Pierre & Miquelon",
+     "KO": "생피에르 미클롱"
+    },
+    "w": 1,
+    "x": -56.3,
+    "y": 47.0
+   },
+   "PN": {
+    "c": "NZD",
+    "n": {
+     "EN": "Pitcairn Islands",
+     "KO": "핏케언 제도"
+    },
+    "s": "I",
+    "v": 230,
+    "x": -128.3,
+    "y": -24.4
+   },
+   "PR": {
+    "c": "USD",
+    "n": {
+     "EN": "Puerto Rico",
+     "KO": "푸에르토리코"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -66.5,
+    "y": 18.2
+   },
+   "PS": {
+    "c": "ILS",
+    "n": {
+     "EN": "Palestine",
+     "KO": "팔레스타인"
+    },
+    "s": "CH",
+    "v": 230,
+    "w": 1,
+    "x": 35.3,
+    "y": 32.0
+   },
+   "PT": {
+    "c": "EUR",
+    "n": {
+     "EN": "Portugal",
+     "KO": "포르투갈"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": -8.3,
+    "y": 39.6
+   },
+   "PW": {
+    "c": "USD",
+    "n": {
+     "EN": "Palau",
+     "KO": "팔라우"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": 134.6,
+    "y": 7.5
+   },
+   "PY": {
+    "c": "PYG",
+    "n": {
+     "EN": "Paraguay",
+     "KO": "파라과이"
+    },
+    "s": "C",
+    "v": 220,
+    "x": -60.1,
+    "y": -21.7
+   },
+   "QA": {
+    "c": "QAR",
+    "n": {
+     "EN": "Qatar",
+     "KO": "카타르"
+    },
+    "s": "DG",
+    "v": 240,
+    "x": 51.1,
+    "y": 25.2
+   },
+   "RO": {
+    "c": "RON",
+    "n": {
+     "EN": "Romania",
+     "KO": "루마니아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 25.0,
+    "y": 45.7
+   },
+   "RS": {
+    "c": "RSD",
+    "n": {
+     "EN": "Serbia",
+     "KO": "세르비아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 20.8,
+    "y": 44.2
+   },
+   "RU": {
+    "c": "RUB",
+    "n": {
+     "EN": "Russia",
+     "KO": "러시아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 44.7,
+    "y": 58.2
+   },
+   "RW": {
+    "c": "RWF",
+    "n": {
+     "EN": "Rwanda",
+     "KO": "르완다"
+    },
+    "s": "C",
+    "v": 230,
+    "x": 30.1,
+    "y": -1.9
+   },
+   "SA": {
+    "c": "SAR",
+    "n": {
+     "EN": "Saudi Arabia",
+     "KO": "사우디아라비아"
+    },
+    "s": "G",
+    "v": 230,
+    "x": 44.7,
+    "y": 23.8
+   },
+   "SB": {
+    "c": "SBD",
+    "n": {
+     "EN": "Solomon Islands",
+     "KO": "솔로몬 제도"
+    },
+    "s": "I",
+    "v": 230,
+    "x": 159.2,
+    "y": -8.0
+   },
+   "SC": {
+    "c": "SCR",
+    "n": {
+     "EN": "Seychelles",
+     "KO": "세이셸"
+    },
+    "s": "G",
+    "v": 240,
+    "x": 55.5,
+    "y": -4.7
+   },
+   "SD": {
+    "c": "SDG",
+    "n": {
+     "EN": "Sudan",
+     "KO": "수단"
+    },
+    "s": "CD",
+    "v": 230,
+    "x": 29.3,
+    "y": 16.3
+   },
+   "SE": {
+    "c": "SEK",
+    "n": {
+     "EN": "Sweden",
+     "KO": "스웨덴"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 19.0,
+    "y": 65.9
+   },
+   "SG": {
+    "c": "SGD",
+    "n": {
+     "EN": "Singapore",
+     "KO": "싱가포르"
+    },
+    "s": "CGM",
+    "v": 230,
+    "x": 103.8,
+    "y": 1.4
+   },
+   "SH": {
+    "c": "SHP",
+    "n": {
+     "EN": "St. Helena, Ascension & Tristan da Cunha",
+     "KO": "세인트헬레나"
+    },
+    "x": -5.7,
+    "y": -16.0
+   },
+   "SI": {
+    "c": "EUR",
+    "n": {
+     "EN": "Slovenia",
+     "KO": "슬로베니아"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 14.9,
+    "y": 46.1
+   },
+   "SK": {
+    "c": "EUR",
+    "n": {
+     "EN": "Slovakia",
+     "KO": "슬로바키아"
+    },
+    "s": "CE",
+    "v": 230,
+    "w": 1,
+    "x": 19.0,
+    "y": 48.7
+   },
+   "SL": {
+    "c": "SLE",
+    "n": {
+     "EN": "Sierra Leone",
+     "KO": "시에라리온"
+    },
+    "s": "DG",
+    "v": 230,
+    "x": -11.8,
+    "y": 8.6
+   },
+   "SM": {
+    "c": "EUR",
+    "n": {
+     "EN": "San Marino",
+     "KO": "산마리노"
+    },
+    "s": "CFL",
+    "v": 230,
+    "w": 1,
+    "x": 12.4,
+    "y": 43.9
+   },
+   "SN": {
+    "c": "XOF",
+    "n": {
+     "EN": "Senegal",
+     "KO": "세네갈"
+    },
+    "s": "CDEK",
+    "v": 230,
+    "x": -14.8,
+    "y": 15.1
+   },
+   "SO": {
+    "c": "SOS",
+    "n": {
+     "EN": "Somalia",
+     "KO": "소말리아"
+    },
+    "s": "C",
+    "v": 220,
+    "x": 45.2,
+    "y": 3.6
+   },
+   "SR": {
+    "c": "SRD",
+    "n": {
+     "EN": "Suriname",
+     "KO": "수리남"
+    },
+    "s": "CF",
+    "v": 127,
+    "x": -55.9,
+    "y": 4.1
+   },
+   "SS": {
+    "c": "SSP",
+    "n": {
+     "EN": "South Sudan",
+     "KO": "남수단"
+    },
+    "s": "CDG",
+    "v": 230,
+    "x": 30.4,
+    "y": 7.2
+   },
+   "ST": {
+    "c": "STN",
+    "n": {
+     "EN": "São Tomé & Príncipe",
+     "KO": "상투메 프린시페"
+    },
+    "s": "CF",
+    "v": 220,
+    "x": 7.0,
+    "y": 1.0
+   },
+   "SV": {
+    "c": "USD",
+    "n": {
+     "EN": "El Salvador",
+     "KO": "엘살바도르"
+    },
+    "s": "AB",
+    "v": 115,
+    "x": -88.9,
+    "y": 13.7
+   },
+   "SX": {
+    "c": "XCG",
+    "n": {
+     "EN": "Sint Maarten",
+     "KO": "신트마르턴"
+    },
+    "s": "AB",
+    "v": 127,
+    "x": -63.1,
+    "y": 18.0
+   },
+   "SY": {
+    "c": "SYP",
+    "n": {
+     "EN": "Syria",
+     "KO": "시리아"
+    },
+    "s": "CEL",
+    "v": 220,
+    "w": 1,
+    "x": 38.3,
+    "y": 35.0
+   },
+   "SZ": {
+    "c": "SZL",
+    "n": {
+     "EN": "Eswatini",
+     "KO": "에스와티니"
+    },
+    "s": "M",
+    "v": 230,
+    "x": 31.5,
+    "y": -26.5
+   },
+   "TC": {
+    "c": "USD",
+    "n": {
+     "EN": "Turks & Caicos Islands",
+     "KO": "터크스 케이커스 제도"
+    },
+    "x": -71.8,
+    "y": 21.8
+   },
+   "TD": {
+    "c": "XAF",
+    "n": {
+     "EN": "Chad",
+     "KO": "차드"
+    },
+    "s": "CDEF",
+    "v": 220,
+    "x": 18.6,
+    "y": 15.1
+   },
+   "TG": {
+    "c": "XOF",
+    "n": {
+     "EN": "Togo",
+     "KO": "토고"
+    },
+    "s": "C",
+    "v": 220,
+    "x": 1.1,
+    "y": 8.8
+   },
+   "TH": {
+    "c": "THB",
+    "n": {
+     "EN": "Thailand",
+     "KO": "태국"
+    },
+    "s": "ABCO",
+    "v": 230,
+    "x": 101.1,
+    "y": 15.5
+   },
+   "TJ": {
+    "c": "TJS",
+    "n": {
+     "EN": "Tajikistan",
+     "KO": "타지키스탄"
+    },
+    "s": "CFI",
+    "v": 220,
+    "w": 1,
+    "x": 72.6,
+    "y": 38.2
+   },
+   "TL": {
+    "c": "USD",
+    "n": {
+     "EN": "Timor-Leste",
+     "KO": "동티모르"
+    },
+    "s": "CEFI",
+    "v": 220,
+    "x": 125.9,
+    "y": -8.8
+   },
+   "TM": {
+    "c": "TMT",
+    "n": {
+     "EN": "Turkmenistan",
+     "KO": "투르크메니스탄"
+    },
+    "s": "BCF",
+    "v": 220,
+    "w": 1,
+    "x": 58.7,
+    "y": 39.9
+   },
+   "TN": {
+    "c": "TND",
+    "n": {
+     "EN": "Tunisia",
+     "KO": "튀니지"
+    },
+    "s": "CE",
+    "v": 230,
+    "w": 1,
+    "x": 9.0,
+    "y": 33.7
+   },
+   "TO": {
+    "c": "TOP",
+    "n": {
+     "EN": "Tonga",
+     "KO": "통가"
+    },
+    "s": "I",
+    "v": 240,
+    "x": -175.2,
+    "y": -21.2
+   },
+   "TR": {
+    "c": "TRY",
+    "n": {
+     "EN": "Türkiye",
+     "KO": "튀르키예"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 34.5,
+    "y": 39.3
+   },
+   "TT": {
+    "c": "TTD",
+    "n": {
+     "EN": "Trinidad & Tobago",
+     "KO": "트리니다드 토바고"
+    },
+    "s": "AB",
+    "v": 115,
+    "x": -60.9,
+    "y": 11.0
+   },
+   "TV": {
+    "c": "AUD",
+    "n": {
+     "EN": "Tuvalu",
+     "KO": "투발루"
+    },
+    "s": "I",
+    "v": 230,
+    "x": 179.2,
+    "y": -8.5
+   },
+   "TW": {
+    "c": "TWD",
+    "n": {
+     "EN": "Taiwan",
+     "KO": "대만"
+    },
+    "s": "AB",
+    "v": 110,
+    "x": 121,
+    "y": 23.8
+   },
+   "TZ": {
+    "c": "TZS",
+    "n": {
+     "EN": "Tanzania",
+     "KO": "탄자니아"
+    },
+    "s": "DG",
+    "v": 230,
+    "x": 35.0,
+    "y": -6.1
+   },
+   "UA": {
+    "c": "UAH",
+    "n": {
+     "EN": "Ukraine",
+     "KO": "우크라이나"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 32.1,
+    "y": 49.7
+   },
+   "UG": {
+    "c": "UGX",
+    "n": {
+     "EN": "Uganda",
+     "KO": "우간다"
+    },
+    "s": "G",
+    "v": 240,
+    "x": 32.9,
+    "y": 2.0
+   },
+   "US": {
+    "c": "USD",
+    "n": {
+     "EN": "United States",
+     "KO": "미국"
+    },
+    "s": "AB",
+    "v": 120,
+    "w": 1,
+    "x": -98,
+    "y": 39.5
+   },
+   "UY": {
+    "c": "UYU",
+    "n": {
+     "EN": "Uruguay",
+     "KO": "우루과이"
+    },
+    "s": "CFL",
+    "v": 230,
+    "w": 1,
+    "x": -56.0,
+    "y": -33.0
+   },
+   "UZ": {
+    "c": "UZS",
+    "n": {
+     "EN": "Uzbekistan",
+     "KO": "우즈베키스탄"
+    },
+    "s": "C",
+    "v": 220,
+    "w": 1,
+    "x": 64.0,
+    "y": 41.7
+   },
+   "VA": {
+    "c": "EUR",
+    "n": {
+     "EN": "Vatican City",
+     "KO": "바티칸 시국"
+    },
+    "w": 1,
+    "x": 12.5,
+    "y": 41.9
+   },
+   "VC": {
+    "c": "XCD",
+    "n": {
+     "EN": "St. Vincent & Grenadines",
+     "KO": "세인트빈센트그레나딘"
+    },
+    "s": "AG",
+    "v": 230,
+    "x": -61.3,
+    "y": 13.1
+   },
+   "VE": {
+    "c": "VES",
+    "n": {
+     "EN": "Venezuela",
+     "KO": "베네수엘라"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -64.6,
+    "y": 7.2
+   },
+   "VG": {
+    "c": "USD",
+    "n": {
+     "EN": "British Virgin Islands",
+     "KO": "영국령 버진아일랜드"
+    },
+    "s": "AB",
+    "v": 120,
+    "x": -64.6,
+    "y": 18.4
+   },
+   "VI": {
+    "c": "USD",
+    "n": {
+     "EN": "U.S. Virgin Islands",
+     "KO": "미국령 버진아일랜드"
+    },
+    "x": -64.8,
+    "y": 17.7
+   },
+   "VN": {
+    "c": "VND",
+    "n": {
+     "EN": "Vietnam",
+     "KO": "베트남"
+    },
+    "s": "ACF",
+    "v": 220,
+    "x": 105.4,
+    "y": 21.7
+   },
+   "VU": {
+    "c": "VUV",
+    "n": {
+     "EN": "Vanuatu",
+     "KO": "바누아투"
+    },
+    "s": "I",
+    "v": 230,
+    "x": 166.9,
+    "y": -15.4
+   },
+   "WF": {
+    "c": "XPF",
+    "n": {
+     "EN": "Wallis & Futuna",
+     "KO": "왈리스-푸투나 제도"
+    },
+    "x": -178.1,
+    "y": -14.3
+   },
+   "WS": {
+    "c": "WST",
+    "n": {
+     "EN": "Samoa",
+     "KO": "사모아"
+    },
+    "s": "I",
+    "v": 230,
+    "x": -172.4,
+    "y": -13.6
+   },
+   "XK": {
+    "c": "EUR",
+    "n": {
+     "EN": "Kosovo",
+     "KO": "코소보"
+    },
+    "s": "CF",
+    "v": 230,
+    "w": 1,
+    "x": 20.9,
+    "y": 42.6
+   },
+   "YE": {
+    "c": "YER",
+    "n": {
+     "EN": "Yemen",
+     "KO": "예멘"
+    },
+    "s": "ADG",
+    "v": 230,
+    "x": 45.9,
+    "y": 15.3
+   },
+   "ZA": {
+    "c": "ZAR",
+    "n": {
+     "EN": "South Africa",
+     "KO": "남아프리카"
+    },
+    "s": "CMN",
+    "v": 230,
+    "w": 1,
+    "x": 23.7,
+    "y": -29.7
+   },
+   "ZM": {
+    "c": "ZMW",
+    "n": {
+     "EN": "Zambia",
+     "KO": "잠비아"
+    },
+    "s": "CDG",
+    "v": 230,
+    "x": 26.4,
+    "y": -14.7
+   },
+   "ZW": {
+    "c": "ZWG",
+    "n": {
+     "EN": "Zimbabwe",
+     "KO": "짐바브웨"
+    },
+    "s": "DG",
+    "v": 220,
+    "x": 29.9,
+    "y": -18.9
+   }
+  },
+  "wx": {
+   "AMMAN": {
+    "cc": "JO",
+    "h": [
+     12,
+     14,
+     17,
+     23,
+     28,
+     31,
+     32,
+     32,
+     31,
+     27,
+     20,
+     14
+    ],
+    "l": [
+     4,
+     4,
+     6,
+     10,
+     14,
+     17,
+     18,
+     19,
+     17,
+     14,
+     9,
+     5
+    ],
+    "n": {
+     "EN": "Amman",
+     "KO": "암만(요르단)"
+    },
+    "r": [
+     11,
+     11,
+     8,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     5,
+     8
+    ],
+    "x": 35.9,
+    "y": 31.9
+   },
+   "AMSTERDAM": {
+    "cc": "NL",
+    "h": [
+     5,
+     6,
+     9,
+     12,
+     17,
+     19,
+     21,
+     22,
+     18,
+     14,
+     9,
+     6
+    ],
+    "l": [
+     0,
+     0,
+     2,
+     4,
+     8,
+     10,
+     12,
+     12,
+     10,
+     7,
+     4,
+     2
+    ],
+    "n": {
+     "EN": "Amsterdam",
+     "KO": "암스테르담"
+    },
+    "r": [
+     17,
+     13,
+     17,
+     14,
+     14,
+     14,
+     13,
+     13,
+     16,
+     17,
+     19,
+     18
+    ],
+    "x": 4.9,
+    "y": 52.4
+   },
+   "ATHENS": {
+    "cc": "GR",
+    "h": [
+     12,
+     14,
+     16,
+     20,
+     26,
+     31,
+     34,
+     33,
+     29,
+     23,
+     18,
+     14
+    ],
+    "l": [
+     5,
+     5,
+     7,
+     10,
+     14,
+     18,
+     21,
+     21,
+     17,
+     13,
+     10,
+     7
+    ],
+    "n": {
+     "EN": "Athens",
+     "KO": "아테네"
+    },
+    "r": [
+     13,
+     10,
+     10,
+     8,
+     6,
+     4,
+     2,
+     2,
+     3,
+     7,
+     10,
+     12
+    ],
+    "x": 23.7,
+    "y": 38.0
+   },
+   "AUCKLAND": {
+    "cc": "NZ",
+    "h": [
+     24,
+     24,
+     23,
+     20,
+     17,
+     15,
+     14,
+     15,
+     16,
+     18,
+     20,
+     22
+    ],
+    "l": [
+     16,
+     16,
+     15,
+     13,
+     11,
+     8,
+     8,
+     8,
+     10,
+     11,
+     13,
+     15
+    ],
+    "n": {
+     "EN": "Auckland",
+     "KO": "오클랜드"
+    },
+    "r": [
+     7,
+     6,
+     8,
+     10,
+     13,
+     14,
+     15,
+     15,
+     12,
+     12,
+     9,
+     9
+    ],
+    "x": 174.8,
+    "y": -36.8
+   },
+   "BALI": {
+    "cc": "ID",
+    "h": [
+     33,
+     33,
+     34,
+     34,
+     33,
+     31,
+     30,
+     30,
+     31,
+     34,
+     33,
+     33
+    ],
+    "l": [
+     24,
+     24,
+     24,
+     25,
+     24,
+     24,
+     23,
+     22,
+     23,
+     24,
+     24,
+     24
+    ],
+    "n": {
+     "EN": "Bali",
+     "KO": "발리"
+    },
+    "r": [
+     27,
+     22,
+     20,
+     9,
+     8,
+     6,
+     4,
+     4,
+     8,
+     12,
+     16,
+     22
+    ],
+    "x": 115.3,
+    "y": -8.5
+   },
+   "BANGKOK": {
+    "cc": "TH",
+    "h": [
+     32,
+     33,
+     34,
+     35,
+     34,
+     33,
+     33,
+     32,
+     32,
+     32,
+     32,
+     31
+    ],
+    "l": [
+     21,
+     23,
+     25,
+     26,
+     26,
+     25,
+     25,
+     25,
+     25,
+     24,
+     23,
+     21
+    ],
+    "n": {
+     "EN": "Bangkok",
+     "KO": "방콕"
+    },
+    "r": [
+     1,
+     2,
+     2,
+     4,
+     13,
+     12,
+     13,
+     15,
+     18,
+     14,
+     5,
+     1
+    ],
+    "x": 100.5,
+    "y": 13.7
+   },
+   "BARCELONA": {
+    "cc": "ES",
+    "h": [
+     14,
+     14,
+     16,
+     18,
+     21,
+     25,
+     28,
+     28,
+     26,
+     22,
+     17,
+     14
+    ],
+    "l": [
+     5,
+     5,
+     7,
+     9,
+     13,
+     17,
+     20,
+     20,
+     17,
+     14,
+     9,
+     6
+    ],
+    "n": {
+     "EN": "Barcelona",
+     "KO": "바르셀로나"
+    },
+    "r": [
+     5,
+     5,
+     6,
+     7,
+     7,
+     5,
+     3,
+     6,
+     6,
+     8,
+     7,
+     6
+    ],
+    "x": 2.2,
+    "y": 41.4
+   },
+   "BEIJING": {
+    "cc": "CN",
+    "h": [
+     2,
+     4,
+     11,
+     20,
+     26,
+     30,
+     31,
+     30,
+     26,
+     19,
+     10,
+     3
+    ],
+    "l": [
+     -9,
+     -7,
+     -1,
+     7,
+     13,
+     18,
+     22,
+     20,
+     14,
+     7,
+     0,
+     -7
+    ],
+    "n": {
+     "EN": "Beijing",
+     "KO": "베이징"
+    },
+    "r": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     14,
+     12,
+     7,
+     5,
+     3,
+     2
+    ],
+    "x": 116.4,
+    "y": 39.9
+   },
+   "BERLIN": {
+    "cc": "DE",
+    "h": [
+     3,
+     4,
+     8,
+     13,
+     19,
+     22,
+     24,
+     24,
+     19,
+     13,
+     7,
+     4
+    ],
+    "l": [
+     -2,
+     -2,
+     1,
+     4,
+     9,
+     12,
+     14,
+     14,
+     11,
+     6,
+     2,
+     0
+    ],
+    "n": {
+     "EN": "Berlin",
+     "KO": "베를린"
+    },
+    "r": [
+     10,
+     8,
+     9,
+     8,
+     9,
+     10,
+     8,
+     8,
+     8,
+     8,
+     10,
+     11
+    ],
+    "x": 13.4,
+    "y": 52.5
+   },
+   "BETHLEHEM": {
+    "cc": "PS",
+    "h": [
+     13,
+     14,
+     17,
+     22,
+     26,
+     28,
+     30,
+     30,
+     28,
+     25,
+     20,
+     15
+    ],
+    "l": [
+     7,
+     7,
+     9,
+     12,
+     16,
+     18,
+     20,
+     20,
+     19,
+     17,
+     13,
+     9
+    ],
+    "n": {
+     "EN": "Bethlehem",
+     "KO": "베들레헴"
+    },
+    "r": [
+     12,
+     12,
+     9,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     7,
+     10
+    ],
+    "st": {
+     "EN": "Jerusalem",
+     "KO": "예루살렘"
+    },
+    "x": 35.2,
+    "y": 31.7
+   },
+   "BOHOL": {
+    "cc": "PH",
+    "h": [
+     31,
+     32,
+     32,
+     33,
+     34,
+     33,
+     32,
+     33,
+     33,
+     32,
+     32,
+     31
+    ],
+    "l": [
+     23,
+     22,
+     23,
+     24,
+     24,
+     24,
+     24,
+     24,
+     24,
+     24,
+     24,
+     23
+    ],
+    "n": {
+     "EN": "Bohol",
+     "KO": "보홀"
+    },
+    "r": [
+     14,
+     11,
+     11,
+     9,
+     10,
+     15,
+     15,
+     13,
+     14,
+     18,
+     18,
+     16
+    ],
+    "x": 123.9,
+    "y": 9.6
+   },
+   "BORACAY": {
+    "cc": "PH",
+    "h": [
+     29,
+     29,
+     30,
+     32,
+     32,
+     32,
+     31,
+     32,
+     32,
+     31,
+     31,
+     30
+    ],
+    "l": [
+     25,
+     25,
+     25,
+     26,
+     26,
+     26,
+     25,
+     25,
+     25,
+     25,
+     26,
+     25
+    ],
+    "n": {
+     "EN": "Boracay",
+     "KO": "보라카이"
+    },
+    "r": [
+     11,
+     8,
+     7,
+     5,
+     9,
+     15,
+     17,
+     13,
+     14,
+     17,
+     14,
+     15
+    ],
+    "st": {
+     "EN": "Roxas",
+     "KO": "록사스"
+    },
+    "x": 121.9,
+    "y": 12.0
+   },
+   "BOSTON": {
+    "cc": "US",
+    "h": [
+     2,
+     4,
+     7,
+     13,
+     19,
+     24,
+     27,
+     26,
+     22,
+     16,
+     11,
+     5
+    ],
+    "l": [
+     -5,
+     -4,
+     0,
+     5,
+     10,
+     15,
+     19,
+     18,
+     14,
+     8,
+     3,
+     -2
+    ],
+    "n": {
+     "EN": "Boston",
+     "KO": "보스턴"
+    },
+    "r": [
+     11,
+     10,
+     12,
+     11,
+     12,
+     11,
+     10,
+     9,
+     9,
+     9,
+     11,
+     12
+    ],
+    "x": -71.1,
+    "y": 42.4
+   },
+   "BUDAPEST": {
+    "cc": "HU",
+    "h": [
+     3,
+     5,
+     11,
+     17,
+     22,
+     25,
+     28,
+     27,
+     22,
+     16,
+     8,
+     3
+    ],
+    "l": [
+     -3,
+     -2,
+     2,
+     7,
+     12,
+     14,
+     16,
+     16,
+     12,
+     7,
+     2,
+     -2
+    ],
+    "n": {
+     "EN": "Budapest",
+     "KO": "부다페스트"
+    },
+    "r": [
+     6,
+     5,
+     6,
+     6,
+     9,
+     7,
+     7,
+     6,
+     5,
+     5,
+     7,
+     7
+    ],
+    "x": 19.1,
+    "y": 47.5
+   },
+   "BUSAN": {
+    "cc": "KR",
+    "h": [
+     8,
+     10,
+     14,
+     18,
+     22,
+     25,
+     28,
+     30,
+     26,
+     22,
+     17,
+     10
+    ],
+    "l": [
+     0,
+     2,
+     5,
+     10,
+     15,
+     18,
+     22,
+     24,
+     20,
+     14,
+     8,
+     2
+    ],
+    "n": {
+     "EN": "Busan",
+     "KO": "부산"
+    },
+    "r": [
+     5,
+     6,
+     8,
+     9,
+     9,
+     10,
+     14,
+     12,
+     9,
+     5,
+     6,
+     5
+    ],
+    "x": 129.1,
+    "y": 35.1
+   },
+   "CAIRO": {
+    "cc": "EG",
+    "h": [
+     19,
+     20,
+     23,
+     28,
+     32,
+     35,
+     35,
+     34,
+     33,
+     30,
+     25,
+     20
+    ],
+    "l": [
+     10,
+     10,
+     12,
+     15,
+     18,
+     21,
+     23,
+     23,
+     22,
+     19,
+     15,
+     11
+    ],
+    "n": {
+     "EN": "Cairo",
+     "KO": "카이로"
+    },
+    "r": [
+     4,
+     4,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2
+    ],
+    "x": 31.2,
+    "y": 30.0
+   },
+   "CAPPADOCIA": {
+    "cc": "TR",
+    "h": [
+     4,
+     5,
+     10,
+     16,
+     20,
+     24,
+     28,
+     28,
+     24,
+     18,
+     12,
+     6
+    ],
+    "l": [
+     -4,
+     -3,
+     0,
+     5,
+     8,
+     11,
+     13,
+     13,
+     10,
+     6,
+     2,
+     -2
+    ],
+    "n": {
+     "EN": "Cappadocia",
+     "KO": "갑바도기아"
+    },
+    "r": [
+     12,
+     13,
+     13,
+     13,
+     13,
+     8,
+     2,
+     2,
+     3,
+     7,
+     9,
+     12
+    ],
+    "x": 34.8,
+    "y": 38.6
+   },
+   "CEBU": {
+    "cc": "PH",
+    "h": [
+     30,
+     30,
+     31,
+     32,
+     33,
+     32,
+     32,
+     32,
+     32,
+     31,
+     31,
+     30
+    ],
+    "l": [
+     24,
+     24,
+     25,
+     26,
+     26,
+     26,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "n": {
+     "EN": "Cebu",
+     "KO": "세부"
+    },
+    "r": [
+     12,
+     9,
+     7,
+     5,
+     9,
+     13,
+     15,
+     13,
+     14,
+     15,
+     12,
+     14
+    ],
+    "x": 123.9,
+    "y": 10.3
+   },
+   "CHIANGMAI": {
+    "cc": "TH",
+    "h": [
+     29,
+     32,
+     35,
+     36,
+     34,
+     33,
+     32,
+     31,
+     32,
+     31,
+     30,
+     28
+    ],
+    "l": [
+     14,
+     16,
+     19,
+     22,
+     24,
+     24,
+     24,
+     24,
+     23,
+     22,
+     19,
+     15
+    ],
+    "n": {
+     "EN": "Chiang Mai",
+     "KO": "치앙마이"
+    },
+    "r": [
+     1,
+     1,
+     2,
+     6,
+     15,
+     16,
+     18,
+     21,
+     17,
+     12,
+     5,
+     2
+    ],
+    "x": 99.0,
+    "y": 18.8
+   },
+   "CHICAGO": {
+    "cc": "US",
+    "h": [
+     -1,
+     2,
+     8,
+     15,
+     21,
+     26,
+     29,
+     28,
+     24,
+     17,
+     9,
+     2
+    ],
+    "l": [
+     -9,
+     -7,
+     -2,
+     4,
+     9,
+     14,
+     18,
+     17,
+     12,
+     6,
+     0,
+     -6
+    ],
+    "n": {
+     "EN": "Chicago",
+     "KO": "시카고"
+    },
+    "r": [
+     10,
+     9,
+     11,
+     12,
+     12,
+     10,
+     10,
+     10,
+     8,
+     10,
+     11,
+     11
+    ],
+    "x": -87.6,
+    "y": 41.9
+   },
+   "CORINTH": {
+    "cc": "GR",
+    "h": [
+     12,
+     14,
+     16,
+     20,
+     26,
+     31,
+     34,
+     33,
+     29,
+     23,
+     18,
+     14
+    ],
+    "l": [
+     5,
+     5,
+     7,
+     10,
+     14,
+     18,
+     21,
+     21,
+     17,
+     13,
+     10,
+     7
+    ],
+    "n": {
+     "EN": "Corinth",
+     "KO": "고린도"
+    },
+    "r": [
+     13,
+     10,
+     10,
+     8,
+     6,
+     4,
+     2,
+     2,
+     3,
+     7,
+     10,
+     12
+    ],
+    "st": {
+     "EN": "Athens",
+     "KO": "아테네"
+    },
+    "x": 23.0,
+    "y": 37.7
+   },
+   "DALAT": {
+    "cc": "VN",
+    "h": [
+     22,
+     24,
+     25,
+     25,
+     25,
+     24,
+     23,
+     23,
+     23,
+     23,
+     22,
+     21
+    ],
+    "l": [
+     12,
+     12,
+     13,
+     15,
+     16,
+     16,
+     16,
+     16,
+     16,
+     15,
+     15,
+     13
+    ],
+    "n": {
+     "EN": "Da Lat",
+     "KO": "달랏"
+    },
+    "r": [
+     2,
+     2,
+     6,
+     13,
+     20,
+     21,
+     24,
+     23,
+     24,
+     20,
+     12,
+     6
+    ],
+    "x": 108.5,
+    "y": 11.9
+   },
+   "DANANG": {
+    "cc": "VN",
+    "h": [
+     25,
+     26,
+     28,
+     31,
+     33,
+     35,
+     34,
+     34,
+     32,
+     30,
+     28,
+     25
+    ],
+    "l": [
+     20,
+     20,
+     22,
+     24,
+     25,
+     26,
+     26,
+     26,
+     25,
+     24,
+     22,
+     20
+    ],
+    "n": {
+     "EN": "Da Nang",
+     "KO": "다낭"
+    },
+    "r": [
+     14,
+     7,
+     7,
+     7,
+     10,
+     9,
+     12,
+     14,
+     17,
+     21,
+     21,
+     21
+    ],
+    "x": 108.2,
+    "y": 16.0
+   },
+   "DUBAI": {
+    "cc": "AE",
+    "h": [
+     24,
+     25,
+     28,
+     32,
+     37,
+     39,
+     41,
+     40,
+     39,
+     35,
+     30,
+     26
+    ],
+    "l": [
+     14,
+     14,
+     17,
+     20,
+     24,
+     26,
+     29,
+     29,
+     26,
+     23,
+     18,
+     15
+    ],
+    "n": {
+     "EN": "Dubai",
+     "KO": "두바이"
+    },
+    "r": [
+     2,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    "x": 55.3,
+    "y": 25.2
+   },
+   "EDINBURGH": {
+    "cc": "GB",
+    "h": [
+     7,
+     8,
+     10,
+     12,
+     15,
+     17,
+     19,
+     19,
+     16,
+     13,
+     10,
+     7
+    ],
+    "l": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     10,
+     12,
+     11,
+     9,
+     6,
+     4,
+     1
+    ],
+    "n": {
+     "EN": "Edinburgh",
+     "KO": "에든버러"
+    },
+    "r": [
+     12,
+     9,
+     10,
+     9,
+     10,
+     10,
+     10,
+     10,
+     10,
+     12,
+     11,
+     11
+    ],
+    "x": -3.2,
+    "y": 55.9
+   },
+   "EPHESUS": {
+    "cc": "TR",
+    "h": [
+     14,
+     15,
+     18,
+     22,
+     27,
+     32,
+     35,
+     35,
+     31,
+     26,
+     20,
+     15
+    ],
+    "l": [
+     4,
+     5,
+     6,
+     9,
+     13,
+     17,
+     20,
+     20,
+     16,
+     12,
+     8,
+     5
+    ],
+    "n": {
+     "EN": "Selcuk",
+     "KO": "에베소"
+    },
+    "r": [
+     9,
+     8,
+     7,
+     5,
+     4,
+     2,
+     1,
+     1,
+     2,
+     4,
+     6,
+     10
+    ],
+    "x": 27.4,
+    "y": 37.9
+   },
+   "FLORENCE": {
+    "cc": "IT",
+    "h": [
+     11,
+     12,
+     16,
+     18,
+     24,
+     28,
+     31,
+     32,
+     27,
+     21,
+     15,
+     11
+    ],
+    "l": [
+     2,
+     2,
+     5,
+     8,
+     12,
+     15,
+     18,
+     18,
+     14,
+     10,
+     5,
+     3
+    ],
+    "n": {
+     "EN": "Florence",
+     "KO": "피렌체"
+    },
+    "r": [
+     8,
+     7,
+     8,
+     10,
+     8,
+     6,
+     4,
+     5,
+     6,
+     8,
+     9,
+     8
+    ],
+    "x": 11.3,
+    "y": 43.8
+   },
+   "FRANKFURT": {
+    "cc": "DE",
+    "h": [
+     4,
+     6,
+     10,
+     14,
+     20,
+     22,
+     25,
+     25,
+     20,
+     14,
+     8,
+     5
+    ],
+    "l": [
+     -1,
+     -1,
+     2,
+     4,
+     8,
+     12,
+     14,
+     13,
+     10,
+     6,
+     2,
+     0
+    ],
+    "n": {
+     "EN": "Frankfurt",
+     "KO": "프랑크푸르트"
+    },
+    "r": [
+     10,
+     7,
+     9,
+     8,
+     10,
+     10,
+     9,
+     8,
+     8,
+     9,
+     10,
+     10
+    ],
+    "x": 8.7,
+    "y": 50.1
+   },
+   "FUKUOKA": {
+    "cc": "JP",
+    "h": [
+     10,
+     12,
+     15,
+     20,
+     24,
+     27,
+     31,
+     32,
+     29,
+     24,
+     18,
+     13
+    ],
+    "l": [
+     4,
+     4,
+     7,
+     12,
+     16,
+     20,
+     25,
+     25,
+     22,
+     16,
+     11,
+     6
+    ],
+    "n": {
+     "EN": "Fukuoka",
+     "KO": "후쿠오카"
+    },
+    "r": [
+     9,
+     9,
+     10,
+     10,
+     9,
+     12,
+     11,
+     10,
+     10,
+     7,
+     8,
+     8
+    ],
+    "x": 130.4,
+    "y": 33.6
+   },
+   "GALILEE": {
+    "cc": "IL",
+    "h": [
+     18,
+     19,
+     23,
+     28,
+     33,
+     36,
+     38,
+     38,
+     36,
+     32,
+     26,
+     20
+    ],
+    "l": [
+     10,
+     10,
+     12,
+     15,
+     19,
+     22,
+     25,
+     25,
+     23,
+     21,
+     16,
+     12
+    ],
+    "n": {
+     "EN": "Tiberias",
+     "KO": "갈릴리"
+    },
+    "r": [
+     12,
+     10,
+     8,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     3,
+     6,
+     10
+    ],
+    "x": 35.5,
+    "y": 32.8
+   },
+   "GANGNEUNG": {
+    "cc": "KR",
+    "h": [
+     5,
+     7,
+     12,
+     18,
+     23,
+     25,
+     28,
+     29,
+     25,
+     20,
+     14,
+     8
+    ],
+    "l": [
+     -3,
+     -1,
+     3,
+     8,
+     13,
+     18,
+     22,
+     22,
+     17,
+     12,
+     6,
+     0
+    ],
+    "n": {
+     "EN": "Gangneung",
+     "KO": "강릉"
+    },
+    "r": [
+     6,
+     6,
+     9,
+     9,
+     9,
+     11,
+     16,
+     16,
+     12,
+     8,
+     7,
+     5
+    ],
+    "x": 128.9,
+    "y": 37.8
+   },
+   "GENEVA": {
+    "cc": "CH",
+    "h": [
+     4,
+     6,
+     10,
+     14,
+     18,
+     22,
+     25,
+     24,
+     21,
+     15,
+     8,
+     4
+    ],
+    "l": [
+     -2,
+     -1,
+     1,
+     4,
+     8,
+     11,
+     13,
+     13,
+     10,
+     7,
+     2,
+     0
+    ],
+    "n": {
+     "EN": "Geneva",
+     "KO": "제네바"
+    },
+    "r": [
+     10,
+     9,
+     10,
+     9,
+     11,
+     10,
+     8,
+     9,
+     8,
+     8,
+     10,
+     10
+    ],
+    "x": 6.1,
+    "y": 46.2
+   },
+   "GUAM": {
+    "cc": "GU",
+    "h": [
+     29,
+     29,
+     30,
+     31,
+     31,
+     31,
+     31,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "l": [
+     24,
+     24,
+     24,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "n": {
+     "EN": "Guam",
+     "KO": "괌"
+    },
+    "r": [
+     20,
+     18,
+     19,
+     19,
+     20,
+     24,
+     26,
+     26,
+     25,
+     26,
+     25,
+     24
+    ],
+    "x": 144.8,
+    "y": 13.5
+   },
+   "GYEONGJU": {
+    "cc": "KR",
+    "h": [
+     6,
+     8,
+     14,
+     20,
+     26,
+     28,
+     31,
+     31,
+     26,
+     22,
+     15,
+     8
+    ],
+    "l": [
+     -5,
+     -3,
+     1,
+     6,
+     12,
+     17,
+     21,
+     22,
+     16,
+     9,
+     3,
+     -3
+    ],
+    "n": {
+     "EN": "Gyeongju",
+     "KO": "경주"
+    },
+    "r": [
+     5,
+     7,
+     8,
+     10,
+     8,
+     10,
+     13,
+     14,
+     12,
+     7,
+     7,
+     5
+    ],
+    "x": 129.2,
+    "y": 35.8
+   },
+   "HANOI": {
+    "cc": "VN",
+    "h": [
+     20,
+     21,
+     24,
+     28,
+     32,
+     34,
+     33,
+     32,
+     32,
+     30,
+     26,
+     22
+    ],
+    "l": [
+     15,
+     16,
+     19,
+     22,
+     24,
+     26,
+     26,
+     26,
+     25,
+     22,
+     19,
+     15
+    ],
+    "n": {
+     "EN": "Hanoi",
+     "KO": "하노이"
+    },
+    "r": [
+     11,
+     12,
+     18,
+     16,
+     17,
+     16,
+     18,
+     18,
+     14,
+     10,
+     7,
+     7
+    ],
+    "x": 105.8,
+    "y": 21.0
+   },
+   "HAWAII": {
+    "cc": "US",
+    "h": [
+     27,
+     27,
+     27,
+     28,
+     29,
+     31,
+     31,
+     32,
+     31,
+     30,
+     29,
+     27
+    ],
+    "l": [
+     19,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     24,
+     24,
+     23,
+     22,
+     20
+    ],
+    "n": {
+     "EN": "Honolulu",
+     "KO": "하와이(호놀룰루)"
+    },
+    "r": [
+     8,
+     7,
+     9,
+     8,
+     6,
+     6,
+     7,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "x": -157.9,
+    "y": 21.3
+   },
+   "HOCHIMINH": {
+    "cc": "VN",
+    "h": [
+     32,
+     33,
+     34,
+     34,
+     35,
+     34,
+     33,
+     33,
+     33,
+     32,
+     32,
+     32
+    ],
+    "l": [
+     23,
+     23,
+     25,
+     26,
+     26,
+     26,
+     25,
+     25,
+     25,
+     25,
+     25,
+     24
+    ],
+    "n": {
+     "EN": "Ho Chi Minh City",
+     "KO": "호찌민"
+    },
+    "r": [
+     2,
+     1,
+     1,
+     4,
+     13,
+     16,
+     19,
+     17,
+     18,
+     16,
+     9,
+     5
+    ],
+    "x": 106.7,
+    "y": 10.8
+   },
+   "HONGKONG": {
+    "cc": "HK",
+    "h": [
+     19,
+     19,
+     22,
+     26,
+     29,
+     31,
+     32,
+     31,
+     30,
+     28,
+     24,
+     20
+    ],
+    "l": [
+     15,
+     15,
+     18,
+     21,
+     24,
+     26,
+     27,
+     27,
+     26,
+     24,
+     20,
+     16
+    ],
+    "n": {
+     "EN": "Hong Kong",
+     "KO": "홍콩"
+    },
+    "r": [
+     6,
+     8,
+     10,
+     11,
+     15,
+     19,
+     18,
+     18,
+     15,
+     8,
+     6,
+     5
+    ],
+    "x": 114.2,
+    "y": 22.3
+   },
+   "INTERLAKEN": {
+    "cc": "CH",
+    "h": [
+     3,
+     5,
+     10,
+     15,
+     19,
+     22,
+     24,
+     24,
+     19,
+     14,
+     8,
+     4
+    ],
+    "l": [
+     -3,
+     -2,
+     1,
+     4,
+     8,
+     12,
+     14,
+     14,
+     10,
+     6,
+     1,
+     -2
+    ],
+    "n": {
+     "EN": "Interlaken",
+     "KO": "인터라켄"
+    },
+    "r": [
+     9,
+     8,
+     10,
+     10,
+     12,
+     13,
+     13,
+     13,
+     10,
+     9,
+     10,
+     10
+    ],
+    "x": 7.9,
+    "y": 46.6
+   },
+   "ISTANBUL": {
+    "cc": "TR",
+    "h": [
+     9,
+     9,
+     11,
+     16,
+     21,
+     26,
+     28,
+     28,
+     25,
+     20,
+     15,
+     11
+    ],
+    "l": [
+     3,
+     3,
+     4,
+     8,
+     12,
+     16,
+     18,
+     19,
+     16,
+     12,
+     8,
+     5
+    ],
+    "n": {
+     "EN": "Istanbul",
+     "KO": "이스탄불"
+    },
+    "r": [
+     18,
+     15,
+     14,
+     10,
+     8,
+     5,
+     4,
+     4,
+     6,
+     10,
+     13,
+     17
+    ],
+    "x": 29.0,
+    "y": 41.0
+   },
+   "JEJU": {
+    "cc": "KR",
+    "h": [
+     9,
+     10,
+     13,
+     18,
+     22,
+     25,
+     29,
+     30,
+     26,
+     22,
+     16,
+     11
+    ],
+    "l": [
+     4,
+     4,
+     7,
+     11,
+     15,
+     19,
+     24,
+     25,
+     21,
+     16,
+     10,
+     6
+    ],
+    "n": {
+     "EN": "Jeju",
+     "KO": "제주"
+    },
+    "r": [
+     12,
+     10,
+     10,
+     9,
+     10,
+     12,
+     12,
+     13,
+     11,
+     7,
+     10,
+     12
+    ],
+    "x": 126.5,
+    "y": 33.4
+   },
+   "JEONJU": {
+    "cc": "KR",
+    "h": [
+     5,
+     8,
+     13,
+     20,
+     25,
+     28,
+     31,
+     31,
+     27,
+     22,
+     14,
+     7
+    ],
+    "l": [
+     -4,
+     -3,
+     1,
+     7,
+     13,
+     18,
+     23,
+     23,
+     17,
+     10,
+     4,
+     -2
+    ],
+    "n": {
+     "EN": "Jeonju",
+     "KO": "전주"
+    },
+    "r": [
+     8,
+     7,
+     9,
+     9,
+     9,
+     10,
+     16,
+     15,
+     9,
+     7,
+     9,
+     9
+    ],
+    "x": 127.1,
+    "y": 35.8
+   },
+   "JERUSALEM": {
+    "cc": "IL",
+    "h": [
+     13,
+     14,
+     17,
+     22,
+     26,
+     28,
+     30,
+     30,
+     28,
+     25,
+     20,
+     15
+    ],
+    "l": [
+     7,
+     7,
+     9,
+     12,
+     16,
+     18,
+     20,
+     20,
+     19,
+     17,
+     13,
+     9
+    ],
+    "n": {
+     "EN": "Jerusalem",
+     "KO": "예루살렘"
+    },
+    "r": [
+     12,
+     12,
+     9,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     4,
+     7,
+     10
+    ],
+    "x": 35.2,
+    "y": 31.8
+   },
+   "KAGOSHIMA": {
+    "cc": "JP",
+    "h": [
+     13,
+     15,
+     18,
+     22,
+     26,
+     28,
+     32,
+     33,
+     30,
+     26,
+     21,
+     15
+    ],
+    "l": [
+     5,
+     6,
+     9,
+     13,
+     17,
+     21,
+     25,
+     26,
+     23,
+     18,
+     12,
+     7
+    ],
+    "n": {
+     "EN": "Kagoshima",
+     "KO": "가고시마"
+    },
+    "r": [
+     10,
+     10,
+     13,
+     11,
+     11,
+     17,
+     13,
+     12,
+     11,
+     8,
+     9,
+     10
+    ],
+    "x": 130.6,
+    "y": 31.6
+   },
+   "KAOHSIUNG": {
+    "cc": "TW",
+    "h": [
+     24,
+     25,
+     27,
+     29,
+     31,
+     32,
+     33,
+     32,
+     32,
+     30,
+     28,
+     25
+    ],
+    "l": [
+     16,
+     17,
+     20,
+     23,
+     25,
+     26,
+     27,
+     26,
+     26,
+     24,
+     22,
+     18
+    ],
+    "n": {
+     "EN": "Kaohsiung",
+     "KO": "가오슝"
+    },
+    "r": [
+     3,
+     3,
+     4,
+     5,
+     6,
+     13,
+     13,
+     17,
+     10,
+     4,
+     3,
+     3
+    ],
+    "x": 120.3,
+    "y": 22.6
+   },
+   "KOTAKINABALU": {
+    "cc": "MY",
+    "h": [
+     30,
+     31,
+     32,
+     32,
+     32,
+     32,
+     32,
+     32,
+     31,
+     31,
+     31,
+     31
+    ],
+    "l": [
+     23,
+     23,
+     23,
+     24,
+     24,
+     24,
+     24,
+     24,
+     24,
+     24,
+     24,
+     23
+    ],
+    "n": {
+     "EN": "Kota Kinabalu",
+     "KO": "코타키나발루"
+    },
+    "r": [
+     8,
+     7,
+     6,
+     8,
+     12,
+     13,
+     13,
+     13,
+     14,
+     16,
+     17,
+     13
+    ],
+    "x": 116.1,
+    "y": 6.0
+   },
+   "KUALALUMPUR": {
+    "cc": "MY",
+    "h": [
+     32,
+     33,
+     33,
+     33,
+     33,
+     33,
+     32,
+     32,
+     32,
+     32,
+     32,
+     32
+    ],
+    "l": [
+     22,
+     23,
+     23,
+     24,
+     24,
+     24,
+     23,
+     23,
+     23,
+     23,
+     23,
+     23
+    ],
+    "n": {
+     "EN": "Kuala Lumpur",
+     "KO": "쿠알라룸푸르"
+    },
+    "r": [
+     11,
+     12,
+     14,
+     16,
+     13,
+     9,
+     10,
+     11,
+     13,
+     16,
+     18,
+     15
+    ],
+    "x": 101.7,
+    "y": 3.1
+   },
+   "KYOTO": {
+    "cc": "JP",
+    "h": [
+     9,
+     10,
+     14,
+     20,
+     25,
+     28,
+     32,
+     34,
+     29,
+     23,
+     17,
+     12
+    ],
+    "l": [
+     2,
+     2,
+     4,
+     9,
+     14,
+     19,
+     24,
+     25,
+     21,
+     14,
+     8,
+     4
+    ],
+    "n": {
+     "EN": "Kyoto",
+     "KO": "교토"
+    },
+    "r": [
+     8,
+     9,
+     11,
+     11,
+     11,
+     13,
+     13,
+     9,
+     11,
+     9,
+     7,
+     8
+    ],
+    "x": 135.8,
+    "y": 35.0
+   },
+   "LASVEGAS": {
+    "cc": "US",
+    "h": [
+     14,
+     17,
+     21,
+     26,
+     32,
+     37,
+     40,
+     39,
+     34,
+     27,
+     19,
+     14
+    ],
+    "l": [
+     4,
+     6,
+     10,
+     13,
+     19,
+     24,
+     27,
+     26,
+     22,
+     15,
+     8,
+     4
+    ],
+    "n": {
+     "EN": "Las Vegas",
+     "KO": "라스베이거스"
+    },
+    "r": [
+     3,
+     4,
+     3,
+     2,
+     1,
+     1,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3
+    ],
+    "x": -115.2,
+    "y": 36.1
+   },
+   "LISBON": {
+    "cc": "PT",
+    "h": [
+     14,
+     16,
+     18,
+     19,
+     22,
+     25,
+     27,
+     28,
+     26,
+     22,
+     18,
+     15
+    ],
+    "l": [
+     8,
+     9,
+     10,
+     11,
+     13,
+     16,
+     17,
+     18,
+     17,
+     15,
+     11,
+     9
+    ],
+    "n": {
+     "EN": "Lisbon",
+     "KO": "리스본"
+    },
+    "r": [
+     15,
+     15,
+     13,
+     12,
+     8,
+     5,
+     2,
+     2,
+     6,
+     11,
+     14,
+     14
+    ],
+    "x": -9.2,
+    "y": 38.7
+   },
+   "LONDON": {
+    "cc": "GB",
+    "h": [
+     8,
+     9,
+     12,
+     15,
+     18,
+     21,
+     23,
+     23,
+     20,
+     16,
+     11,
+     8
+    ],
+    "l": [
+     3,
+     3,
+     5,
+     6,
+     9,
+     12,
+     14,
+     14,
+     11,
+     9,
+     6,
+     3
+    ],
+    "n": {
+     "EN": "London",
+     "KO": "런던"
+    },
+    "r": [
+     11,
+     8,
+     10,
+     9,
+     9,
+     7,
+     6,
+     8,
+     9,
+     11,
+     11,
+     10
+    ],
+    "x": -0.1,
+    "y": 51.5
+   },
+   "LOSANGELES": {
+    "cc": "US",
+    "h": [
+     20,
+     20,
+     21,
+     23,
+     24,
+     26,
+     28,
+     29,
+     28,
+     26,
+     23,
+     20
+    ],
+    "l": [
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     18,
+     18,
+     17,
+     15,
+     11,
+     9
+    ],
+    "n": {
+     "EN": "Los Angeles",
+     "KO": "로스앤젤레스"
+    },
+    "r": [
+     6,
+     6,
+     6,
+     3,
+     1,
+     1,
+     0,
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "x": -118.3,
+    "y": 34.1
+   },
+   "MACAU": {
+    "cc": "MO",
+    "h": [
+     18,
+     18,
+     21,
+     24,
+     28,
+     30,
+     32,
+     31,
+     30,
+     27,
+     23,
+     20
+    ],
+    "l": [
+     12,
+     13,
+     16,
+     20,
+     24,
+     26,
+     26,
+     26,
+     25,
+     22,
+     18,
+     14
+    ],
+    "n": {
+     "EN": "Macau",
+     "KO": "마카오"
+    },
+    "r": [
+     6,
+     10,
+     12,
+     12,
+     15,
+     17,
+     16,
+     16,
+     13,
+     7,
+     5,
+     4
+    ],
+    "x": 113.5,
+    "y": 22.2
+   },
+   "MADRID": {
+    "cc": "ES",
+    "h": [
+     10,
+     12,
+     16,
+     18,
+     22,
+     28,
+     32,
+     31,
+     26,
+     19,
+     14,
+     10
+    ],
+    "l": [
+     3,
+     4,
+     6,
+     8,
+     11,
+     16,
+     19,
+     19,
+     15,
+     11,
+     6,
+     4
+    ],
+    "n": {
+     "EN": "Madrid",
+     "KO": "마드리드"
+    },
+    "r": [
+     8,
+     8,
+     7,
+     10,
+     10,
+     6,
+     3,
+     3,
+     5,
+     10,
+     9,
+     10
+    ],
+    "x": -3.7,
+    "y": 40.4
+   },
+   "MANILA": {
+    "cc": "PH",
+    "h": [
+     30,
+     30,
+     32,
+     34,
+     33,
+     32,
+     31,
+     31,
+     31,
+     31,
+     31,
+     30
+    ],
+    "l": [
+     24,
+     24,
+     25,
+     26,
+     27,
+     26,
+     26,
+     26,
+     26,
+     26,
+     25,
+     24
+    ],
+    "n": {
+     "EN": "Manila",
+     "KO": "마닐라"
+    },
+    "r": [
+     4,
+     3,
+     3,
+     3,
+     9,
+     14,
+     19,
+     19,
+     18,
+     14,
+     10,
+     8
+    ],
+    "x": 121.0,
+    "y": 14.6
+   },
+   "MELBOURNE": {
+    "cc": "AU",
+    "h": [
+     26,
+     27,
+     24,
+     21,
+     18,
+     15,
+     14,
+     16,
+     18,
+     20,
+     23,
+     24
+    ],
+    "l": [
+     16,
+     16,
+     14,
+     12,
+     10,
+     8,
+     7,
+     8,
+     9,
+     11,
+     13,
+     14
+    ],
+    "n": {
+     "EN": "Melbourne",
+     "KO": "멜버른"
+    },
+    "r": [
+     9,
+     7,
+     9,
+     10,
+     12,
+     14,
+     14,
+     15,
+     14,
+     13,
+     11,
+     10
+    ],
+    "x": 145.0,
+    "y": -37.8
+   },
+   "MILAN": {
+    "cc": "IT",
+    "h": [
+     6,
+     9,
+     14,
+     17,
+     22,
+     26,
+     29,
+     28,
+     24,
+     18,
+     11,
+     6
+    ],
+    "l": [
+     -1,
+     0,
+     4,
+     7,
+     12,
+     15,
+     18,
+     18,
+     14,
+     9,
+     4,
+     0
+    ],
+    "n": {
+     "EN": "Milan",
+     "KO": "밀라노"
+    },
+    "r": [
+     7,
+     5,
+     7,
+     8,
+     9,
+     8,
+     5,
+     7,
+     6,
+     8,
+     6,
+     6
+    ],
+    "x": 9.2,
+    "y": 45.5
+   },
+   "MUNICH": {
+    "cc": "DE",
+    "h": [
+     3,
+     4,
+     9,
+     12,
+     18,
+     20,
+     23,
+     23,
+     19,
+     13,
+     7,
+     4
+    ],
+    "l": [
+     -4,
+     -3,
+     0,
+     3,
+     7,
+     10,
+     13,
+     12,
+     9,
+     5,
+     0,
+     -2
+    ],
+    "n": {
+     "EN": "Munich",
+     "KO": "뮌헨"
+    },
+    "r": [
+     10,
+     9,
+     10,
+     11,
+     12,
+     14,
+     12,
+     11,
+     10,
+     9,
+     11,
+     11
+    ],
+    "x": 11.6,
+    "y": 48.1
+   },
+   "NAGASAKI": {
+    "cc": "JP",
+    "h": [
+     11,
+     12,
+     15,
+     20,
+     24,
+     26,
+     30,
+     32,
+     29,
+     24,
+     18,
+     13
+    ],
+    "l": [
+     4,
+     4,
+     8,
+     12,
+     16,
+     20,
+     24,
+     25,
+     22,
+     16,
+     11,
+     6
+    ],
+    "n": {
+     "EN": "Nagasaki",
+     "KO": "나가사키"
+    },
+    "r": [
+     10,
+     10,
+     11,
+     10,
+     10,
+     14,
+     12,
+     11,
+     10,
+     7,
+     10,
+     10
+    ],
+    "x": 129.9,
+    "y": 32.7
+   },
+   "NAGOYA": {
+    "cc": "JP",
+    "h": [
+     9,
+     10,
+     14,
+     20,
+     25,
+     28,
+     31,
+     33,
+     29,
+     23,
+     17,
+     12
+    ],
+    "l": [
+     1,
+     1,
+     5,
+     10,
+     15,
+     19,
+     24,
+     25,
+     21,
+     15,
+     9,
+     3
+    ],
+    "n": {
+     "EN": "Nagoya",
+     "KO": "나고야"
+    },
+    "r": [
+     5,
+     6,
+     9,
+     9,
+     10,
+     12,
+     12,
+     8,
+     10,
+     9,
+     6,
+     6
+    ],
+    "x": 136.9,
+    "y": 35.2
+   },
+   "NAZARETH": {
+    "cc": "IL",
+    "h": [
+     15,
+     16,
+     19,
+     23,
+     27,
+     29,
+     31,
+     31,
+     30,
+     28,
+     22,
+     17
+    ],
+    "l": [
+     8,
+     8,
+     10,
+     13,
+     16,
+     19,
+     21,
+     22,
+     20,
+     18,
+     13,
+     10
+    ],
+    "n": {
+     "EN": "Nazareth",
+     "KO": "나사렛"
+    },
+    "r": [
+     11,
+     10,
+     7,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     6,
+     10
+    ],
+    "x": 35.3,
+    "y": 32.7
+   },
+   "NEWYORK": {
+    "cc": "US",
+    "h": [
+     4,
+     5,
+     10,
+     16,
+     22,
+     26,
+     29,
+     28,
+     24,
+     18,
+     12,
+     6
+    ],
+    "l": [
+     -3,
+     -2,
+     2,
+     7,
+     12,
+     18,
+     20,
+     20,
+     16,
+     10,
+     5,
+     0
+    ],
+    "n": {
+     "EN": "New York",
+     "KO": "뉴욕"
+    },
+    "r": [
+     10,
+     9,
+     11,
+     12,
+     11,
+     11,
+     10,
+     10,
+     9,
+     9,
+     10,
+     11
+    ],
+    "x": -74.0,
+    "y": 40.7
+   },
+   "NHATRANG": {
+    "cc": "VN",
+    "h": [
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     33,
+     33,
+     32,
+     30,
+     29,
+     27
+    ],
+    "l": [
+     22,
+     22,
+     24,
+     25,
+     26,
+     26,
+     26,
+     26,
+     25,
+     24,
+     24,
+     23
+    ],
+    "n": {
+     "EN": "Nha Trang",
+     "KO": "나트랑"
+    },
+    "r": [
+     9,
+     4,
+     5,
+     5,
+     9,
+     7,
+     9,
+     10,
+     15,
+     17,
+     18,
+     15
+    ],
+    "x": 109.2,
+    "y": 12.2
+   },
+   "OKINAWA": {
+    "cc": "JP",
+    "h": [
+     20,
+     20,
+     22,
+     24,
+     27,
+     30,
+     32,
+     32,
+     31,
+     28,
+     25,
+     22
+    ],
+    "l": [
+     15,
+     15,
+     17,
+     19,
+     22,
+     25,
+     27,
+     27,
+     26,
+     24,
+     20,
+     17
+    ],
+    "n": {
+     "EN": "Okinawa",
+     "KO": "오키나와"
+    },
+    "r": [
+     10,
+     10,
+     11,
+     10,
+     11,
+     11,
+     9,
+     12,
+     12,
+     9,
+     8,
+     9
+    ],
+    "x": 127.8,
+    "y": 26.2
+   },
+   "OSAKA": {
+    "cc": "JP",
+    "h": [
+     10,
+     10,
+     14,
+     20,
+     25,
+     28,
+     32,
+     34,
+     30,
+     24,
+     18,
+     12
+    ],
+    "l": [
+     3,
+     3,
+     6,
+     11,
+     16,
+     20,
+     25,
+     26,
+     22,
+     16,
+     10,
+     5
+    ],
+    "n": {
+     "EN": "Osaka",
+     "KO": "오사카"
+    },
+    "r": [
+     6,
+     6,
+     9,
+     9,
+     10,
+     11,
+     10,
+     7,
+     10,
+     8,
+     6,
+     6
+    ],
+    "x": 135.5,
+    "y": 34.7
+   },
+   "PARIS": {
+    "cc": "FR",
+    "h": [
+     7,
+     8,
+     12,
+     15,
+     19,
+     22,
+     24,
+     25,
+     21,
+     16,
+     10,
+     8
+    ],
+    "l": [
+     2,
+     3,
+     5,
+     7,
+     10,
+     13,
+     16,
+     15,
+     12,
+     9,
+     5,
+     4
+    ],
+    "n": {
+     "EN": "Paris",
+     "KO": "파리"
+    },
+    "r": [
+     10,
+     9,
+     10,
+     9,
+     10,
+     9,
+     8,
+     7,
+     8,
+     10,
+     10,
+     11
+    ],
+    "x": 2.3,
+    "y": 48.9
+   },
+   "PATTAYA": {
+    "cc": "TH",
+    "h": [
+     31,
+     31,
+     32,
+     33,
+     32,
+     32,
+     31,
+     31,
+     31,
+     31,
+     30,
+     30
+    ],
+    "l": [
+     23,
+     24,
+     25,
+     26,
+     26,
+     26,
+     26,
+     26,
+     25,
+     24,
+     23,
+     22
+    ],
+    "n": {
+     "EN": "Pattaya",
+     "KO": "파타야"
+    },
+    "r": [
+     2,
+     2,
+     5,
+     6,
+     12,
+     12,
+     12,
+     13,
+     17,
+     18,
+     7,
+     1
+    ],
+    "x": 100.9,
+    "y": 12.9
+   },
+   "PHUKET": {
+    "cc": "TH",
+    "h": [
+     32,
+     33,
+     34,
+     34,
+     32,
+     32,
+     32,
+     32,
+     31,
+     31,
+     31,
+     32
+    ],
+    "l": [
+     24,
+     24,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     24,
+     24,
+     24,
+     24
+    ],
+    "n": {
+     "EN": "Phuket",
+     "KO": "푸껫"
+    },
+    "r": [
+     4,
+     3,
+     6,
+     11,
+     20,
+     19,
+     20,
+     19,
+     23,
+     22,
+     16,
+     8
+    ],
+    "x": 98.4,
+    "y": 7.9
+   },
+   "PHUQUOC": {
+    "cc": "VN",
+    "h": [
+     31,
+     31,
+     32,
+     32,
+     32,
+     30,
+     30,
+     30,
+     30,
+     30,
+     31,
+     30
+    ],
+    "l": [
+     23,
+     24,
+     25,
+     26,
+     26,
+     26,
+     25,
+     25,
+     25,
+     24,
+     24,
+     23
+    ],
+    "n": {
+     "EN": "Phu Quoc",
+     "KO": "푸꾸옥"
+    },
+    "r": [
+     5,
+     4,
+     7,
+     12,
+     19,
+     21,
+     22,
+     24,
+     23,
+     22,
+     14,
+     6
+    ],
+    "x": 104.0,
+    "y": 10.2
+   },
+   "PRAGUE": {
+    "cc": "CZ",
+    "h": [
+     3,
+     4,
+     9,
+     15,
+     20,
+     23,
+     25,
+     25,
+     20,
+     14,
+     7,
+     3
+    ],
+    "l": [
+     -2,
+     -2,
+     2,
+     5,
+     10,
+     13,
+     14,
+     14,
+     10,
+     6,
+     2,
+     -1
+    ],
+    "n": {
+     "EN": "Prague",
+     "KO": "프라하"
+    },
+    "r": [
+     6,
+     5,
+     7,
+     6,
+     8,
+     9,
+     9,
+     8,
+     7,
+     6,
+     7,
+     6
+    ],
+    "x": 14.4,
+    "y": 50.1
+   },
+   "QINGDAO": {
+    "cc": "CN",
+    "h": [
+     3,
+     4,
+     9,
+     14,
+     20,
+     23,
+     27,
+     28,
+     25,
+     20,
+     12,
+     5
+    ],
+    "l": [
+     -4,
+     -2,
+     2,
+     8,
+     13,
+     18,
+     22,
+     23,
+     19,
+     13,
+     6,
+     -1
+    ],
+    "n": {
+     "EN": "Qingdao",
+     "KO": "칭다오"
+    },
+    "r": [
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     12,
+     11,
+     7,
+     5,
+     5,
+     4
+    ],
+    "x": 120.3,
+    "y": 36.1
+   },
+   "QUEENSTOWN": {
+    "cc": "NZ",
+    "h": [
+     22,
+     22,
+     19,
+     15,
+     12,
+     8,
+     8,
+     10,
+     13,
+     15,
+     18,
+     20
+    ],
+    "l": [
+     10,
+     9,
+     7,
+     4,
+     2,
+     -1,
+     -2,
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "n": {
+     "EN": "Queenstown",
+     "KO": "퀸스타운"
+    },
+    "r": [
+     8,
+     6,
+     7,
+     7,
+     10,
+     9,
+     8,
+     8,
+     8,
+     8,
+     8,
+     9
+    ],
+    "x": 168.7,
+    "y": -45.0
+   },
+   "ROME": {
+    "cc": "IT",
+    "h": [
+     12,
+     13,
+     15,
+     18,
+     23,
+     27,
+     30,
+     31,
+     26,
+     21,
+     16,
+     13
+    ],
+    "l": [
+     3,
+     4,
+     5,
+     8,
+     12,
+     15,
+     18,
+     18,
+     15,
+     11,
+     7,
+     4
+    ],
+    "n": {
+     "EN": "Rome",
+     "KO": "로마"
+    },
+    "r": [
+     7,
+     8,
+     8,
+     9,
+     6,
+     4,
+     2,
+     3,
+     6,
+     8,
+     10,
+     8
+    ],
+    "x": 12.5,
+    "y": 41.9
+   },
+   "SANFRANCISCO": {
+    "cc": "US",
+    "h": [
+     14,
+     16,
+     17,
+     17,
+     18,
+     19,
+     19,
+     20,
+     21,
+     21,
+     17,
+     14
+    ],
+    "l": [
+     8,
+     9,
+     9,
+     10,
+     11,
+     12,
+     12,
+     13,
+     13,
+     12,
+     10,
+     8
+    ],
+    "n": {
+     "EN": "San Francisco",
+     "KO": "샌프란시스코"
+    },
+    "r": [
+     12,
+     11,
+     11,
+     6,
+     4,
+     2,
+     0,
+     1,
+     2,
+     4,
+     9,
+     12
+    ],
+    "x": -122.4,
+    "y": 37.8
+   },
+   "SAPPORO": {
+    "cc": "JP",
+    "h": [
+     0,
+     0,
+     4,
+     12,
+     18,
+     22,
+     25,
+     26,
+     23,
+     16,
+     9,
+     2
+    ],
+    "l": [
+     -6,
+     -6,
+     -2,
+     3,
+     9,
+     13,
+     18,
+     19,
+     15,
+     8,
+     2,
+     -4
+    ],
+    "n": {
+     "EN": "Sapporo",
+     "KO": "삿포로"
+    },
+    "r": [
+     18,
+     16,
+     14,
+     10,
+     8,
+     8,
+     8,
+     10,
+     10,
+     12,
+     15,
+     16
+    ],
+    "x": 141.3,
+    "y": 43.1
+   },
+   "SEOUL": {
+    "cc": "KR",
+    "h": [
+     2,
+     5,
+     11,
+     18,
+     24,
+     28,
+     29,
+     30,
+     26,
+     20,
+     12,
+     4
+    ],
+    "l": [
+     -6,
+     -3,
+     2,
+     8,
+     14,
+     19,
+     22,
+     23,
+     18,
+     11,
+     4,
+     -3
+    ],
+    "n": {
+     "EN": "Seoul",
+     "KO": "서울"
+    },
+    "r": [
+     6,
+     6,
+     7,
+     8,
+     9,
+     10,
+     16,
+     15,
+     9,
+     6,
+     9,
+     8
+    ],
+    "x": 127.0,
+    "y": 37.6
+   },
+   "SHANGHAI": {
+    "cc": "CN",
+    "h": [
+     8,
+     9,
+     13,
+     19,
+     24,
+     27,
+     32,
+     32,
+     27,
+     22,
+     17,
+     11
+    ],
+    "l": [
+     0,
+     2,
+     5,
+     11,
+     16,
+     20,
+     25,
+     25,
+     20,
+     15,
+     9,
+     2
+    ],
+    "n": {
+     "EN": "Shanghai",
+     "KO": "상하이"
+    },
+    "r": [
+     9,
+     10,
+     13,
+     13,
+     13,
+     14,
+     12,
+     10,
+     12,
+     9,
+     8,
+     7
+    ],
+    "x": 121.5,
+    "y": 31.2
+   },
+   "SIEMREAP": {
+    "cc": "KH",
+    "h": [
+     31,
+     32,
+     35,
+     35,
+     35,
+     33,
+     33,
+     32,
+     32,
+     31,
+     32,
+     31
+    ],
+    "l": [
+     20,
+     21,
+     23,
+     24,
+     25,
+     25,
+     24,
+     25,
+     25,
+     22,
+     22,
+     20
+    ],
+    "n": {
+     "EN": "Siem Reap",
+     "KO": "시엠레아프"
+    },
+    "r": [
+     3,
+     6,
+     8,
+     11,
+     13,
+     20,
+     25,
+     18,
+     27,
+     29,
+     12,
+     6
+    ],
+    "x": 103.9,
+    "y": 13.4
+   },
+   "SINGAPORE": {
+    "cc": "SG",
+    "h": [
+     31,
+     32,
+     32,
+     32,
+     32,
+     32,
+     31,
+     31,
+     32,
+     32,
+     31,
+     30
+    ],
+    "l": [
+     24,
+     25,
+     25,
+     25,
+     26,
+     26,
+     25,
+     25,
+     25,
+     25,
+     25,
+     24
+    ],
+    "n": {
+     "EN": "Singapore",
+     "KO": "싱가포르"
+    },
+    "r": [],
+    "x": 103.8,
+    "y": 1.3
+   },
+   "SOKCHO": {
+    "cc": "KR",
+    "h": [
+     4,
+     6,
+     11,
+     16,
+     21,
+     24,
+     27,
+     28,
+     24,
+     20,
+     13,
+     7
+    ],
+    "l": [
+     -4,
+     -2,
+     2,
+     7,
+     12,
+     16,
+     21,
+     21,
+     16,
+     11,
+     5,
+     -2
+    ],
+    "n": {
+     "EN": "Sokcho",
+     "KO": "속초"
+    },
+    "r": [
+     6,
+     6,
+     8,
+     9,
+     9,
+     12,
+     16,
+     15,
+     12,
+     7,
+     8,
+     5
+    ],
+    "x": 128.6,
+    "y": 38.2
+   },
+   "SYDNEY": {
+    "cc": "AU",
+    "h": [
+     26,
+     26,
+     25,
+     23,
+     21,
+     18,
+     17,
+     19,
+     21,
+     23,
+     24,
+     26
+    ],
+    "l": [
+     20,
+     20,
+     18,
+     15,
+     12,
+     10,
+     9,
+     10,
+     12,
+     14,
+     16,
+     18
+    ],
+    "n": {
+     "EN": "Sydney",
+     "KO": "시드니"
+    },
+    "r": [
+     12,
+     13,
+     14,
+     11,
+     12,
+     10,
+     10,
+     8,
+     9,
+     11,
+     13,
+     11
+    ],
+    "x": 151.2,
+    "y": -33.9
+   },
+   "TAICHUNG": {
+    "cc": "TW",
+    "h": [
+     22,
+     23,
+     25,
+     28,
+     31,
+     32,
+     33,
+     33,
+     32,
+     30,
+     28,
+     24
+    ],
+    "l": [
+     13,
+     14,
+     16,
+     20,
+     23,
+     25,
+     26,
+     25,
+     25,
+     22,
+     19,
+     15
+    ],
+    "n": {
+     "EN": "Taichung",
+     "KO": "타이중"
+    },
+    "r": [
+     7,
+     8,
+     10,
+     11,
+     12,
+     14,
+     14,
+     16,
+     8,
+     3,
+     4,
+     5
+    ],
+    "x": 120.6,
+    "y": 24.1
+   },
+   "TAIPEI": {
+    "cc": "TW",
+    "h": [
+     19,
+     20,
+     23,
+     26,
+     30,
+     33,
+     35,
+     34,
+     32,
+     28,
+     25,
+     21
+    ],
+    "l": [
+     14,
+     14,
+     16,
+     19,
+     23,
+     25,
+     27,
+     26,
+     25,
+     22,
+     20,
+     16
+    ],
+    "n": {
+     "EN": "Taipei",
+     "KO": "타이베이"
+    },
+    "r": [
+     14,
+     13,
+     14,
+     14,
+     15,
+     16,
+     12,
+     15,
+     13,
+     13,
+     12,
+     13
+    ],
+    "x": 121.5,
+    "y": 25.1
+   },
+   "THESSALONIKI": {
+    "cc": "GR",
+    "h": [
+     9,
+     11,
+     14,
+     19,
+     24,
+     29,
+     32,
+     31,
+     27,
+     21,
+     15,
+     11
+    ],
+    "l": [
+     1,
+     2,
+     4,
+     8,
+     12,
+     16,
+     19,
+     18,
+     15,
+     11,
+     7,
+     3
+    ],
+    "n": {
+     "EN": "Thessaloniki",
+     "KO": "데살로니가"
+    },
+    "r": [
+     12,
+     11,
+     12,
+     11,
+     11,
+     8,
+     6,
+     5,
+     6,
+     9,
+     12,
+     12
+    ],
+    "x": 22.9,
+    "y": 40.6
+   },
+   "TOKYO": {
+    "cc": "JP",
+    "h": [
+     10,
+     11,
+     14,
+     19,
+     24,
+     26,
+     30,
+     31,
+     28,
+     22,
+     17,
+     12
+    ],
+    "l": [
+     1,
+     2,
+     5,
+     10,
+     15,
+     18,
+     22,
+     24,
+     20,
+     15,
+     9,
+     4
+    ],
+    "n": {
+     "EN": "Tokyo",
+     "KO": "도쿄"
+    },
+    "r": [
+     4,
+     5,
+     9,
+     10,
+     10,
+     12,
+     10,
+     8,
+     11,
+     10,
+     7,
+     5
+    ],
+    "x": 139.7,
+    "y": 35.7
+   },
+   "TORONTO": {
+    "cc": "CA",
+    "h": [
+     -1,
+     0,
+     5,
+     11,
+     18,
+     24,
+     26,
+     25,
+     21,
+     14,
+     7,
+     2
+    ],
+    "l": [
+     -7,
+     -6,
+     -2,
+     4,
+     10,
+     15,
+     18,
+     17,
+     13,
+     7,
+     2,
+     -4
+    ],
+    "n": {
+     "EN": "Toronto",
+     "KO": "토론토"
+    },
+    "r": [
+     15,
+     12,
+     13,
+     12,
+     12,
+     11,
+     10,
+     10,
+     11,
+     11,
+     13,
+     14
+    ],
+    "x": -79.4,
+    "y": 43.7
+   },
+   "ULAANBAATAR": {
+    "cc": "MN",
+    "h": [
+     -16,
+     -10,
+     -1,
+     10,
+     18,
+     23,
+     25,
+     22,
+     17,
+     8,
+     -5,
+     -14
+    ],
+    "l": [
+     -26,
+     -22,
+     -14,
+     -4,
+     3,
+     10,
+     13,
+     10,
+     4,
+     -5,
+     -16,
+     -23
+    ],
+    "n": {
+     "EN": "Ulaanbaatar",
+     "KO": "울란바토르"
+    },
+    "r": [
+     8,
+     6,
+     8,
+     8,
+     9,
+     14,
+     17,
+     16,
+     9,
+     8,
+     8,
+     9
+    ],
+    "x": 106.9,
+    "y": 47.9
+   },
+   "VANCOUVER": {
+    "cc": "CA",
+    "h": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     19,
+     22,
+     22,
+     19,
+     14,
+     9,
+     6
+    ],
+    "l": [
+     0,
+     2,
+     3,
+     5,
+     8,
+     11,
+     13,
+     13,
+     10,
+     7,
+     3,
+     1
+    ],
+    "n": {
+     "EN": "Vancouver",
+     "KO": "밴쿠버"
+    },
+    "r": [
+     18,
+     16,
+     17,
+     14,
+     13,
+     11,
+     7,
+     7,
+     9,
+     14,
+     20,
+     20
+    ],
+    "x": -123.1,
+    "y": 49.3
+   },
+   "VENICE": {
+    "cc": "IT",
+    "h": [
+     7,
+     9,
+     12,
+     16,
+     22,
+     25,
+     28,
+     28,
+     24,
+     18,
+     12,
+     7
+    ],
+    "l": [
+     0,
+     1,
+     4,
+     8,
+     13,
+     16,
+     18,
+     18,
+     14,
+     10,
+     4,
+     1
+    ],
+    "n": {
+     "EN": "Venice",
+     "KO": "베네치아"
+    },
+    "r": [
+     6,
+     5,
+     6,
+     8,
+     8,
+     9,
+     6,
+     6,
+     6,
+     7,
+     6,
+     6
+    ],
+    "x": 12.3,
+    "y": 45.4
+   },
+   "VIENNA": {
+    "cc": "AT",
+    "h": [
+     3,
+     5,
+     10,
+     15,
+     20,
+     23,
+     26,
+     25,
+     20,
+     14,
+     8,
+     4
+    ],
+    "l": [
+     -2,
+     -1,
+     2,
+     6,
+     10,
+     14,
+     15,
+     15,
+     12,
+     7,
+     2,
+     0
+    ],
+    "n": {
+     "EN": "Vienna",
+     "KO": "빈(비엔나)"
+    },
+    "r": [
+     7,
+     8,
+     8,
+     8,
+     8,
+     9,
+     9,
+     8,
+     7,
+     6,
+     8,
+     8
+    ],
+    "x": 16.4,
+    "y": 48.2
+   },
+   "VIENTIANE": {
+    "cc": "LA",
+    "h": [
+     28,
+     30,
+     33,
+     34,
+     33,
+     32,
+     31,
+     31,
+     31,
+     31,
+     30,
+     28
+    ],
+    "l": [
+     16,
+     18,
+     22,
+     24,
+     25,
+     25,
+     25,
+     25,
+     24,
+     23,
+     19,
+     17
+    ],
+    "n": {
+     "EN": "Vientiane",
+     "KO": "비엔티안"
+    },
+    "r": [
+     1,
+     2,
+     4,
+     8,
+     15,
+     18,
+     20,
+     21,
+     17,
+     9,
+     2,
+     1
+    ],
+    "x": 102.6,
+    "y": 18.0
+   },
+   "WASHINGTON": {
+    "cc": "US",
+    "h": [
+     6,
+     8,
+     13,
+     19,
+     24,
+     29,
+     31,
+     30,
+     26,
+     20,
+     14,
+     8
+    ],
+    "l": [
+     -4,
+     -3,
+     0,
+     6,
+     11,
+     16,
+     19,
+     18,
+     14,
+     7,
+     2,
+     -3
+    ],
+    "n": {
+     "EN": "Washington DC",
+     "KO": "워싱턴 DC"
+    },
+    "r": [
+     10,
+     9,
+     10,
+     11,
+     12,
+     11,
+     11,
+     9,
+     9,
+     8,
+     9,
+     10
+    ],
+    "x": -77.0,
+    "y": 38.9
+   },
+   "WITTENBERG": {
+    "cc": "DE",
+    "h": [
+     4,
+     5,
+     9,
+     15,
+     20,
+     23,
+     25,
+     25,
+     20,
+     14,
+     8,
+     4
+    ],
+    "l": [
+     -2,
+     -1,
+     1,
+     4,
+     9,
+     12,
+     14,
+     14,
+     10,
+     6,
+     2,
+     -1
+    ],
+    "n": {
+     "EN": "Wittenberg",
+     "KO": "비텐베르크"
+    },
+    "r": [
+     17,
+     14,
+     15,
+     11,
+     12,
+     12,
+     14,
+     13,
+     12,
+     14,
+     15,
+     17
+    ],
+    "x": 12.6,
+    "y": 51.9
+   },
+   "XIAN": {
+    "cc": "CN",
+    "h": [
+     5,
+     8,
+     14,
+     20,
+     26,
+     32,
+     32,
+     31,
+     25,
+     19,
+     12,
+     6
+    ],
+    "l": [
+     -4,
+     -2,
+     3,
+     9,
+     14,
+     19,
+     22,
+     21,
+     16,
+     10,
+     3,
+     -3
+    ],
+    "n": {
+     "EN": "Xi'an",
+     "KO": "시안"
+    },
+    "r": [
+     4,
+     5,
+     7,
+     9,
+     9,
+     9,
+     11,
+     9,
+     12,
+     11,
+     7,
+     3
+    ],
+    "x": 109.0,
+    "y": 34.3
+   },
+   "YEOSU": {
+    "cc": "KR",
+    "h": [
+     7,
+     8,
+     12,
+     17,
+     22,
+     24,
+     27,
+     29,
+     26,
+     21,
+     15,
+     9
+    ],
+    "l": [
+     0,
+     1,
+     5,
+     10,
+     15,
+     19,
+     22,
+     24,
+     20,
+     14,
+     8,
+     2
+    ],
+    "n": {
+     "EN": "Yeosu",
+     "KO": "여수"
+    },
+    "r": [
+     5,
+     6,
+     8,
+     9,
+     10,
+     10,
+     14,
+     12,
+     9,
+     5,
+     6,
+     5
+    ],
+    "x": 127.7,
+    "y": 34.7
+   },
+   "ZHANGJIAJIE": {
+    "cc": "CN",
+    "h": [
+     10,
+     12,
+     17,
+     23,
+     27,
+     30,
+     34,
+     34,
+     29,
+     23,
+     18,
+     12
+    ],
+    "l": [
+     3,
+     5,
+     8,
+     14,
+     18,
+     22,
+     24,
+     24,
+     20,
+     15,
+     10,
+     5
+    ],
+    "n": {
+     "EN": "Zhangjiajie",
+     "KO": "장자제"
+    },
+    "r": [
+     11,
+     11,
+     14,
+     14,
+     16,
+     15,
+     14,
+     11,
+     9,
+     13,
+     10,
+     9
+    ],
+    "x": 110.5,
+    "y": 29.3
+   },
+   "ZURICH": {
+    "cc": "CH",
+    "h": [
+     2,
+     4,
+     8,
+     13,
+     17,
+     20,
+     23,
+     22,
+     19,
+     13,
+     7,
+     3
+    ],
+    "l": [
+     -3,
+     -2,
+     1,
+     4,
+     8,
+     11,
+     13,
+     12,
+     10,
+     6,
+     1,
+     -2
+    ],
+    "n": {
+     "EN": "Zurich",
+     "KO": "취리히"
+    },
+    "r": [
+     11,
+     10,
+     11,
+     12,
+     12,
+     12,
+     11,
+     12,
+     8,
+     8,
+     10,
+     10
+    ],
+    "x": 8.5,
+    "y": 47.4
+   }
+  }
+ },
  "trip_kit": [
   {
    "items": [
@@ -8872,6 +17239,917 @@
    "names": {
     "EN": "Business",
     "KO": "출장"
+   }
+  }
+ ],
+ "trip_kit2": [
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Flight and hotel confirmations",
+      "KO": "항공권과 숙소 예약 확인서"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "Travel insurance",
+      "KO": "여행자 보험 가입"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "A week before you leave",
+      "KO": "떠나기 일주일 전"
+     },
+     "n": {
+      "EN": "Weather forecast check",
+      "KO": "일기예보 확인"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "In your carry-on",
+      "KO": "기내 가방에"
+     },
+     "n": {
+      "EN": "Regular medicine and prescriptions",
+      "KO": "평소 먹는 약과 처방전"
+     },
+     "t": "HOME"
+    },
+    {
+     "h": {
+      "EN": "Enough for each day",
+      "KO": "날수만큼"
+     },
+     "n": {
+      "EN": "Clothes and underwear",
+      "KO": "입던 옷과 속옷"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Suitcase",
+      "KO": "캐리어"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Not allowed in checked bags",
+      "KO": "부치는 짐에 넣을 수 없음"
+     },
+     "n": {
+      "EN": "Power bank",
+      "KO": "보조배터리"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Charging cable",
+      "KO": "충전 케이블"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Travel pouches",
+      "KO": "여행용 파우치"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Travel toiletries",
+      "KO": "여행용 세면도구"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Fever, stomach and diarrhea medicine, bandages",
+      "KO": "해열제, 소화제, 지사제, 밴드"
+     },
+     "n": {
+      "EN": "Medicine kit",
+      "KO": "상비약 키트"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Wet wipes",
+      "KO": "물티슈"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Heavy to carry",
+      "KO": "무거움"
+     },
+     "n": {
+      "EN": "Bottled water",
+      "KO": "생수"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "BASE",
+   "kind": "BASE",
+   "names": {
+    "EN": "Always",
+    "KO": "공통"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "Check the expiry date",
+      "KO": "남은 유효기간 확인"
+     },
+     "n": {
+      "EN": "Passport",
+      "KO": "여권"
+     },
+     "t": "DOC"
+    },
+    {
+     "h": {
+      "EN": "In case it is lost",
+      "KO": "잃어버렸을 때"
+     },
+     "n": {
+      "EN": "Passport copy and photos",
+      "KO": "여권 사본과 사진"
+     },
+     "t": "DOC"
+    },
+    {
+     "h": {
+      "EN": "From your foreign ministry",
+      "KO": "외교부 안내"
+     },
+     "n": {
+      "EN": "Travel advisory check",
+      "KO": "여행경보 확인"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "Roaming or eSIM",
+      "KO": "로밍이나 eSIM 신청"
+     },
+     "t": "BOOK"
+    },
+    {
+     "h": {
+      "EN": "Check that it works there",
+      "KO": "가는 나라에서 되는지 확인"
+     },
+     "n": {
+      "EN": "Card for use abroad",
+      "KO": "해외 결제 카드"
+     },
+     "t": "HOME"
+    }
+   ],
+   "key": "ABROAD",
+   "kind": "LAND",
+   "names": {
+    "EN": "Trip abroad",
+    "KO": "해외여행"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "ID card",
+      "KO": "신분증"
+     },
+     "t": "DOC"
+    }
+   ],
+   "key": "DOM",
+   "kind": "LAND",
+   "names": {
+    "EN": "Domestic trip",
+    "KO": "국내여행"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Currency exchange",
+      "KO": "환전"
+     },
+     "t": "BOOK"
+    }
+   ],
+   "key": "MONEY",
+   "kind": "LAND",
+   "names": {
+    "EN": "Different currency",
+    "KO": "화폐가 다른 나라"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Travel adapter",
+      "KO": "멀티 어댑터"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "PLUG",
+   "kind": "LAND",
+   "names": {
+    "EN": "Different outlets",
+    "KO": "콘센트가 다른 나라"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "Hair dryers, curling irons, etc.",
+      "KO": "헤어드라이어, 고데기 등"
+     },
+     "n": {
+      "EN": "Voltage check for heating devices",
+      "KO": "전열 기구 전압 확인"
+     },
+     "t": "HOME"
+    }
+   ],
+   "key": "VOLT",
+   "kind": "LAND",
+   "names": {
+    "EN": "Different voltage",
+    "KO": "전압이 다른 나라"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Neck pillow",
+      "KO": "목베개"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "In-flight slippers",
+      "KO": "기내용 슬리퍼"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "LONG",
+   "kind": "LAND",
+   "names": {
+    "EN": "Long flight",
+    "KO": "긴 비행"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Light clothes",
+      "KO": "얇은 옷"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Sunscreen",
+      "KO": "선크림"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Wide-brimmed hat",
+      "KO": "챙 넓은 모자"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "For strong air conditioning",
+      "KO": "냉방이 센 실내"
+     },
+     "n": {
+      "EN": "Light jacket",
+      "KO": "얇은 겉옷"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "HOT",
+   "kind": "WX",
+   "names": {
+    "EN": "Hot weather",
+    "KO": "더운 때"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Mosquito repellent",
+      "KO": "모기 기피제"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "MOSQ",
+   "kind": "WX",
+   "names": {
+    "EN": "Mosquito areas",
+    "KO": "모기가 많은 곳"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Jacket",
+      "KO": "가벼운 겉옷"
+     },
+     "t": "HOME"
+    }
+   ],
+   "key": "COOL",
+   "kind": "WX",
+   "names": {
+    "EN": "Cool weather",
+    "KO": "선선한 때"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Winter coat",
+      "KO": "겨울 외투"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Thermal underwear and gloves",
+      "KO": "내복과 장갑"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Hand warmers",
+      "KO": "핫팩"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "COLD",
+   "kind": "WX",
+   "names": {
+    "EN": "Cold weather",
+    "KO": "추운 때"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Folding umbrella",
+      "KO": "접이식 우산"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "RAIN",
+   "kind": "WX",
+   "names": {
+    "EN": "Rainy season",
+    "KO": "비가 잦은 때"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Clothes to layer",
+      "KO": "겹쳐 입을 옷"
+     },
+     "t": "HOME"
+    },
+    {
+     "h": {
+      "EN": "For thick clothes",
+      "KO": "두꺼운 옷 넣기"
+     },
+     "n": {
+      "EN": "Compression pouches",
+      "KO": "압축 파우치"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "GAP",
+   "kind": "WX",
+   "names": {
+    "EN": "Big temperature change",
+    "KO": "기온 차이가 큰 일정"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Note of hotel address and emergency contacts",
+      "KO": "숙소 주소와 비상 연락처 적어 두기"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Luggage lock",
+      "KO": "자물쇠"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "SOLO",
+   "kind": "WHO",
+   "names": {
+    "EN": "Solo",
+    "KO": "혼자"
+   }
+  },
+  {
+   "items": [],
+   "key": "PAIR",
+   "kind": "WHO",
+   "names": {
+    "EN": "Couple",
+    "KO": "부부"
+   }
+  },
+  {
+   "items": [
+    {
+     "ab": 1,
+     "n": {
+      "EN": "Child’s passport",
+      "KO": "아이 여권"
+     },
+     "t": "DOC"
+    },
+    {
+     "ab": 1,
+     "h": {
+      "EN": "When only one parent travels",
+      "KO": "부모 한 명만 갈 때"
+     },
+     "n": {
+      "EN": "Family relationship papers",
+      "KO": "가족관계 서류"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Favorite soft toy",
+      "KO": "애착 인형"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Children’s medicine",
+      "KO": "아이 상비약"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Kids’ snacks",
+      "KO": "아이 간식"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Coloring book",
+      "KO": "색칠 놀이"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Travel stroller",
+      "KO": "휴대용 유모차"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Bulky; bring only enough for the first day",
+      "KO": "부피가 큼, 첫날 쓸 것만 가져가기"
+     },
+     "n": {
+      "EN": "Diapers",
+      "KO": "기저귀"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "KID",
+   "kind": "WHO",
+   "names": {
+    "EN": "Children",
+    "KO": "아이"
+   }
+  },
+  {
+   "items": [
+    {
+     "ab": 1,
+     "n": {
+      "EN": "Prescription copy in English",
+      "KO": "처방전 영문 사본"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Reading glasses and spare glasses",
+      "KO": "돋보기와 여분 안경"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Knee support",
+      "KO": "무릎 보호대"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Weekly pill box",
+      "KO": "요일 약통"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Folding cane",
+      "KO": "접이식 지팡이"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "OLD",
+   "kind": "WHO",
+   "names": {
+    "EN": "Parents",
+    "KO": "부모님"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Participant list and emergency contacts",
+      "KO": "참가자 명단과 비상 연락망"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Name tags",
+      "KO": "이름표"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "GRP",
+   "kind": "WHO",
+   "names": {
+    "EN": "Group",
+    "KO": "단체"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Books to read",
+      "KO": "읽을 책"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Rash guard and swimwear",
+      "KO": "래시가드와 수영복"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Sandals",
+      "KO": "샌들"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Waterproof pouch",
+      "KO": "방수팩"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Beach towel",
+      "KO": "비치 타월"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Bulky",
+      "KO": "부피가 큼"
+     },
+     "n": {
+      "EN": "Swim ring",
+      "KO": "물놀이 튜브"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "REST",
+   "kind": "AIM",
+   "names": {
+    "EN": "Relaxing",
+    "KO": "휴양"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Museum and attraction bookings",
+      "KO": "박물관과 명소 예약"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "Comfortable shoes",
+      "KO": "편한 운동화"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Small crossbody bag",
+      "KO": "작은 크로스백"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "TOUR",
+   "kind": "AIM",
+   "names": {
+    "EN": "Sightseeing",
+    "KO": "관광"
+   }
+  },
+  {
+   "items": [
+    {
+     "h": {
+      "EN": "The one you own",
+      "KO": "가지고 있는 것"
+     },
+     "n": {
+      "EN": "Bible",
+      "KO": "성경"
+     },
+     "t": "HOME"
+    },
+    {
+     "h": {
+      "EN": "For religious sites",
+      "KO": "종교 시설"
+     },
+     "n": {
+      "EN": "Long trousers",
+      "KO": "긴 바지"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Devotional notebook",
+      "KO": "묵상 노트"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "For religious sites",
+      "KO": "종교 시설"
+     },
+     "n": {
+      "EN": "Scarf",
+      "KO": "스카프"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Trekking poles",
+      "KO": "등산 스틱"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Comfortable shoes",
+      "KO": "편한 운동화"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "PIL",
+   "kind": "AIM",
+   "names": {
+    "EN": "Pilgrimage",
+    "KO": "성지순례"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Sending papers and invitation letter",
+      "KO": "파송 서류와 초청장"
+     },
+     "t": "DOC"
+    },
+    {
+     "n": {
+      "EN": "Songs and greetings in the local language",
+      "KO": "현지어 찬양과 인사말"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Outreach materials",
+      "KO": "전도용품"
+     },
+     "t": "BUY"
+    },
+    {
+     "n": {
+      "EN": "Gifts to share",
+      "KO": "나눔 선물"
+     },
+     "t": "BUY"
+    },
+    {
+     "h": {
+      "EN": "Heavy; buy there",
+      "KO": "무거움, 현지에서 구매"
+     },
+     "n": {
+      "EN": "Snacks to share",
+      "KO": "함께 나눌 간식"
+     },
+     "t": "LOCAL"
+    }
+   ],
+   "key": "MIS",
+   "kind": "AIM",
+   "names": {
+    "EN": "Mission trip",
+    "KO": "선교 · 비전트립"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Business cards",
+      "KO": "명함"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Laptop and charger",
+      "KO": "노트북과 충전기"
+     },
+     "t": "HOME"
+    },
+    {
+     "n": {
+      "EN": "Wrinkle-free shirt",
+      "KO": "구김 없는 셔츠"
+     },
+     "t": "BUY"
+    }
+   ],
+   "key": "BIZ",
+   "kind": "AIM",
+   "names": {
+    "EN": "Business",
+    "KO": "출장"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Halal in-flight meal",
+      "KO": "할랄 기내식 신청"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "List of halal restaurants",
+      "KO": "할랄 식당 찾아 두기"
+     },
+     "t": "BOOK"
+    }
+   ],
+   "key": "HALAL",
+   "kind": "FOOD",
+   "names": {
+    "EN": "Halal",
+    "KO": "할랄"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Vegetarian in-flight meal",
+      "KO": "채식 기내식 신청"
+     },
+     "t": "BOOK"
+    }
+   ],
+   "key": "VEG",
+   "kind": "FOOD",
+   "names": {
+    "EN": "Vegetarian",
+    "KO": "채식"
+   }
+  },
+  {
+   "items": [
+    {
+     "n": {
+      "EN": "Allergy-friendly in-flight meal",
+      "KO": "알레르기 기내식 신청"
+     },
+     "t": "BOOK"
+    },
+    {
+     "n": {
+      "EN": "Allergy card in the local language",
+      "KO": "현지어 알레르기 안내 카드"
+     },
+     "t": "HOME"
+    }
+   ],
+   "key": "ALLERGY",
+   "kind": "FOOD",
+   "names": {
+    "EN": "Allergy",
+    "KO": "알레르기"
    }
   }
  ],
