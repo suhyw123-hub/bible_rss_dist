@@ -254,6 +254,26 @@
     "lv": 3,
     "nm": "Teilreisewarnung"
    },
+   "AZ": {
+    "at": "2026-10-15",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "CD": {
+    "at": "2026-12-11",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "CM": {
+    "at": "2026-11-11",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
+   "CO": {
+    "at": "2026-12-04",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
    "DZ": {
     "at": "2026-12-22",
     "lv": 3,
@@ -319,13 +339,33 @@
     "lv": 4,
     "nm": "Reisewarnung"
    },
+   "NG": {
+    "at": "2026-12-22",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
    "PH": {
     "at": "2026-09-28",
     "lv": 3,
     "nm": "Teilreisewarnung"
    },
+   "PK": {
+    "at": "2026-12-15",
+    "lv": 3,
+    "nm": "Teilreisewarnung"
+   },
    "PS": {
     "at": "2026-12-15",
+    "lv": 4,
+    "nm": "Reisewarnung"
+   },
+   "RU": {
+    "at": "2026-10-21",
+    "lv": 4,
+    "nm": "Reisewarnung"
+   },
+   "SA": {
+    "at": "2026-12-09",
     "lv": 4,
     "nm": "Reisewarnung"
    },
@@ -352,11 +392,47 @@
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/armenia"
    },
+   "AZ": {
+    "at": "2026-12-22",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
+   },
+   "BD": {
+    "at": "2026-12-30",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/bangladesh"
+   },
+   "BO": {
+    "at": "2026-12-02",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/bolivia"
+   },
    "BR": {
     "at": "2026-11-17",
     "lv": 2,
     "nm": "FCDO advises against all but essential travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/brazil"
+   },
+   "CD": {
+    "at": "2026-10-08",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
+   },
+   "CM": {
+    "at": "2026-11-06",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/cameroon"
+   },
+   "CO": {
+    "at": "2026-12-18",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/colombia"
    },
    "DZ": {
     "at": "2026-09-25",
@@ -400,6 +476,12 @@
     "nm": "FCDO advises against all but essential travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/ghana"
    },
+   "GT": {
+    "at": "2026-12-18",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/guatemala"
+   },
    "IL": {
     "at": "2026-12-31",
     "lv": 3,
@@ -419,7 +501,7 @@
     "u": "https://www.gov.uk/foreign-travel-advice/iraq"
    },
    "IR": {
-    "at": "2026-11-18",
+    "at": "2027-01-01",
     "lv": 4,
     "nm": "FCDO advises against all travel",
     "u": "https://www.gov.uk/foreign-travel-advice/iran"
@@ -454,17 +536,65 @@
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/myanmar"
    },
+   "MX": {
+    "at": "2026-11-24",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/mexico"
+   },
    "MY": {
     "at": "2026-11-18",
     "lv": 2,
     "nm": "FCDO advises against all but essential travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/malaysia"
    },
+   "NG": {
+    "at": "2026-12-17",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/nigeria"
+   },
+   "PE": {
+    "at": "2026-12-31",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/peru"
+   },
+   "PG": {
+    "at": "2026-12-21",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
+   },
    "PH": {
     "at": "2026-12-21",
     "lv": 3,
     "nm": "FCDO advises against all travel to parts of the country",
     "u": "https://www.gov.uk/foreign-travel-advice/philippines"
+   },
+   "PK": {
+    "at": "2026-12-23",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/pakistan"
+   },
+   "RU": {
+    "at": "2026-12-01",
+    "lv": 4,
+    "nm": "FCDO advises against all travel",
+    "u": "https://www.gov.uk/foreign-travel-advice/russia"
+   },
+   "RW": {
+    "at": "2026-09-04",
+    "lv": 2,
+    "nm": "FCDO advises against all but essential travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/rwanda"
+   },
+   "SA": {
+    "at": "2026-12-15",
+    "lv": 3,
+    "nm": "FCDO advises against all travel to parts of the country",
+    "u": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
    },
    "SD": {
     "at": "2026-05-11",
@@ -504,6 +634,12 @@
    }
   },
   "JP": {
+   "AE": {
+    "at": "2026-06-25",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T066_1_Detail.html"
+   },
    "AM": {
     "at": "2025-07-04",
     "lv": 4,
@@ -517,11 +653,50 @@
     "nm": "レベル1：十分注意してください。",
     "u": "https://www.anzen.mofa.go.jp/info/map/2025T085_1_Detail.html"
    },
+   "AZ": {
+    "at": "2021-12-07",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2021T106_1_Detail.html"
+   },
+   "BD": {
+    "at": "2025-12-26",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T120_1_Detail.html"
+   },
+   "BH": {
+    "at": "2026-06-25",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T072_1_Detail.html"
+   },
+   "BO": {
+    "at": "2026-06-11",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T062_1_Detail.html"
+   },
    "BR": {
     "at": "2026-02-20",
     "lv": 1,
     "nm": "レベル1：十分注意してください。",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T015_1_Detail.html"
+   },
+   "BZ": {
+    "at": "2024-08-09",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T072_1_Detail.html"
+   },
+   "CD": {
+    "at": "2026-04-08",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T118_1_Detail.html"
    },
    "CL": {
     "at": "2025-04-21",
@@ -529,11 +704,31 @@
     "nm": "レベル1：十分注意してください。",
     "u": "https://www.anzen.mofa.go.jp/info/map/2025T037_1_Detail.html"
    },
+   "CM": {
+    "at": "2025-08-04",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T075_1_Detail.html"
+   },
    "CN": {
     "at": "2024-09-25",
     "lv": 1,
     "nm": "レベル1：十分注意してください。",
     "u": "https://www.anzen.mofa.go.jp/info/map/2024T086_1_Detail.html"
+   },
+   "CO": {
+    "at": "2024-10-08",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T091_1_Detail.html"
+   },
+   "DO": {
+    "at": "2026-12-25",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T107_1_Detail.html"
    },
    "DZ": {
     "at": "2026-12-17",
@@ -576,6 +771,12 @@
     "nm": "レベル1：十分注意してください。",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T059_1_Detail.html"
    },
+   "GA": {
+    "at": "2025-12-12",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T112_1_Detail.html"
+   },
    "GE": {
     "at": "2025-02-10",
     "lv": 3,
@@ -589,6 +790,19 @@
     "nm": "レベル2：不要不急の渡航は止めてください。",
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2024T090_1_Detail.html"
+   },
+   "GT": {
+    "at": "2026-04-28",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T044_1_Detail.html"
+   },
+   "GY": {
+    "at": "2026-05-25",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T058_1_Detail.html"
    },
    "HK": {
     "at": "2021-08-27",
@@ -650,6 +864,25 @@
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2025T046_1_Detail.html"
    },
+   "KG": {
+    "at": "2026-04-09",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T041_1_Detail.html"
+   },
+   "KW": {
+    "at": "2026-06-25",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T070_1_Detail.html"
+   },
+   "KZ": {
+    "at": "2026-02-10",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T013_1_Detail.html"
+   },
    "LB": {
     "at": "2026-09-10",
     "lv": 4,
@@ -662,6 +895,12 @@
     "lv": 1,
     "nm": "レベル1：十分注意してください。",
     "u": "https://www.anzen.mofa.go.jp/info/map/2024T118_1_Detail.html"
+   },
+   "LR": {
+    "at": "2024-09-30",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T088_1_Detail.html"
    },
    "LY": {
     "at": "2025-10-23",
@@ -689,12 +928,70 @@
     "nm": "レベル1：十分注意してください。",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T091_1_Detail.html"
    },
+   "MX": {
+    "at": "2026-04-08",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T040_1_Detail.html"
+   },
    "MY": {
     "at": "2026-06-15",
     "lv": 2,
     "nm": "レベル2：不要不急の渡航は止めてください。",
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T065_1_Detail.html"
+   },
+   "NA": {
+    "at": "2024-02-22",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T017_1_Detail.html"
+   },
+   "NC": {
+    "at": "2026-12-14",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T101_1_Detail.html"
+   },
+   "NG": {
+    "at": "2025-12-19",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T109_1_Detail.html"
+   },
+   "NI": {
+    "at": "2024-12-25",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T120_1_Detail.html"
+   },
+   "NP": {
+    "at": "2026-07-09",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T077_1_Detail.html"
+   },
+   "OM": {
+    "at": "2026-06-25",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T067_1_Detail.html"
+   },
+   "PE": {
+    "at": "2026-03-31",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T039_1_Detail.html"
+   },
+   "PG": {
+    "at": "2026-01-13",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T003_1_Detail.html"
    },
    "PH": {
     "at": "2024-12-19",
@@ -703,6 +1000,13 @@
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2024T098_1_Detail.html"
    },
+   "PK": {
+    "at": "2026-05-27",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T037_1_Detail.html"
+   },
    "PS": {
     "at": "2026-09-10",
     "lv": 4,
@@ -710,11 +1014,51 @@
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T085_1_Detail.html"
    },
+   "PY": {
+    "at": "2024-12-25",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T121_1_Detail.html"
+   },
+   "RU": {
+    "at": "2025-09-12",
+    "lv": 4,
+    "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T089_1_Detail.html"
+   },
+   "RW": {
+    "at": "2025-02-04",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T007_1_Detail.html"
+   },
+   "SA": {
+    "at": "2026-10-22",
+    "lv": 3,
+    "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T096_1_Detail.html"
+   },
+   "SB": {
+    "at": "2025-08-20",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T079_1_Detail.html"
+   },
    "SD": {
     "at": "2025-05-14",
     "lv": 4,
     "nm": "レベル4：退避してください。渡航は止めてください。（退避勧告）",
     "u": "https://www.anzen.mofa.go.jp/info/map/2025T045_1_Detail.html"
+   },
+   "SL": {
+    "at": "2024-09-30",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T089_1_Detail.html"
    },
    "SY": {
     "at": "2025-04-11",
@@ -728,6 +1072,13 @@
     "nm": "レベル3：渡航は止めてください。（渡航中止勧告）",
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T076_1_Detail.html"
+   },
+   "TM": {
+    "at": "2025-04-17",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T036_1_Detail.html"
    },
    "TN": {
     "at": "2024-07-23",
@@ -743,6 +1094,12 @@
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T102_1_Detail.html"
    },
+   "TT": {
+    "at": "2026-05-25",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T057_1_Detail.html"
+   },
    "TZ": {
     "at": "2025-11-03",
     "lv": 3,
@@ -757,6 +1114,25 @@
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2025T078_1_Detail.html"
    },
+   "UY": {
+    "at": "2025-03-25",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2025T029_1_Detail.html"
+   },
+   "UZ": {
+    "at": "2026-05-13",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "rg": "一部地域",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2026T046_1_Detail.html"
+   },
+   "XK": {
+    "at": "2024-10-18",
+    "lv": 2,
+    "nm": "レベル2：不要不急の渡航は止めてください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T096_1_Detail.html"
+   },
    "ZA": {
     "at": "2025-04-28",
     "lv": 2,
@@ -770,9 +1146,27 @@
     "nm": "レベル2：不要不急の渡航は止めてください。",
     "rg": "一部地域",
     "u": "https://www.anzen.mofa.go.jp/info/map/2026T042_1_Detail.html"
+   },
+   "ZW": {
+    "at": "2024-12-18",
+    "lv": 1,
+    "nm": "レベル1：十分注意してください。",
+    "u": "https://www.anzen.mofa.go.jp/info/map/2024T116_1_Detail.html"
    }
   },
   "KR": {
+   "AE": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "AL": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
    "AM": {
     "lv": 4,
     "nm": "여행금지",
@@ -811,17 +1205,107 @@
     "rg": "전체",
     "rm": "전 지역"
    },
+   "AZ": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "아르메니아 접경 5km 구간"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "아르메니아와 인접한 아제르바이잔 서남부 지역(아그담(Aghdam), 피줄리(Fizuli), 자브라일(Jabrayil), 장길란(Zanglian), 구바들리(Guabadly), 라친(Lachin), 켈바자르(Kelbajar)), 나흐치반 아르메니아 접경지역"
+     },
+     {
+      "lv": 1,
+      "nm": "여행유의",
+      "rg": "일부",
+      "rm": "3, 4단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "아르메니아 접경 5km 구간"
+   },
+   "BD": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "동남부 치타공 힐 트랙스 지역"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "동남부 치타공 힐 트랙스 지역"
+   },
    "BE": {
     "lv": 1,
     "nm": "여행유의",
     "rg": "전체",
     "rm": "전 지역"
    },
+   "BH": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "BO": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "일부",
+    "rm": "라파스 주"
+   },
    "BR": {
     "lv": 2,
     "nm": "여행자제",
     "rg": "전체",
     "rm": "전 지역"
+   },
+   "BW": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "BZ": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "CD": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "북키부주, 남키부주,이투리주"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "중앙아프리카공화국과의 국경 50km 이내 지역/ 바우엘레주, 오트우엘레주, 마니에마주, 카사이주, 카사이상트랄주, 카사이오리앙탈주,탕가니카주,오트로마미주"
+     }
+    ],
+    "rg": "일부",
+    "rm": "북키부주, 남키부주,이투리주"
    },
    "CH": {
     "lv": 1,
@@ -849,11 +1333,51 @@
     "rg": "일부",
     "rm": "발파라이소주(이스터섬 제외), 산티아고 수도주, 비오비오주"
    },
+   "CM": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "노르드 주, 아다모와 주, 북서부 주, 남서부 주, 최북부 주"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "전체",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "노르드 주, 아다모와 주, 북서부 주, 남서부 주, 최북부 주"
+   },
    "CN": {
     "lv": 1,
     "nm": "여행유의",
     "rg": "일부",
     "rm": "특별여행주의보 지정 지역을 제외한 지역"
+   },
+   "CO": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "베네수엘라 국경 20km, 에콰도르 국경 20km, 바예델카우바주(깔리시 제외), 아라우카주, 카우카주, 안티오키아주 일부, 초코주 일부, 카케타주 일부, 노르떼데산딴데르주, 세사르주"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역 외 전 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "베네수엘라 국경 20km, 에콰도르 국경 20km, 바예델카우바주(깔리시 제외), 아라우카주, 카우카주, 안티오키아주 일부, 초코주 일부, 카케타주 일부, 노르떼데산딴데르주, 세사르주"
    },
    "CY": {
     "lv": 3,
@@ -884,6 +1408,12 @@
    "DK": {
     "lv": 1,
     "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "DO": {
+    "lv": 2,
+    "nm": "여행자제",
     "rg": "전체",
     "rm": "전 지역"
    },
@@ -1017,6 +1547,12 @@
     "rg": "전체",
     "rm": "전 지역"
    },
+   "GA": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
    "GB": {
     "lv": 1,
     "nm": "여행유의",
@@ -1052,6 +1588,18 @@
    "GR": {
     "lv": 1,
     "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "GT": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "GY": {
+    "lv": 2,
+    "nm": "여행자제",
     "rg": "전체",
     "rm": "전 지역"
    },
@@ -1133,6 +1681,12 @@
     "rg": "전체",
     "rm": "전 지역"
    },
+   "IS": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
    "IT": {
     "lv": 1,
     "nm": "여행유의",
@@ -1191,6 +1745,18 @@
     "rg": "일부",
     "rm": "만데라주, 와지르주, 가리사주, 라무주 전체, 타나강주 및 킬리피주 일부지역, 나이로비 북부 이스트레이 지역, 에티오피아 및 남수단 접경 25km 지역"
    },
+   "KI": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "KW": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "전체",
+    "rm": "전지역"
+   },
    "LB": {
     "lv": 4,
     "nm": "여행금지",
@@ -1212,6 +1778,24 @@
     "rm": "남부 이스라엘 접경 지역(블루라인으로부터 5km 포함), 남부주, 나바티예주, 다히예의 일부 지역(베이루트 공항 및 M51 도로 제외),바알벡헤르멜주,베카주(서베카구,라샤야구)"
    },
    "LK": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "LR": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "LS": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "LT": {
     "lv": 1,
     "nm": "여행유의",
     "rg": "전체",
@@ -1249,6 +1833,12 @@
     "rg": "일부",
     "rm": "샨주 북부 및 동부, 까야주, 라카인주, 미야와디 지역"
    },
+   "MN": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
    "MT": {
     "lv": 1,
     "nm": "여행유의",
@@ -1260,6 +1850,26 @@
     "nm": "여행유의",
     "rg": "전체",
     "rm": "전 지역"
+   },
+   "MX": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "치아파스주, 시날로아주"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "치아파스주, 시날로아주"
    },
    "MY": {
     "lv": 3,
@@ -1286,6 +1896,84 @@
     ],
     "rg": "일부",
     "rm": "사바주 동부도서 지역 및 동부해안"
+   },
+   "NA": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "NG": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "2단계를 제외한 전지역"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "주(에보니,에키티,에누구,라고스,오군,온도,오순,오요,베누에)"
+     }
+    ],
+    "rg": "일부",
+    "rm": "2단계를 제외한 전지역"
+   },
+   "NI": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "OM": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "PE": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "아야쿠초 주 : 라 마르, 우안타 지역/ 우앙카벨리카 주 : 츄르캄파, 타야카하 지역/ 쿠스코 주 : 라 콘벤시온 지역/ 후닌 주 : 사티포, 우안카요, 콘셉시온 지역"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "아야쿠초 주 : 라 마르, 우안타 지역/ 우앙카벨리카 주 : 츄르캄파, 타야카하 지역/ 쿠스코 주 : 라 콘벤시온 지역/ 후닌 주 : 사티포, 우안카요, 콘셉시온 지역"
+   },
+   "PG": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "서던 하일랜즈 주, 헬라 주"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "서던 하일랜즈 주, 헬라 주"
    },
    "PH": {
     "lv": 4,
@@ -1318,6 +2006,32 @@
     ],
     "rg": "일부",
     "rm": "민다나오의 잠보앙가, 술루‧바실란 타위타위 군도"
+   },
+   "PK": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "발루치스탄"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "2단계(여행자제), 4단계(여행금지) 지역을 제외한 전 지역"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "이슬라마바드, 페이살라바드, 라왈핀디, 라호르, 훈자, 길깃, 스카르두"
+     }
+    ],
+    "rg": "일부",
+    "rm": "발루치스탄"
    },
    "PL": {
     "lv": 2,
@@ -1365,15 +2079,91 @@
     "rg": "전체",
     "rm": "전 지역"
    },
+   "PY": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
    "RO": {
     "lv": 2,
     "nm": "여행자제",
     "rg": "일부",
     "rm": "우크라이나 접경 20KM지역"
    },
+   "RU": {
+    "lv": 4,
+    "nm": "여행금지",
+    "pt": [
+     {
+      "lv": 4,
+      "nm": "여행금지",
+      "rg": "일부",
+      "rm": "우크라이나 접경지역(쿠르스크주 전체 및 로스토프&middot;벨고로드&middot;보로네시&middot;브랸스크 지역 내 우크라이나 국경에서 30km 구간)"
+     },
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "북카프카즈 지역(체첸/다게스탄/세베로오세티아/카바르디노발카르/잉귀시/까라차예보체르케스카야/아디게이) 및 우크라이나 접경지역(4단계 제외 로스토프, 벨고로드, 보로네시, 브랸스크 주 및 오룔 주 일부(샤블리키노, 드미트롭스크, 사스코보, 크로믜, 트로스나 5개 지역))"
+     }
+    ],
+    "rg": "일부",
+    "rm": "우크라이나 접경지역(쿠르스크주 전체 및 로스토프&middot;벨고로드&middot;보로네시&middot;브랸스크 지역 내 우크라이나 국경에서 30km 구간)"
+   },
+   "RW": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "루바부 주"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "루바부 주"
+   },
+   "SA": {
+    "lv": 3,
+    "nm": "출국권고",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "SB": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
    "SD": {
     "lv": 4,
     "nm": "여행금지",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "SI": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "SL": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
+   "SR": {
+    "lv": 2,
+    "nm": "여행자제",
     "rg": "전체",
     "rm": "전 지역"
    },
@@ -1396,6 +2186,12 @@
     ],
     "rg": "일부",
     "rm": "3단계를 제외한 전 지역"
+   },
+   "SZ": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
    },
    "TH": {
     "lv": 3,
@@ -1422,6 +2218,12 @@
     ],
     "rg": "일부",
     "rm": "송클라 주 남부 말레이시아 접경지역, 파타니 주, 나라티왓 주, 얄라 주, 태국-캄보디아 국경 50km 이내"
+   },
+   "TM": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
    },
    "TN": {
     "lv": 3,
@@ -1475,6 +2277,12 @@
     "rg": "일부",
     "rm": "빙괼, 바트만, 시이르트, 시르나크, 하카리, 시리아의 국경 10km 이내 지역"
    },
+   "TT": {
+    "lv": 2,
+    "nm": "여행자제",
+    "rg": "전체",
+    "rm": "전 지역"
+   },
    "TZ": {
     "lv": 3,
     "nm": "출국권고",
@@ -1513,6 +2321,26 @@
     "rg": "전체",
     "rm": "전 지역"
    },
+   "XK": {
+    "lv": 3,
+    "nm": "출국권고",
+    "pt": [
+     {
+      "lv": 3,
+      "nm": "출국권고",
+      "rg": "일부",
+      "rm": "미트로비차 북부(Zubin Potok, Zve&ccedil;an, Leposaviq)"
+     },
+     {
+      "lv": 2,
+      "nm": "여행자제",
+      "rg": "일부",
+      "rm": "3단계 지정 지역을 제외한 지역"
+     }
+    ],
+    "rg": "일부",
+    "rm": "미트로비차 북부(Zubin Potok, Zve&ccedil;an, Leposaviq)"
+   },
    "ZA": {
     "lv": 2,
     "nm": "여행자제",
@@ -1524,14 +2352,50 @@
     "nm": "여행유의",
     "rg": "전체",
     "rm": "전 지역"
+   },
+   "ZW": {
+    "lv": 1,
+    "nm": "여행유의",
+    "rg": "전체",
+    "rm": "전 지역"
    }
   },
   "US": {
+   "AE": {
+    "at": "2026-12-20",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
+   },
+   "AL": {
+    "at": "2026-08-25",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.alb.html"
+   },
    "AM": {
     "at": "2025-09-04",
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.arm.html"
+   },
+   "AZ": {
+    "at": "2026-04-27",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aze.html"
+   },
+   "BB": {
+    "at": "2026-12-10",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html"
+   },
+   "BD": {
+    "at": "2026-07-29",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgd.html"
    },
    "BE": {
     "at": "2026-07-22",
@@ -1539,11 +2403,47 @@
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bel.html"
    },
+   "BH": {
+    "at": "2026-10-22",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html"
+   },
+   "BO": {
+    "at": "2026-08-17",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bol.html"
+   },
    "BR": {
     "at": "2026-08-30",
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html"
+   },
+   "BS": {
+    "at": "2026-07-27",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhs.html"
+   },
+   "BW": {
+    "at": "2026-06-16",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bwa.html"
+   },
+   "BZ": {
+    "at": "2026-03-11",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blz.html"
+   },
+   "CD": {
+    "at": "2026-07-14",
+    "lv": 4,
+    "nm": "Level 4: Do Not Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cod.html"
    },
    "CL": {
     "at": "2026-08-18",
@@ -1551,11 +2451,23 @@
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chl.html"
    },
+   "CM": {
+    "at": "2026-05-14",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cmr.html"
+   },
    "CN": {
     "at": "2026-10-18",
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html"
+   },
+   "CO": {
+    "at": "2026-03-30",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html"
    },
    "DE": {
     "at": "2025-05-12",
@@ -1568,6 +2480,12 @@
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dnk.html"
+   },
+   "DO": {
+    "at": "2025-06-11",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dom.html"
    },
    "DZ": {
     "at": "2026-08-24",
@@ -1611,6 +2529,12 @@
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html"
    },
+   "GA": {
+    "at": "2026-03-29",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gab.html"
+   },
    "GB": {
     "at": "2026-09-08",
     "lv": 2,
@@ -1622,6 +2546,18 @@
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gha.html"
+   },
+   "GT": {
+    "at": "2026-11-30",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gtm.html"
+   },
+   "GY": {
+    "at": "2026-08-25",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.guy.html"
    },
    "HK": {
     "at": "2026-09-03",
@@ -1683,6 +2619,12 @@
     "nm": "Level 3: Reconsider Travel",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ken.html"
    },
+   "KW": {
+    "at": "2026-10-22",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html"
+   },
    "LB": {
     "at": "2026-10-22",
     "lv": 4,
@@ -1694,6 +2636,18 @@
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lka.html"
+   },
+   "LR": {
+    "at": "2025-12-10",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbr.html"
+   },
+   "LS": {
+    "at": "2026-06-16",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lso.html"
    },
    "LY": {
     "at": "2026-08-30",
@@ -1725,11 +2679,65 @@
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mwi.html"
    },
+   "MX": {
+    "at": "2026-05-28",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html"
+   },
+   "NA": {
+    "at": "2026-05-14",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nam.html"
+   },
+   "NC": {
+    "at": "2026-05-20",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ncl.html"
+   },
+   "NG": {
+    "at": "2026-06-11",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nga.html"
+   },
+   "NI": {
+    "at": "2026-05-13",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nic.html"
+   },
    "NL": {
     "at": "2026-08-17",
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nld.html"
+   },
+   "NP": {
+    "at": "2026-09-03",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html"
+   },
+   "OM": {
+    "at": "2026-12-10",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
+   },
+   "PE": {
+    "at": "2026-09-03",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.per.html"
+   },
+   "PG": {
+    "at": "2025-04-28",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.png.html"
    },
    "PH": {
     "at": "2026-08-31",
@@ -1737,12 +2745,48 @@
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.phl.html"
    },
+   "PK": {
+    "at": "2026-06-15",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pak.html"
+   },
    "PS": {
     "at": "2026-08-25",
     "lv": 4,
     "nm": "Level 4: Do Not Travel",
     "rg": "Gaza",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.xgz.html"
+   },
+   "RS": {
+    "at": "2026-08-26",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.srb.html"
+   },
+   "RU": {
+    "at": "2025-12-28",
+    "lv": 4,
+    "nm": "Level 4: Do Not Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rus.html"
+   },
+   "RW": {
+    "at": "2026-06-03",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rwa.html"
+   },
+   "SA": {
+    "at": "2026-10-22",
+    "lv": 3,
+    "nm": "Level 3: Reconsider Travel",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
+   },
+   "SB": {
+    "at": "2025-04-28",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.slb.html"
    },
    "SD": {
     "at": "2026-05-14",
@@ -1756,11 +2800,23 @@
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html"
    },
+   "SL": {
+    "at": "2025-09-14",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sle.html"
+   },
    "SY": {
     "at": "2026-10-22",
     "lv": 4,
     "nm": "Level 4: Do Not Travel",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syr.html"
+   },
+   "SZ": {
+    "at": "2026-07-09",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swz.html"
    },
    "TN": {
     "at": "2026-05-20",
@@ -1774,6 +2830,12 @@
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tur.html"
    },
+   "TT": {
+    "at": "2026-12-17",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html"
+   },
    "TZ": {
     "at": "2026-10-15",
     "lv": 2,
@@ -1786,11 +2848,29 @@
     "nm": "Level 4: Do Not Travel",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.uga.html"
    },
+   "UY": {
+    "at": "2026-07-27",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ury.html"
+   },
+   "XK": {
+    "at": "2026-08-24",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.xks.html"
+   },
    "ZA": {
     "at": "2025-05-26",
     "lv": 2,
     "nm": "Level 2: Exercise Increased Caution",
     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zaf.html"
+   },
+   "ZW": {
+    "at": "2026-11-30",
+    "lv": 2,
+    "nm": "Level 2: Exercise Increased Caution",
+    "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html"
    }
   }
  },
@@ -17164,6 +18244,281 @@
  ],
  "pnews": [
   {
+   "d": "2027-01-02",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "크리스천투데이",
+   "t": "“행복은 함께 가꾸는 것”… 가족행복학교, 제13기 ‘우리가족행복캠프’ 개최",
+   "u": "https://www.christiantoday.co.kr/news/378114",
+   "z": [
+    "NORDIC"
+   ]
+  },
+  {
+   "d": "2027-01-02",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "예수를 인간답게, 우리가 예수답게",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=53707",
+   "z": [
+    "NORDIC"
+   ]
+  },
+  {
+   "d": "2027-01-02",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "누구나 안전하게 이동할 권리가 있다",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=53733",
+   "z": [
+    "NORDIC"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Ex-Mossad chief: Plan to topple Iranian regime ‘would have succeeded’",
+   "u": "https://www.jns.org/news/israel-news/ex-mossad-chief-plan-to-topple-iranian-regime-would-have-succeeded",
+   "z": [
+    "US_EAST"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel’s population reaches 10.37 million as 2027 begins",
+   "u": "https://www.jns.org/news/israel-news/israels-population-reaches-10-37-million-as-2027-begins",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Five foreign ministers plan Tehran visit to revive US-Iran talks",
+   "u": "https://www.jns.org/news/world/five-foreign-ministers-plan-tehran-visit-to-revive-us-iran-talks",
+   "z": [
+    "US_EAST"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "World Jewish population approaches 16 million, study finds",
+   "u": "https://www.jns.org/news/world/world-jewish-population-approaches-16-million-study-finds",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Trends affecting Jews to track in 2027",
+   "u": "https://www.jns.org/wire/the-focus-project/trends-affecting-jews-to-track-in-2027",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Herzog invokes Heschel’s legacy in plea for unity and tolerance",
+   "u": "https://www.jns.org/feature/herzog-invokes-heschels-legacy-in-plea-for-unity-and-tolerance",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel earmarks $3.85 million to spur high-tech growth in outlying regions",
+   "u": "https://www.jns.org/news/israel-news/israel-earmarks-3-85-million-to-spur-high-tech-growth-in-outlying-regions",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Hezbollah protesters block Beirut roads in anti-government demonstrations",
+   "u": "https://www.jns.org/news/world/hezbollah-protesters-block-beirut-roads-in-anti-government-demonstrations",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel eyes shorter IDF reserve duty, five-day school week in far-reaching budget reforms",
+   "u": "https://www.jns.org/news/israel-news/israel-eyes-shorter-idf-reserve-duty-five-day-school-week-in-far-reaching-budget-reforms",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel joins UNICEF Executive Board for first time since 2013",
+   "u": "https://www.jns.org/news/israel-news/israel-joins-unicef-executive-board-for-first-time-since-2013",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Yaakov Hagoel named interim chairman of Keren Hayesod—United Israel Appeal",
+   "u": "https://www.jns.org/news/israel-news/yaakov-hagoel-named-interim-chairman-of-keren-hayesod-united-israel-appeal",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Jerusalem to fine drivers for unnecessary honking starting Sunday",
+   "u": "https://www.jns.org/news/israel-news/jerusalem-to-fine-drivers-for-unnecessary-honking-starting-sunday",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israeli international handball referee dies in hiking accident",
+   "u": "https://www.jns.org/news/israel-news/israeli-international-handball-referee-dies-in-hiking-accident",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "Israel Defied the Odds in 2026. Now Comes the Real Test",
+   "u": "https://www.jns.org/jns-tv/israel-undiplomatic/israel-defied-the-odds-in-2026-now-comes-the-real-test",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "JNS",
+   "t": "268 people murdered in Israel in 2026",
+   "u": "https://www.jns.org/news/israel-news/268-people-murdered-in-israel-in-2026",
+   "z": [
+    "HOLY"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christianity Daily",
+   "t": "14 Christians Remain Unaccounted for After Chinese Police Target Beijing House Church",
+   "u": "https://www.christianitydaily.com/news/14-christians-remain-unaccounted-for-after-chinese-police-target.html",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "Christianity Daily",
+   "t": "Episcopal Church Sells Manhattan Headquarters for $41.5 Million to CSC Real Estate",
+   "u": "https://www.christianitydaily.com/news/episcopal-church-sells-manhattan-headquarters-for-415-million-t.html",
+   "z": [
+    "US_EAST"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "Mike Johnson is a rarity in Washington",
+   "u": "https://www.christianpost.com/voices/mike-johnson-is-a-rarity-in-washington.html",
+   "z": [
+    "US_EAST"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "EN",
+   "s": "The Christian Post",
+   "t": "GoFundMe for pastor detained by ICE after overstaying visa raises over $30K",
+   "u": "https://www.christianpost.com/news/gofundme-for-pastor-who-overstayed-visa-reaches-30k.html",
+   "z": [
+    "US_EAST"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "기독신문",
+   "t": "서울 아림교회, 화재 발생 예배당 전소",
+   "u": "https://www.kidok.com/news/articleView.html?idxno=509993",
+   "z": [
+    "ASIA"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "KO",
+   "s": "당당뉴스 - 전체기사",
+   "t": "[로마연합교회 담임목사 청빙 공고]",
+   "u": "https://www.dangdangnews.com/news/articleView.html?idxno=54350",
+   "z": [
+    "EUROPE"
+   ]
+  },
+  {
+   "d": "2027-01-01",
+   "k": "OTHER",
+   "l": "FR",
+   "s": "Info Chrétienne Flux",
+   "t": "Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
+   "u": "https://www.infochretienne.com/articles/panique-a-strasbourg-apres-un-cri-allah-akbar-dans-la-cathedrale/",
+   "z": [
+    "REFORM"
+   ]
+  },
+  {
    "d": "2027-01-01",
    "k": "OTHER",
    "l": "EN",
@@ -17561,6 +18916,17 @@
    "u": "https://www.goodnews1.com/news/articleView.html?idxno=468131",
    "z": [
     "ASIA"
+   ]
+  },
+  {
+   "d": "2026-12-30",
+   "k": "ARCH",
+   "l": "EN",
+   "s": "Archaeology Magazine",
+   "t": "New Research Sheds Light on Remarkable Viking Burial Decades After Discovery",
+   "u": "https://archaeology.org/news/2026/12/30/new-research-sheds-light-on-remarkable-viking-burial-decades-after-discovery/",
+   "z": [
+    "NORDIC"
    ]
   },
   {
@@ -19081,292 +20447,6 @@
    "z": [
     "HOLY"
    ]
-  },
-  {
-   "d": "2026-12-26",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "IDF, Shin Bet targets senior Hamas terrorist in Gaza",
-   "u": "https://www.jns.org/news/israel-news/idf-shin-bet-targets-senior-hamas-terrorist-in-gaza",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-26",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "The Christian Post",
-   "t": "IDF general says at High Court hearing that he’s ‘ashamed’ of military’s failure to stop violence in Judea and Samaria",
-   "u": "https://www.christianpost.com/news/idf-general-ashamed-of-failure-to-stop-violence-in-west-bank.html",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "뉴스앤조이",
-   "t": "\"이런 그리스도인들 있는 줄 몰랐다…앞으로도 이웃과 함께해 주길\"",
-   "u": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401016",
-   "z": [
-    "GREECE"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "성탄 전날, 서울 강남역에 울려 퍼진 ‘생명의 캐럴’",
-   "u": "https://www.christiantoday.co.kr/news/379566",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독일보 : Top News",
-   "t": "“한국교회, 지역사회 돌봄과 공교회성 강화해야”",
-   "u": "https://www.christiandaily.co.kr/news/169846",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Terra Santa News 25/12/20226",
-   "u": "https://cmc-terrasanta.org/en/media/terra-santa-news/42232/terra-santa-news-25-12-20226",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Christmas in Bethlehem: hope is reborn in the place of the birth of Jesus",
-   "u": "https://cmc-terrasanta.org/en/media/christmas/42211/christmas-in-bethlehem:-hope-is-reborn-in-the-place-of-the-birth-of-jesus",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "ARCH",
-   "l": "EN",
-   "s": "Christian Media Center (Holy Land)",
-   "t": "Christmas in Nazareth: «Rejoice, full of grace»",
-   "u": "https://cmc-terrasanta.org/en/media/christmas/42200/christmas-in-nazareth:-«rejoice,-full-of-grace»",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Former Mossad chief: Netanyahu’s wartime decisions ‘saved Israel’",
-   "u": "https://www.jns.org/news/israel-news/former-mossad-chief-netanyahus-wartime-decisions-saved-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israel’s Christmas greeting sparks backlash over ‘Oy to the World’ pun",
-   "u": "https://www.jns.org/news/israel-news/israels-christmas-greeting-sparks-backlash-over-oy-to-the-world-pun",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Americans who believe Netanyahu’s ouster signals Israel’s transformation will likely be disappointed",
-   "u": "https://www.jns.org/opinion/james-sinkinson/americans-who-believe-netanyahus-ouster-signals-israels-transformation-will-likely-be-disappointed",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "13 arrested in Jerusalem as anti-government protests sweep Israel",
-   "u": "https://www.jns.org/news/israel-news/13-arrested-in-jerusalem-as-anti-government-protests-sweep-israel",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Turkey to transfer Russian S-400 missiles to Indonesia, paving way for F-35 deal",
-   "u": "https://www.jns.org/news/u-s-news/turkey-to-transfer-russian-s-400-missiles-to-indonesia-paving-way-for-f-35-deal",
-   "z": [
-    "ASIA_MINOR"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Before making demands of Israel’s new government, ask who’s blocking the drains",
-   "u": "https://www.jns.org/opinion/rabbi-steven-burg/before-making-demands-of-israels-new-government-ask-whos-blocking-the-drains",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "PILGRIM",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Israeli women rescued from Bethlehem during Christmas celebrations",
-   "u": "https://www.jns.org/news/israel-news/israeli-women-rescued-from-bethlehem-during-christmas-celebrations",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Christmas celebrations return to Bethlehem after three years of war",
-   "u": "https://www.jns.org/news/israel-news/christmas-celebrations-return-to-bethlehem-after-three-years-of-war",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "JNS",
-   "t": "Unseasonable December heat grips Israel ahead of winter rains",
-   "u": "https://www.jns.org/news/israel-news/unseasonable-december-heat-grips-israel-ahead-of-winter-rains",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "Christmas amid conflict: A Palestinian Christian's perspective",
-   "u": "https://www.christiantoday.com/news/christmas-amid-conflict-a-palestinian-christian-s-perspective",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "Why the Holy Land’s Christian communities need us to visit",
-   "u": "https://www.christiantoday.com/news/why-the-holy-lands-christian-communities-need-us-to-visit",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "뉴스앤조이",
-   "t": "[성탄 후 제1주] 다시 예루살렘",
-   "u": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401015",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-25",
-   "k": "OTHER",
-   "l": "EN",
-   "s": "Christian Today",
-   "t": "Holy Land Christians celebrate Christmas amid fears for their future",
-   "u": "https://www.christiantoday.com/news/holy-land-christians-celebrate-christmas-amid-fears-for-their-future",
-   "z": [
-    "HOLY"
-   ]
-  },
-  {
-   "d": "2026-12-24",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독신문",
-   "t": "한교총 ‘대구·경북 기독교 문화자원’ 조사 완료",
-   "u": "https://www.kidok.com/news/articleView.html?idxno=509945",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-24",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "기독신문",
-   "t": "부산신학교 제18대 학장 이준우 목사 취임",
-   "u": "https://www.kidok.com/news/articleView.html?idxno=509944",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-24",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "나이지리아 군 당국, 성탄절 앞두고 기독교 공동체 경비 강화",
-   "u": "https://www.christiantoday.co.kr/news/379554",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-24",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "데일리굿뉴스",
-   "t": "서울 아파트 주간 매매가격 0.11%↓…3년8개월만에 최대폭",
-   "u": "https://www.goodnews1.com/news/articleView.html?idxno=467940",
-   "z": [
-    "ASIA"
-   ]
-  },
-  {
-   "d": "2026-12-24",
-   "k": "OTHER",
-   "l": "KO",
-   "s": "크리스천투데이",
-   "t": "아이자야씩스티원, 2027년 1월 ‘오직 하나님께 영광’ 컨퍼런스",
-   "u": "https://www.christiantoday.co.kr/news/379546",
-   "z": [
-    "ASIA"
-   ]
   }
  ],
  "pnews_zones": [
@@ -19445,6 +20525,13 @@
    "names": {
     "EN": "Oceania",
     "KO": "오세아니아"
+   }
+  },
+  {
+   "code": "NORDIC",
+   "names": {
+    "EN": "Nordic · Baltic",
+    "KO": "북유럽 · 발트"
    }
   }
  ],
@@ -20581,6 +21668,28 @@
     "가습기",
     "담요"
    ]
+  }
+ ],
+ "terms": [
+  {
+   "n": {
+    "KO": "생수"
+   }
+  },
+  {
+   "n": {
+    "KO": "유심"
+   }
+  },
+  {
+   "n": {
+    "KO": "헌금함"
+   }
+  },
+  {
+   "n": {
+    "KO": "라면"
+   }
   }
  ],
  "tips": [
@@ -33234,5 +34343,5 @@
    }
   }
  ],
- "version": 88
+ "version": 92
 }
